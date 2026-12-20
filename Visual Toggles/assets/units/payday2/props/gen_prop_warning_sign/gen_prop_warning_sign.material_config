@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="mat_gen_prop_warning_sign" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_warning_sign/gen_prop_warning_sign_df"/>
+        <bump_normal_texture file="units/payday2/props/gen_prop_warning_sign/gen_prop_warning_sign_nm"/>
+    </material>
+</materials>

@@ -1,0 +1,25 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_blast_door" version="2">
+        <bump_normal_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_small/des_int_blast_door_small_nm"/>
+        <diffuse_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_small/des_int_blast_door_small_df"/>
+        <material_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_small/des_int_blast_door_small_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="mat_lamp_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/props/bry_prop_vault_lamp/bry_prop_vault_lamp_df"/>
+        <self_illumination_texture file="units/pd2_dlc_berry/props/bry_prop_vault_lamp/bry_prop_vault_lamp_il"/>
+        <variable type="scalar" name="il_multiplier" value="reddot"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/props/bry_prop_vault_lamp/bry_prop_vault_lamp_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_TINT" name="il_red2" version="2">
+        <variable object="li_light2" type="listener" name="il_tint" value="light::color"/>
+        <diffuse_texture file="units/pd2_dlc_berry/props/bry_prop_vault_lamp/bry_prop_vault_lamp_df"/>
+        <self_illumination_texture file="units/pd2_dlc_berry/props/bry_prop_vault_lamp/bry_prop_vault_lamp_il"/>
+        <variable type="scalar" name="il_multiplier" value="reddot"/>
+        <variable type="scalar" name="specular_power" value="0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_blast_door_concrete" version="2">
+        <bump_normal_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_small/des_int_blast_door_small_nm"/>
+        <diffuse_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_small/des_int_blast_door_small_df"/>
+        <material_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_small/des_int_blast_door_small_gsma"/>
+    </material>
+</materials>

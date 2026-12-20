@@ -1,0 +1,64 @@
+{
+	"menu_id" : "wac_menu_sr_sbl",
+	"parent_menu_id" : "wac_menu_sr",
+	"title" : "bm_w_sbl",
+	"items" : [
+		{
+			"title" : "bm_wp_sbl_b_long",
+			"id" : "text_bm_wp_sbl_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_sbl_b_long",
+			"title" : "",
+			"callback" : "callback_toggle_replace_sbl_b_long",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_sbl_b_short",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_sbl_b_long",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_sbl_b_short",
+			"id" : "text_bm_wp_sbl_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_sbl_b_short",
+			"title" : "",
+			"callback" : "callback_toggle_replace_sbl_b_short",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_sbl_b_long",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_sbl_b_short",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_sbl_s_saddle",
+			"id" : "text_bm_wp_sbl_s_saddle",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_sbl_s_saddle",
+			"title" : "",
+			"callback" : "callback_toggle_replace_sbl_s_saddle",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_sbl_s_saddle",
+			"default_value" : 1
+		}
+	]
+}

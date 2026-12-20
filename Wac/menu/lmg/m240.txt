@@ -1,0 +1,45 @@
+{
+	"menu_id" : "wac_menu_lmg_m240",
+	"parent_menu_id" : "wac_menu_lmg",
+	"title" : "bm_w_par",
+	"items" : [
+		{
+			"title" : "bm_wp_par_b_short",
+			"id" : "text_bm_wp_par_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m240shortb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m240shortb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_m240shortb",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_par_s_plastic",
+			"id" : "text_bm_wp_par_s_plastic",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m240plasticst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m240plasticst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_m240plasticst",
+			"default_value" : 1
+		}
+	]
+}

@@ -1,0 +1,27 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:DOUBLE_SIDED:NORMALMAP:VEGETATION_BENDING" name="cloth_v2" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_cloth_df"/>
+        <bump_normal_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_cloth_v2_nm"/>
+        <variable type="scalar" name="speed" value="1.5500000715256"/>
+        <variable type="vector3" name="detail_settings" value="4 0.2250000089407 0"/>
+        <variable type="vector3" name="branch_settings" value="5 0.070000000298023 0"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" name="mat_chainlink" version="2">
+        <diffuse_texture file="units/world/props/shared_textures/fence_tile_df"/>
+        <bump_normal_texture file="units/world/props/shared_textures/fence_tile_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.25"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF" name="mat_razorwire" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_texture_razorwire_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.461"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_steel" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="mat_il" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_il"/>
+        <variable type="scalar" name="il_multiplier" value="identity"/>
+    </material>
+</materials>

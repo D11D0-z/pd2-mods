@@ -1,0 +1,72 @@
+<materials version="3">
+	<material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+    <material name="mat_plaster_orange_01" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_worn_red_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_worn_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_clean_red_df"/>
+        <variable type="vector3" name="blend_control" value="0.25 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_clean_nm"/>
+        <material_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_worn_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_clean_gsma"/>
+    </material>
+	<material name="mat_plaster_white_01" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_worn_white_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_worn_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_clean_white_df"/>
+        <variable type="vector3" name="blend_control" value="0.25 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_clean_nm"/>
+        <material_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_worn_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_clean_gsma"/>
+    </material>
+	<material name="mat_plaster_blue_01" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_worn_blue_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_worn_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_clean_blue_df"/>
+        <variable type="vector3" name="blend_control" value="0.25 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_clean_nm"/>
+        <material_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_worn_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_plaster_clean_gsma"/>
+    </material>
+    <material name="mat_flat_stone_01" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_flat_stone_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_flat_stone_nm"/>
+        <material_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_flat_stone_gsma"/>
+    </material>
+    <material name="mat_floor_tiles" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_building_left/bex_ext_stone_tile_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_building_left/bex_ext_stone_tile_floor_01_nm"/>
+    </material>
+	<material name="mat_metal" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/textures/metal_df" />
+		<bump_normal_texture file="units/payday2/textures/blank_nm" />
+	</material>
+	<material name="mat_trim_set_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_trim_set_df" />
+		<bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_trim_set_nm" />
+	</material>
+	<material name="mat_decals_leaks_01" render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_decals_leaking_df"/>
+        <opacity_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_decals_leaking_mask"  />
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm"  />
+    </material>
+	<material name="mat_door" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/equipment/gen_interactable_door_hcm/gen_interactable_door_hcm_df"/>
+        <bump_normal_texture file="units/payday2/equipment/gen_interactable_door_hcm/gen_interactable_door_hcm_nm"/>
+    </material>
+    <material name="mat_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" src="GLOBAL" version="2">
+        <variable value="0 1 0.66999995708466" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/pd2_dlc_flat/architecture/flt_ext_apartment_exterior/flt_ext_apartment_glass_op"/>
+        <diffuse_texture file="units/pd2_dlc_flat/architecture/flt_ext_apartment_exterior/flt_ext_apartment_glass_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+    </material>
+	<material name="mat_wood_trims" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_wooden_panel_trims/sah_wooden_panel_trims_df"  />
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_wooden_panel_trims/sah_wooden_panel_trims_nm"  />
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_wooden_panel_trims/sah_wooden_panel_trims_gsma"  />
+    </material>
+	<material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_roof_bitumen" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_roof_bitumen_01_df"  />
+        <bump_normal_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_roof_bitumen_01_nm"  />
+        <material_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_roof_bitumen_01_gsma"  />
+    </material>
+</materials>

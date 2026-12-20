@@ -1,0 +1,58 @@
+<diesel_render_system>
+    <render_templates>
+        <template name="generic_customizable:CUBE_ENVIRONMENT_MAPPING:DECAL_STICKER_UV2:DEPTH_SCALING:DIFFUSE_TEXTURE:GRADIENTMAP:NORMALMAP:PATTERN_GRADIENTMAP:PATTERN_GRADIENTMAP_ANGLE_OFFSET:PATTERN_UV2:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:SELF_ILLUMINATION_UVANIM:WEAR_TEAR_MASKING" sort_value="">
+            <shader_input_declaration>
+                <variable name="diffuse_layer3_texture" type="texture" ui_name="Decal (UV2)" expects_gamma_corrected="false"/>
+                <variable name="diffuse_layer1_texture" type="texture" ui_name="Base color gradient map" expects_gamma_corrected="true"/>
+                <variable name="diffuse_layer2_texture" type="texture" ui_name="Pattern gradient texture" expects_gamma_corrected="true"/>
+                <variable name="diffuse_layer0_texture" type="texture" ui_name="Pattern on second UV" expects_gamma_corrected="true"/>
+                <variable name="diffuse_texture" type="texture" ui_name="Diffuse Texture (UV1)" expects_gamma_corrected="true"/>
+                <variable name="bump_normal_texture" type="texture" ui_name="Normal map (UV2 else UV1)" expects_gamma_corrected="false"/>
+                <variable name="reflection_texture" type="texture" ui_name="Reflection Cube" expects_gamma_corrected="true"/>
+                <variable name="uv_scale" type="vector3" ui_type="vector3" ui_name="Sticker Scale x y, Sticker Spec Influence" default="1 1 1" min="0.005 0.005 0.0" max="100 100 1" step="0.01 0.01 0.015"/>
+                <variable name="uv_offset_rot" type="vector3" ui_type="vector3" ui_name="Sticker Position Offset x y, Sticker Rotation" default="0 0 0" min="-2.0 -2.0 -4.0" max="2 2 4" step="0.001 0.001 0.005"/>
+                <variable name="pattern_tweak" type="vector3" ui_type="vector3" ui_name="Pattern Tiling, Pattern Rotation, Pattern Spec Opacity" default="1 0 1" min="0.005 -4.0 0.0" max="100 4.0 1.01" step="0.05 0.05 0.015"/>
+                <variable name="pattern_pos" type="vector3" ui_type="vector2" ui_name="Pattern offset" default="0 0 0" min="-10.0 -10.0 0.0" max="10 10 0" step="0.001 0.001 0.001"/>
+                <variable name="wear_tear_value" type="scalar" ui_name="Wear and Tear Mask Reference" min="0.00" max="1.00" default="0.1" step="0.05"/>
+                <variable name="cubemap_pattern_control" type="vector3" ui_type="vector2" ui_name="Pattern Cubemap Intesity, Pattern Cubemap influence" min="0.00 0.00" max="1.0 1.0" default="0.0 0.0" step="0.1 0.1"/>
+                <variable name="uv_speed" type="vector3" ui_name="UV Speed" min="-5 -5 0" max="5 5 0" step="0.001 0.001 0.0" default="0.1 0.1 0"/>
+                <variable name="self_illumination_texture" type="texture" ui_name="Self Illumination Texture (UV4)" expects_gamma_corrected="true"/>
+                <variable name="il_bloom" type="scalar" ui_type="float" ui_name="Self Illumination Bloom" min="0" max="10" step="0.001"/>
+                <variable name="il_multiplier" type="scalar" ui_type="intensity" ui_name="Self Illumination Intensity Multiplier"/>
+            </shader_input_declaration>
+            <technique name="default">
+                <method name="generic_customizable:default:CUBE_ENVIRONMENT_MAPPING:DECAL_STICKER_UV2:DEPTH_SCALING:DIFFUSE_TEXTURE:GRADIENTMAP:NORMALMAP:PATTERN_GRADIENTMAP:PATTERN_GRADIENTMAP_ANGLE_OFFSET:PATTERN_UV2:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:SELF_ILLUMINATION_UVANIM:WEAR_TEAR_MASKING"/>
+            </technique>
+            <technique name="shadow_caster">
+                <method name="generic_customizable:shadow_caster:CUBE_ENVIRONMENT_MAPPING:DECAL_STICKER_UV2:DEPTH_SCALING:DIFFUSE_TEXTURE:GRADIENTMAP:NORMALMAP:PATTERN_GRADIENTMAP:PATTERN_GRADIENTMAP_ANGLE_OFFSET:PATTERN_UV2:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:SELF_ILLUMINATION_UVANIM:WEAR_TEAR_MASKING"/>
+            </technique>
+        </template>
+        <template name="generic_customizable:CUBE_ENVIRONMENT_MAPPING:DECAL_STICKER_UV2:DEPTH_SCALING:DIFFUSE_TEXTURE:GRADIENTMAP:NORMALMAP:PATTERN_GRADIENTMAP:PATTERN_GRADIENTMAP_ANGLE_OFFSET:PATTERN_UV2:WEAR_TEAR_MASKING:MB_TEST_SKIN_COPY" sort_value="">
+            <shader_input_declaration>
+                <variable name="diffuse_layer3_texture" type="texture" ui_name="Decal (UV2)" expects_gamma_corrected="false"/>
+                <variable name="diffuse_layer1_texture" type="texture" ui_name="Base color gradient map" expects_gamma_corrected="true"/>
+                <variable name="diffuse_layer2_texture" type="texture" ui_name="Pattern gradient texture" expects_gamma_corrected="true"/>
+                <variable name="diffuse_layer0_texture" type="texture" ui_name="Pattern on second UV" expects_gamma_corrected="true"/>
+                <variable name="diffuse_texture" type="texture" ui_name="Diffuse Texture (UV1)" expects_gamma_corrected="true"/>
+                <variable name="bump_normal_texture" type="texture" ui_name="Normal map (UV2 else UV1)" expects_gamma_corrected="false"/>
+                <variable name="reflection_texture" type="texture" ui_name="Reflection Cube" expects_gamma_corrected="true"/>
+                <variable name="uv_scale" type="vector3" ui_type="vector3" ui_name="Sticker Scale x y, Sticker Spec Influence" default="1 1 1" min="0.005 0.005 0.0" max="100 100 1" step="0.01 0.01 0.015"/>
+                <variable name="uv_offset_rot" type="vector3" ui_type="vector3" ui_name="Sticker Position Offset x y, Sticker Rotation" default="0 0 0" min="-2.0 -2.0 -4.0" max="2 2 4" step="0.001 0.001 0.005"/>
+                <variable name="pattern_tweak" type="vector3" ui_type="vector3" ui_name="Pattern Tiling, Pattern Rotation, Pattern Spec Opacity" default="1 0 1" min="0.005 -4.0 0.0" max="100 4.0 1.01" step="0.05 0.05 0.015"/>
+                <variable name="pattern_pos" type="vector3" ui_type="vector2" ui_name="Pattern offset" default="0 0 0" min="-10.0 -10.0 0.0" max="10 10 0" step="0.001 0.001 0.001"/>
+                <variable name="wear_tear_value" type="scalar" ui_name="Wear and Tear Mask Reference" min="0.00" max="1.00" default="0.1" step="0.05"/>
+                <variable name="cubemap_pattern_control" type="vector3" ui_type="vector2" ui_name="Pattern Cubemap Intesity, Pattern Cubemap influence" min="0.00 0.00" max="1.0 1.0" default="0.0 0.0" step="0.1 0.1"/>
+                <variable name="uv_speed" type="vector3" ui_name="UV Speed" min="-5 -5 0" max="5 5 0" step="0.001 0.001 0.0" default="0.1 0.1 0"/>
+                <variable name="self_illumination_texture" type="texture" ui_name="Self Illumination Texture (UV4)" expects_gamma_corrected="true"/>
+                <variable name="il_bloom" type="scalar" ui_type="float" ui_name="Self Illumination Bloom" min="0" max="10" step="0.001"/>
+                <variable name="il_multiplier" type="scalar" ui_type="intensity" ui_name="Self Illumination Intensity Multiplier"/>
+            </shader_input_declaration>
+            <technique name="default">
+                <method name="generic_customizable:default:CUBE_ENVIRONMENT_MAPPING:DECAL_STICKER_UV2:DEPTH_SCALING:DIFFUSE_TEXTURE:GRADIENTMAP:NORMALMAP:PATTERN_GRADIENTMAP:PATTERN_GRADIENTMAP_ANGLE_OFFSET:PATTERN_UV2:WEAR_TEAR_MASKING:MB_TEST_SKIN_COPY"/>
+            </technique>
+            <technique name="shadow_caster">
+                <method name="generic_customizable:shadow_caster:CUBE_ENVIRONMENT_MAPPING:DECAL_STICKER_UV2:DEPTH_SCALING:DIFFUSE_TEXTURE:GRADIENTMAP:NORMALMAP:PATTERN_GRADIENTMAP:PATTERN_GRADIENTMAP_ANGLE_OFFSET:PATTERN_UV2:WEAR_TEAR_MASKING:MB_TEST_SKIN_COPY"/>
+            </technique>
+        </template>
+    </render_templates>
+</diesel_render_system>

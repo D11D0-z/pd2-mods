@@ -1,0 +1,11 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_skyscraper_13" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_10/pent_ext_bdrop_skyscraper_010_df"/>
+        <self_illumination_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_485lexingtonavenue00_1_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="2.2290001058718"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_roofs" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_partisunydistrict_df"/>
+    </material>
+</materials>

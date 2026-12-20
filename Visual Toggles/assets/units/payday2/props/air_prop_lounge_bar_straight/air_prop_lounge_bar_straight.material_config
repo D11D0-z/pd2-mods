@@ -1,0 +1,18 @@
+<materials version="3">
+    <material name="mat_wood" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_lounge_bar_cooler/aiport_prop_lounge_bar_materials_df"/>
+    </material>
+    <material name="mat_darkwood" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_lounge_bar_cooler/aiport_prop_lounge_bar_materials_df"/>
+    </material>
+    <material name="mat_marble" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_lounge_bar_cooler/airport_brazilian_stone_df"/>
+    </material>
+    <material name="mat_darkmetal" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_lounge_bar_cooler/aiport_prop_lounge_bar_materials_df"/>
+    </material>
+    <material name="mat_chrome" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_lounge_bar_cooler/aiport_prop_lounge_bar_materials_df"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

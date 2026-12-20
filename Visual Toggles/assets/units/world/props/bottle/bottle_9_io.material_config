@@ -1,0 +1,6 @@
+<materials version="3">
+    <material version="2" decal_material="glass_breakable" name="bottle_2" render_template="generic:DIFFUSE_TEXTURE:SIMPLE_TINT">
+        <diffuse_texture file="units/world/props/bottle/bottle_2_df"/>
+        <variable value="0.41176471114159 0.12156862765551 0" type="vector3" name="tint_color"/>
+    </material>
+</materials>

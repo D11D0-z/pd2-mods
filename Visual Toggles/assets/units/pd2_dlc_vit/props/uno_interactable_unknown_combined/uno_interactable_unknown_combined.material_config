@@ -1,0 +1,34 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_device_rings" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_device_rings_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_device_rings_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mtr_device_rings_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_device_rings_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_device_rings_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_vit/props/uno_interactable_unknown_combined/device_ring_glow_il"/>
+        <variable type="scalar" name="il_multiplier" value="desklight"/>
+        <variable type="scalar" name="il_bloom" value="1.6040000761859"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mtr_device_rings_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_device_rings_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_device_rings_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_vit/props/uno_interactable_unknown_combined/device_ring_glow_il"/>
+        <variable type="scalar" name="il_multiplier" value="reddot"/>
+        <variable type="scalar" name="il_bloom" value="1.6040000761859"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mtr_device" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/pickups/sah_pku_tablet/sah_prop_device_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/pickups/sah_pku_tablet/sah_prop_device_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/pickups/sah_pku_tablet/sah_prop_device_gsma" mip="1"/>
+        <self_illumination_texture file="units/pd2_dlc_sah/pickups/sah_pku_tablet/sah_pku_device_il" mip="1"/>
+        <variable type="scalar" name="il_bloom" value="0.086000004084781"/>
+        <variable type="scalar" name="il_multiplier" value="none"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_outline" version="2">
+        <diffuse_texture file="units/white_df" mip="1"/>
+        <variable type="vector3" name="contour_color" value="1.0 0.5 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op" mip="1"/>
+    </material>
+</materials>

@@ -1,0 +1,11 @@
+<materials version="3">
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_air_hangar_doors">
+        <diffuse_texture file="units/payday2/architecture/air_hangar_segment/air_hangar_doors_df"/>
+        <bump_normal_texture file="units/payday2/architecture/air_hangar_segment/air_hangar_doors_nm"/>
+    </material>
+    <material name="mat_air_hangar_doors_glass" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/air_hangar_segment/air_hangar_doors_df"/>
+        <bump_normal_texture file="units/payday2/architecture/air_hangar_segment/air_hangar_doors_nm"/>
+    </material>
+</materials>

@@ -1,0 +1,33 @@
+{
+    "ehi_cai_language" : "Langage",
+    "ehi_cai_language_desc" : "Change le langage du mod. Pour que cela prenne effet, un redémarrage du niveau est nécessaire.",
+    "ehi_cai_language_1" : "Détecte automatiquement",
+
+    "ehi_cai_color_r" : "R",
+    "ehi_cai_color_g" : "V",
+    "ehi_cai_color_b" : "B",
+    "ehi_cai_color_y" : "J",
+
+    "ehi_cai_preview": "Aperçu (Un redémarrage de la carte est nécessaire pour être appliqué)\nLe coin rouge indiquera quand le premier moniteur apparaîtra",
+
+    "ehi_cai_x_offset": "Décalage X",
+    "ehi_cai_y_offset": "Décalage Y",
+    "ehi_cai_text_scale" : "Text Scale",
+    "ehi_cai_text_scale_desc" : "Sets text scale.\nThis feature is useful for players with modded in-game fonts",
+
+    "ehi_cai_scale": "Échelle",
+    "ehi_cai_scale_desc": "Définit la taille des moniteurs. Plus la valeur est grande, plus les moniteurs seront grands et inversement.",
+
+    "ehi_cai_tracker_alignment" : "Tracker Alignment",
+    "ehi_cai_tracker_alignment_desc" : "Defines how trackers should be aligned",
+    "ehi_cai_tracker_alignment_1" : "Vertical; Top to bottom",
+    "ehi_cai_tracker_alignment_2" : "Vertical; Bottom to Top",
+    "ehi_cai_tracker_alignment_3" : "Horizontal; Left to Right",
+    "ehi_cai_tracker_alignment_4" : "Horizontal; Right to Left",
+
+    "ehi_cai_show_tracker_bg" : "Montre le fond du moniteur",
+    "ehi_cai_show_tracker_bg_desc" : "Montre le fond du moniteur\nQuand désactivé, le fond est caché et l’animation n’est pas visible.",
+
+    "ehi_cai_show_waypoints" : "Show Waypoints",
+    "ehi_cai_show_waypoints_desc" : "Show waypoints in the game world"
+}

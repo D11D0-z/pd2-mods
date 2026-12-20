@@ -1,0 +1,26 @@
+<materials version="3">
+	<material name="mat_planter" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_df" />
+		<bump_normal_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_nm" />
+		<material_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_gsma" />
+	</material>
+	<material name="mat_planter_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_df" />
+		<bump_normal_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_nm" />
+		<material_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_gsma" />
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:GSMA_ALPHA_MASKING:GSMA_TEXTURE:NORMALMAP" name="mat_planter_leaves" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_nm"/>
+        <material_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_gsma"/>
+        <variable type="scalar" name="alpha_ref" value="0.13500000641216"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:GSMA_ALPHA_MASKING:GSMA_TEXTURE:NORMALMAP" name="mat_planter_leaves_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_nm"/>
+        <material_texture file="units/pd2_dlc_sand/props/sand_prop_concrete_planter/sand_prop_concrete_planter_gsma"/>
+        <variable type="scalar" name="alpha_ref" value="0.13500000641216"/>
+    </material>
+</materials>
+

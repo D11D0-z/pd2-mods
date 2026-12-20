@@ -1,0 +1,31 @@
+{
+  "ehi_cai_mod_title": "EHI Codes and Info Standalone",
+  "ehi_cai_mod_desc": "",
+
+  "ehi_cai_language": "言語",
+  "ehi_cai_language_desc": "Modの言語を変更します。適用にはレベルの再読み込みが必要です。",
+  "ehi_cai_language_1": "自動検出",
+
+  "ehi_cai_preview": "プレビュー（反映にはマップの再起動が必要です）\n赤い角は最初のトラッカーが表示される場所を示します",
+
+  "ehi_cai_x_offset": "X オフセット",
+  "ehi_cai_y_offset": "Y オフセット",
+  "ehi_cai_text_scale": "テキストのスケール",
+  "ehi_cai_text_scale_desc": "テキストの大きさを設定\nこの機能は、ゲーム内フォントを変更している場合に便利です。",
+
+  "ehi_cai_scale": "スケール",
+  "ehi_cai_scale_desc": "トラッカーの大きさを設定します。\nトラッカーは、値が大きい程大きくなります。",
+
+  "ehi_cai_tracker_alignment": "トラッカーの整列",
+  "ehi_cai_tracker_alignment_desc": "トラッカーの位置合わせを定義します。",
+  "ehi_cai_tracker_alignment_1": "縦; Top to bottom",
+  "ehi_cai_tracker_alignment_2": "縦; Bottom to Top",
+  "ehi_cai_tracker_alignment_3": "横; Left to Right",
+  "ehi_cai_tracker_alignment_4": "横; Right to Left",
+
+  "ehi_cai_show_tracker_bg": "トラッカーの背景を表示",
+  "ehi_cai_show_tracker_bg_desc": "トラッカーの背景を表示します。\n無効化すると背景は非表示になり、アニメーションが無効化されます",
+
+  "ehi_cai_show_waypoints": "ウェイポイントを表示",
+  "ehi_cai_show_waypoints_desc": "ゲーム内ワールドにウェイポイントを表示します。"
+}

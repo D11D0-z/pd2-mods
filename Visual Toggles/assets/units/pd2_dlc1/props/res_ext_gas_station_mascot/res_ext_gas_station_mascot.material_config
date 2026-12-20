@@ -1,0 +1,17 @@
+<materials version="3">
+    <material name="mat_dino_lod0" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc1/props/res_ext_gas_station_mascot/res_ext_gas_station_mascot_df"/>
+        <bump_normal_texture file="units/pd2_dlc1/props/res_ext_gas_station_mascot/res_ext_gas_station_mascot_nm"/>
+        <variable value="0.39500001072884" type="scalar" name="glossiness_control"/>
+    </material>
+    <material name="mat_dino_lod1" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+        <diffuse_texture mip="2" file="units/pd2_dlc1/props/res_ext_gas_station_mascot/res_ext_gas_station_mascot_df"/>
+        <bump_normal_texture mip="2" file="units/pd2_dlc1/props/res_ext_gas_station_mascot/res_ext_gas_station_mascot_nm"/>
+        <variable value="0.39500001072884" type="scalar" name="glossiness_control"/>
+    </material>
+    <material name="mat_dino_lod2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc1/props/res_ext_gas_station_mascot/res_ext_gas_station_mascot_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc1/props/res_ext_gas_station_mascot/res_ext_gas_station_mascot_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

@@ -1,0 +1,7 @@
+<materials version="3">
+	<material name="mat_streamers_01" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_bex/props/bex_prop_streamers/bex_prop_streamers_df" />
+		<variable name="alpha_ref" type="scalar" value="0.07" />
+		<bump_normal_texture file="units/pd2_dlc_bex/props/bex_prop_streamers/bex_prop_streamers_nm" />
+	</material>
+</materials>

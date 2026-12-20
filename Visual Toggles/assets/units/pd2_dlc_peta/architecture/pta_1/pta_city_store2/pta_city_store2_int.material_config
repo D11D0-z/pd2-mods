@@ -1,0 +1,90 @@
+<materials version="3">
+    <material name="mat_int_floor" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_floor_a_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_floor_a_nm"/>
+    </material>
+    <material name="mat_int_ceiling" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_ceiling_a_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_ceiling_a_nm"/>
+    </material>
+    <material name="mat_int_walls" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_int_plaster_white_a_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_int_plaster_white_a_nm"/>
+    </material>
+    <material name="mat_int_walls_lod1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="5" file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_int_plaster_white_a_df"/>
+        <bump_normal_texture mip="5" file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_int_plaster_white_a_nm"/>
+    </material>
+     <material name="mat_posters" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_posters_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_posters_nm"/>
+    </material>
+    <material name="mat_pta_city_store2_ext" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/architecture/lcm_b/lcm_b_ext_01a_df"/>
+        <bump_normal_texture file="units/payday2/architecture/lcm_b/lcm_b_ext_01a_nm"/>
+    </material>
+    <material name="mat_pta_city_store2_ext_lod1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="5" file="units/payday2/architecture/lcm_b/lcm_b_ext_01a_df"/>
+        <bump_normal_texture mip="5" file="units/payday2/architecture/lcm_b/lcm_b_ext_01a_nm"/>
+    </material>
+    <material name="mat_store_light" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/architecture/com_int_mall_store/com_int_mall_store_lights_df"/>
+    </material>
+    <material name="mat_store_light_lod" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture mip="4" file="units/payday2/architecture/com_int_mall_store/com_int_mall_store_lights_df"/>
+    </material>
+    <material name="mat_int_light" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_ceiling_light_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_ceiling_light_nm"/>
+        <opacity_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_light_opacity_op"/>
+        <reflection_texture file="environments/cubemaps/cubemap_steel" type="cubemap"/>
+        <variable value="1 0 2" type="vector3" name="environment_settings"/>
+    </material>
+    <material name="mat_int_light_glow" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_light_glow"/>
+        <self_illumination_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_light_glow"/>
+        <variable value="reddot" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mat_int_light_off" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_light_glow"/>
+    </material>
+    <material name="mat_motel_edge" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_edge_df"/>
+        <bump_normal_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_edge_nm"/>
+        <opacity_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_edge_mask_op"/>
+        <variable value="0.58300000429153" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_shelf_number" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_shelf_number_df"/>
+    </material>
+    <material name="mat_int_carpet" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_carpet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_city_store2_int_carpet_nm"/>
+    </material>
+    <material name="mat_wood" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/props/str_prop_construction_passage_end_piece/str_prop_construction_scaffold_and_plywood_set_df"/>
+        <bump_normal_texture file="units/payday2/props/str_prop_construction_passage_end_piece/str_prop_construction_scaffold_and_plywood_set_nm"/>
+    </material>
+    <material name="mat_store_rack" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc1/props/res_prop_store/res_prop_store_rack_df"/>
+        <bump_normal_texture file="units/pd2_dlc1/props/res_prop_store/res_prop_store_rack_nm"/>
+    </material>
+    <material name="mat_cafeteria_counters1" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_barista_counters/com_prop_barista_counters_df"/>
+    </material>
+    <material version="2" decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE" name="mat_glass1">
+        <variable value="2 1 0.45999997854233" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/architecture/lcm/lcm_glass_op"/>
+        <diffuse_texture file="units/payday2/architecture/lcm/lcm_glass_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable value="10 4000 0" type="vector3" name="opacity_fade"/>
+    </material>
+    <material name="mat_cafeteria_counters2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_barista_counters/com_prop_barista_counters_df"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_barista_counters/com_prop_barista_counters_nm"/>
+    </material>
+    <material name="mat_cafeteria_counters2_lod1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="5" file="units/payday2/props/com_prop_barista_counters/com_prop_barista_counters_df"/>
+        <bump_normal_texture mip="5" file="units/payday2/props/com_prop_barista_counters/com_prop_barista_counters_nm"/>
+    </material>
+</materials>

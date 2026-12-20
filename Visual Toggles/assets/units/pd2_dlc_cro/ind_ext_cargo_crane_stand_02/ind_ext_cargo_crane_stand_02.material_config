@@ -1,0 +1,7 @@
+<materials version="3">
+    <material name="meta2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cro/ind_ext_cargo_crane_stand_02/crane_stand_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cro/ind_ext_cargo_crane_stand_02/crane_stand_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

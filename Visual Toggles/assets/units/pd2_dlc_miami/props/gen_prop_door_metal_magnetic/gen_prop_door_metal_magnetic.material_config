@@ -1,0 +1,10 @@
+<materials version="3">
+	<material name="mat_door" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture		file="units/pd2_dlc_miami/props/gen_prop_door_metal_magnetic/gen_door_metal_magnetic_df"/>
+        <bump_normal_texture	file="units/pd2_dlc_miami/props/gen_prop_door_metal_magnetic/gen_door_metal_magnetic_nm"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" name="mat_plastic">
+        <diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_plastic_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_plastic_01_nm"/>
+    </material>
+</materials>

@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ceiling_details" version="2">
+        <diffuse_texture file="units/pd2_dlc_brb/architecture/brb_int/brb_bank_ceiling_tile/brb_ceiling_details_df"/>
+        <bump_normal_texture file="units/pd2_dlc_brb/architecture/brb_int/brb_bank_ceiling_tile/brb_ceiling_details_nm"/>
+        <material_texture file="units/pd2_dlc_brb/architecture/brb_int/brb_bank_ceiling_tile/brb_ceiling_details_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ceiling_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc_brb/architecture/brb_int/brb_bank_ceiling_tile/brb_ceiling_df"/>
+        <bump_normal_texture file="units/pd2_dlc_brb/architecture/brb_int/brb_bank_ceiling_tile/brb_ceiling_nm"/>
+        <material_texture file="units/pd2_dlc_brb/architecture/brb_int/brb_bank_ceiling_tile/brb_ceiling_gsma"/>
+    </material>
+</materials>

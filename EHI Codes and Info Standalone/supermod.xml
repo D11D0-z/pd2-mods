@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<mod
+    name = "EHI Codes and Info Standalone"
+    description = "Standalone version of codes or other information to remember from EHI"
+    author = ""
+    contact = ""
+    version = "r5"
+    blt_version = "2"
+    priority = "-100"
+    image = "ehi.png"
+    color = "0 0.58 1"
+>
+    <update
+        provider = "mws"
+        identifier = "59204"
+        patchnotes = "https://modworkshop.net/mod/59204?tab=changelog"
+    />
+    <hooks script_path="lua/">
+
+        <!-- Main code -->
+        <pre hook_id="core/lib/utils/coreapp" :script_path="core.lua"/>
+
+        <group hook_id="lib/managers/">
+            <post :hook_id="menumanager" :script_path="MenuManager.lua" />
+        </group>
+
+        <group hook_id="lib/setups/">
+            <post :hook_id="gamesetup" :script_path="GameSetup.lua" />
+        </group>
+
+        <group hook_id="lib/tweak_data/" :script_path="tweak_data/">
+            <post :hook_id="tweakdata" :script_path="tweak_data.lua"/>
+        </group>
+    </hooks>
+</mod>

@@ -1,0 +1,64 @@
+<materials version="3">
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" name="mat_glass" version="2">
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_blue_df"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_small_op"/>
+        <reflection_texture type="cubemap" file="environments/cubemaps/cubemap_hair"/>
+        <variable type="vector3" name="fresnel_settings" value="2 1 0.37999999523163"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="0 1600 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_wooden" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_int/sah_int_wood_pannels/sah_int_wall_pannel_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/architecture/sah_int/sah_int_wood_pannels/sah_int_wall_pannel_nm"/>
+        <material_texture file="units/pd2_dlc_sah/architecture/sah_int/sah_int_wood_pannels/sah_int_wall_pannel_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_security" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_interactable_hackbox/sah_prop_conduit_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_interactable_hackbox/sah_prop_conduit_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_sah/props/sah_interactable_hackbox/sah_prop_conduit_il"/>
+        <variable type="scalar" name="il_multiplier" value="streetlight"/>
+        <variable type="scalar" name="il_bloom" value="0.3120000148192"/>
+    </material>
+    <material unique="true" render_template="generic:CONTOUR:DIFFUSE_TEXTURE:NORMALMAP" name="mat_security_contour" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_interactable_hackbox/sah_prop_conduit_nm"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_interactable_hackbox/sah_prop_conduit_nm"/>
+        <variable type="vector3" name="contour_color" value="1 0.83137261867523 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <variable type="scalar" name="contour_distance" value="10"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mullplan" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_mullplan/ch_int_mullplan_circle_df"/>
+    </material>
+    <material render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="mat_gui_lockpick" version="2">
+        <diffuse_texture file="units/gui/lockpick_indicator_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="scalar" name="falloff_exp" value="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_sticker" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/equipment/auc_equipment_security_camera/auc_camera_sticker_df"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_gui_contour" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="0 1 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+        <variable type="scalar" name="contour_distance" value="0"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_FADE_TO_SOLID" name="mat_glass_cracked" version="2">
+        <diffuse_texture file="units/payday2/glass/glass_shattered_df"/>
+        <opacity_texture file="units/payday2/glass/glass_shattered_op"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="fresnel_settings" value="2 1 0.68000000715256"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="0 1600 0"/>
+        <bump_normal_texture file="units/payday2/glass/glass_shattered_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_light" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_store_lights/com_prop_store_lights_fancy_df"/>
+        <self_illumination_texture file="units/payday2/props/com_prop_store_lights/com_prop_store_lights_fancy_il"/>
+        <variable type="scalar" name="il_multiplier" value="desklight"/>
+        <variable type="scalar" name="il_bloom" value="2.5000001187436"/>
+    </material>
+    <material unique="true" render_template="generic:DIFFUSE_TEXTURE:DIFFUSE_UVOFFSET" name="mat_auction_tag" version="2" unique="true">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_display_stand/auc_prop_display_tag_df"/>
+        <variable type="vector3" name="uv_offset" value="0 0 0"/>
+    </material>
+</materials>

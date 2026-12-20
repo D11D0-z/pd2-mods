@@ -1,0 +1,45 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pex_terrain_background_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/nature/pex_backdrop/pex_backdrop_terrain_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/nature/pex_backdrop/pex_backdrop_terrain_01_nm"/>
+        <material_texture file="core/textures/default_texture_df"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_NORMAL:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pex_terrain_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_dry_soil_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_dry_soil_nm"/>
+        <material_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_dry_soil_gsma"/>
+        <reflection_texture file="core/textures/default_texture_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_df"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_gsma"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_nm"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:OPACITY_TEXTURE" name="mat_pex_backdrop_highway" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/nature/pex_backdrop/pex_backdrop_highway_01_df"/>
+        <opacity_texture file="units/pd2_dlc_pex/nature/pex_backdrop/pex_backdrop_highway_01_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.27900001325179"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pex_pavement_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_concrete_slabs_01_df"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_concrete_slabs_01_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_concrete_slabs_01_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_NORMAL:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pex_ext_asphalt_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_asphalt_rough_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_asphalt_rough_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_asphalt_rough_gsma"/>
+        <reflection_texture file="core/textures/default_texture_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_asphalt_rough_broken_df"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_asphalt_rough_broken_gsma"/>
+        <normal_layer0_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_asphalt_rough_broken_nm"/>
+    </material>
+    <material version="2" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_bus_pavement" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_road_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_road_01_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_road_01_gsma"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_df"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_nm"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_gsma"/>
+    </material>
+</materials>
+
+

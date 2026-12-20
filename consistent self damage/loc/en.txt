@@ -1,0 +1,58 @@
+{
+	"ce_menu_title" : "consistent self damage",
+	"ce_menu_desc" : "adjust the self damage from explosions.",
+
+	"ce_mine_dmg_title" : "trip mine damage",
+	"ce_mine_dmg_desc" : "amount added/reduced from the trip mine explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_explosion_dmg_title" : "unlisted explosion damage",
+	"ce_explosion_dmg_desc" : "amount added/reduced from all other explosions\n(negative reduces damage, positive increases it).",
+
+	"ce_ar_dmg_title" : "arbiter damage",
+	"ce_ar_dmg_desc" : "amount added/reduced from the arbiter explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_bs_dmg_title" : "basilisk damage",
+	"ce_bs_dmg_desc" : "amount added/reduced from the basilisk explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_cp_dmg_title" : "china puff damage",
+	"ce_cp_dmg_desc" : "amount added/reduced from the china puff explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_c4_dmg_title" : "compact 40 damage",
+	"ce_c4_dmg_desc" : "amount added/reduced from the compact 40 explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_gl_dmg_title" : "gl40 damage",
+	"ce_gl_dmg_desc" : "amount added/reduced from the gl40 explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_pg_dmg_title" : "piglet damage",
+	"ce_pg_dmg_desc" : "amount added/reduced from the piglet explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_cm_dmg_title" : "commando 101 damage",
+	"ce_cm_dmg_desc" : "amount added/reduced from the commando 101 explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_hr_dmg_title" : "hrl 7 damage",
+	"ce_hr_dmg_desc" : "amount added/reduced from the hrl 7 explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_ab_dmg_title" : "airbow damage",
+	"ce_ab_dmg_desc" : "amount added/reduced from the airbow explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_lb_dmg_title" : "english longbow damage",
+	"ce_lb_dmg_desc" : "amount added/reduced from the english longbow explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_hc_dmg_title" : "heavy crossbow damage",
+	"ce_hc_dmg_desc" : "amount added/reduced from the heavy crossbow explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_lc_dmg_title" : "light crossbow damage",
+	"ce_lc_dmg_desc" : "amount added/reduced from the light crossbow explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_pc_dmg_title" : "pistol crossbow damage",
+	"ce_pc_dmg_desc" : "amount added/reduced from the pistol crossbow explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_pb_dmg_title" : "plainsrider bow damage",
+	"ce_pb_dmg_desc" : "amount added/reduced from the plainsrider bow explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_sb_dmg_title" : "snowball damage",
+	"ce_sb_dmg_desc" : "amount added/reduced from the snowball explosion\n(negative reduces damage, positive increases it).",
+
+	"ce_sg_dmg_title" : "shotgun HE damage",
+	"ce_sg_dmg_desc" : "amount added/reduced from shotgun HE round explosions\n(negative reduces damage, positive increases it)."
+}

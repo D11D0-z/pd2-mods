@@ -1,0 +1,10 @@
+<materials version="3">
+	<material name="nmh_wheelchair" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_nmh/props/nmh_prop_hospital_wheelchair/nmh_prop_hospital_wheelchair_df" />
+		<bump_normal_texture file="units/pd2_dlc_nmh/props/nmh_prop_hospital_wheelchair/nmh_prop_hospital_wheelchair_nm" />
+	</material>
+	<material name="nmh_wheelchair_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_nmh/props/nmh_prop_hospital_wheelchair/nmh_prop_hospital_wheelchair_df" mip="4" />
+		<bump_normal_texture file="units/pd2_dlc_nmh/props/nmh_prop_hospital_wheelchair/nmh_prop_hospital_wheelchair_nm" mip="4" />
+	</material>
+</materials>

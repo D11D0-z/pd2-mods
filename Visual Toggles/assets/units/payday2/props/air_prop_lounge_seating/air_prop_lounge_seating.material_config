@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="mat_seating" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_lounge_seating/air_prop_lounge_seating_df"/>
+    </material>
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+</materials>

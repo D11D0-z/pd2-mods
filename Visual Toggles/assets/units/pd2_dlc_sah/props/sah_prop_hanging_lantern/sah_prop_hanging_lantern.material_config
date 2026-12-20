@@ -1,0 +1,19 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_glass" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_hanging_lantern/sah_prop_hanging_lantern_alpha_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_prop_hanging_lantern/sah_prop_hanging_lantern_alpha_nm" mip="1"/>
+        <self_illumination_texture file="units/pd2_dlc_sah/props/sah_prop_hanging_lantern/sah_prop_hanging_lantern_alpha_df" mip="1"/>
+        <variable type="scalar" name="il_multiplier" value="match"/>
+        <variable type="scalar" name="il_bloom" value="6.479000307736"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:OPACITY_TEXTURE" name="mat_alpha" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_hanging_lantern/sah_prop_hanging_lantern_alpha_df" mip="1"/>
+        <opacity_texture file="units/pd2_dlc_sah/props/sah_prop_hanging_lantern/sah_prop_hanging_lantern_alpha_op" mip="1"/>
+        <variable type="scalar" name="alpha_ref" value="0.33900001610164"/>
+    </material>
+    <material name="mat_haning_lantern" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2" decal_material="metal">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_hanging_lantern/sah_hanging_lantern_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_prop_hanging_lantern/sah_hanging_lantern_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/props/sah_prop_hanging_lantern/sah_hanging_lantern_gsma" mip="1"/>
+    </material>
+</materials>

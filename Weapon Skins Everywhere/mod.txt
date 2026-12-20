@@ -1,0 +1,25 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-weapon-skins-everywhere", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-weapon-skins-everywhere.json" } } ],
+	"name": "Weapon Skins Everywhere",
+	"description": "Weapon colors (and optionally other skins), weapon skins on melee weapons, and skins saved per profile instead of per weapon.",
+	"author": "",
+	"version": "1.0",
+	"priority": 0,
+	"blt_version": 2,
+	"hooks": [
+		{ "hook_id": "lib/tweak_data/blackmarkettweakdata", "script_path": "lua/tweak.lua" },
+		{ "hook_id": "lib/setups/setup", "script_path": "lua/melee.lua" },
+		{ "hook_id": "lib/managers/blackmarketmanager", "script_path": "lua/profiles.lua" },
+		{ "hook_id": "lib/managers/multiprofilemanager", "script_path": "lua/mpm.lua" },
+		{ "hook_id": "lib/units/cameras/fpcameraplayerbase", "script_path": "lua/melee.lua" },
+		{ "hook_id": "lib/managers/menu/menuscenemanager", "script_path": "lua/melee.lua" },
+		{ "hook_id": "lib/managers/menumanager", "script_path": "lua/menu.lua" },
+		{ "hook_id": "lib/managers/menu/blackmarketgui", "script_path": "lua/bmgui.lua" },
+		{ "hook_id": "lib/managers/blackmarketmanager", "script_path": "lua/colornode.lua" },
+		{ "hook_id": "lib/managers/menu/renderers/menunodecustomizeweaponcolorgui", "script_path": "lua/colornode.lua" },
+		{ "hook_id": "lib/managers/menumanagerpd2", "script_path": "lua/colornode.lua" },
+		{ "hook_id": "lib/managers/menu/playerinventorygui", "script_path": "lua/inventory.lua" },
+		{ "hook_id": "lib/managers/menumanager", "script_path": "lua/net.lua" },
+		{ "hook_id": "lib/units/beings/player/huskplayermovement", "script_path": "lua/net.lua" }
+	]
+}

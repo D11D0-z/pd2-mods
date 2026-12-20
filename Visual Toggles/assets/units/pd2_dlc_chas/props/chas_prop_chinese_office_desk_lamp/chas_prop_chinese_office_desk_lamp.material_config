@@ -1,0 +1,11 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_desk_lamp" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_office_desk_lamp/chas_prop_chinese_office_desk_lamp_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_office_desk_lamp/chas_prop_chinese_office_desk_lamp_nm"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_office_desk_lamp/chas_prop_chinese_office_desk_lamp_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_desk_lamp_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_office_desk_lamp/chas_prop_chinese_office_desk_lamp_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_office_desk_lamp/chas_prop_chinese_office_desk_lamp_nm" mip="4"/>
+    </material>
+</materials>

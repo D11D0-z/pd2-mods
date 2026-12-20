@@ -1,0 +1,10 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_train" version="2">
+        <diffuse_texture file="units/pd2_dlc_cro/eus_vehicle_train_cargo_carriage_vault/eus_vehicle_train_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_cro/eus_vehicle_train_cargo_carriage_vault/eus_vehicle_train_nm" />
+        <material_texture file="units/pd2_dlc_chill/props/chl_props_trophies/chl_props_trophies_train_gsma" />
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_ao" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_mullplan/ch_int_mullplan_circle_df" mip="1"/>
+    </material>
+</materials>

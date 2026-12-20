@@ -1,0 +1,20 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_painting" version="2">
+        <diffuse_texture file="units/pd2_dlc_rsu/props/rsu_prop_john_cleese_painting/rsu_prop_john_cleese_painting_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rsu/props/rsu_prop_john_cleese_painting/rsu_prop_john_cleese_painting_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_rsu/props/rsu_prop_john_cleese_painting/rsu_prop_john_cleese_painting_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_painting_plaque" version="2">
+        <diffuse_texture file="units/pd2_dlc_rsu/props/rsu_prop_john_cleese_painting/rsu_prop_john_cleese_painting_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rsu/props/rsu_prop_john_cleese_painting/rsu_prop_john_cleese_painting_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_rsu/props/rsu_prop_john_cleese_painting/rsu_prop_john_cleese_painting_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE" name="mat_back_canvas" version="2">
+        <diffuse_texture file="units/pd2_dlc_rsu/props/rsu_prop_john_cleese_painting/tiling_panting_canvas_df"/>
+        <material_texture file="units/pd2_dlc_rsu/props/rsu_prop_john_cleese_painting/tiling_panting_canvas_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE" name="mat_wwod" version="2">
+        <diffuse_texture file="units/pd2_dlc_rsu/props/rsu_prop_john_cleese_painting/rsu_mahogany_wood_df"/>
+        <material_texture file="units/pd2_dlc_rsu/props/rsu_prop_john_cleese_painting/rsu_mahogany_wood_gsma"/>
+    </material>
+</materials>

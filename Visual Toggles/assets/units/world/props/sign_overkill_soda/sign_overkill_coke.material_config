@@ -1,0 +1,5 @@
+<materials version="3">
+    <material name="overkill_soda" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/world/props/sign_overkill_soda/sign_overkill_soda_df"/>
+    </material>
+</materials>

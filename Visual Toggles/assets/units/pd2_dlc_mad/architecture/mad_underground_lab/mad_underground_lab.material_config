@@ -1,0 +1,138 @@
+<materials version="3">
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material name="mat_are_off_int_floor_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_off_int_floor_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_off_int_floor_01_nm"/>
+    </material>
+    <material name="mat_are_off_int_floor_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_off_int_floor_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_off_int_floor_02_nm"/>
+    </material>
+    <material name="mat_are_off_int_floor_04" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_off_int_floor_04_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_off_int_floor_01_nm"/>
+    </material>
+    <material name="mat_are_off_int_wall_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_off_int_wall_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_off_int_wall_01_nm"/>
+    </material>
+    <material name="mat_are_off_int_wall_04" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_off_int_wall_04_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_off_int_wall_04_nm"/>
+    </material>
+    <material name="mat_are_off_int_ceiling_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_off_int_ceiling_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_off_int_ceiling_02_nm"/>
+    </material>
+    <material name="mat_temp" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm"/>
+    </material>
+    <material name="mat_int_orange_tint" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_orange_tint_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_orange_tint_nm"/>
+        <variable value="0.20000000298023" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_int_green_wall" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_green_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_green_wall_nm"/>
+    </material>
+    <material name="mat_int_white_ceiling" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_white_ceiling_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_white_ceiling_nm"/>
+    </material>
+    <material name="mat_window_frame" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_off_int_window_frame_lab_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm"/>
+    </material>
+    <material name="mat_lamp" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_int_lamp_df"/>
+        <self_illumination_texture file="units/payday2/architecture/are/are_int_lamp_il"/>
+        <variable value="megatron" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mat_int_white_plastic" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_white_plastic_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_white_plastic_nm"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP" decal_material="glass_unbreakable" version="2" name="mat_are_off_int_glass_02">
+        <variable value="2 0.85 1" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_platform_glass_op"/>
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_platform_glass_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_platform_glass_nm"/>
+        <reflection_texture file="environments/cubemaps/cubemap_arena_gensec" type="cubemap"/>
+    </material>
+    <material name="mat_are_off_int_floor_03" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_off_int_floor_03_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_off_int_floor_03_nm"/>
+    </material>
+    <material name="mat_int_lab_wall" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_lab_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_lab_wall_nm"/>
+    </material>
+    <material name="mat_int_railing_add" render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_railing_mount_df"/>
+        <variable value="dimlight" type="scalar" name="intensity"/>
+    </material>
+    <material name="mat_int_aluminium" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_aluminium_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_aluminium_nm"/>
+    </material>
+    <material name="mat_int_concrete" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_concrete_nm"/>
+    </material>
+    <material name="mat_int_aluminium_blend" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_aluminium_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_dirt_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_dirt_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_aluminium_nm"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_dirt_nm"/>
+    </material>
+    <material name="mat_int_lab_wall_blend" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_lab_wall_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_dirt_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_lab_wall_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_lab_wall_nm"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_dirt_nm"/>
+    </material>
+    <material name="mat_int_bright_metal" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_bright_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_bright_metal_nm"/>
+    </material>
+    <material name="mat_int_concrete_blend" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_wet_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_mask_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_nm"/>
+        <normal_layer0_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_nm"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE" decal_material="glass_breakable" version="2" name="mat_int_breakable_glass">
+        <variable value="2 1 1" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/pd2_dlc2/csgo_models/props_windows/window_uban_apt_glass_op"/>
+        <diffuse_texture file="units/pd2_dlc2/csgo_models/props_windows/window_uban_apt_glass_df"/>
+        <reflection_texture file="units/payday2/cubemaps/cubemap_carshop_indoor" type="cubemap"/>
+        <variable value="10 4000 0" type="vector3" name="opacity_fade"/>
+    </material>
+    <material name="mat_int_grating" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_grating_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_grating_nm"/>
+    </material>
+    <material name="mat_int_ceiling_blend" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_concrete_ceiling_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_concrete_ceiling_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_concrete_ceiling_clean_df"/>
+        <variable value="0.28999999165535 0.90000003576279 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_concrete_ceiling_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_concrete_ceiling_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_concrete_ceiling_clean_gsma"/>
+    </material>
+    <material name="mat_int_red_plastic" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_red_plastic_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_white_plastic_nm"/>
+    </material>
+    <material name="mat_ind_ext_level_metal_net" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:RL_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_metal_net_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_metal_net_nm"/>
+        <opacity_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_metal_net_alpha_df"/>
+    </material>
+</materials>

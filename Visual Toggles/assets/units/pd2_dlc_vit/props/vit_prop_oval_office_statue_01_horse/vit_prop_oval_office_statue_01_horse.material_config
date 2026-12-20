@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_prop_statue_01_horse" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_statue_01_horse/vit_prop_oval_office_statue_01_horse_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_statue_01_horse/vit_prop_oval_office_statue_01_horse_nm"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_statue_01_horse/vit_prop_oval_office_statue_01_horse_gsma"/>
+    </material>
+</materials>

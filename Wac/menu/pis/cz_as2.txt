@@ -1,0 +1,45 @@
+{
+	"menu_id" : "wac_menu_pis_cz_as2",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_czech",
+	"items" : [
+		{
+			"title" : "bm_wp_czech_m_extended",
+			"id" : "text_bm_wp_czech_m_extended",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_replace_cz_as2_magext",
+			"title" : "",
+			"callback" : "callback_toggle_replace_cz_as2_magext",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g18c_m_mag_17rnd"
+			],
+			"value" : "replace_cz_as2_magext",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_czech_s_standard",
+			"id" : "text_bm_wp_czech_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_replace_cz_as2_stock",
+			"title" : "",
+			"callback" : "callback_toggle_replace_cz_as2_stock",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_s_standard"
+			],
+			"value" : "replace_cz_as2_stock",
+			"default_value" : 1
+		}
+	]
+}

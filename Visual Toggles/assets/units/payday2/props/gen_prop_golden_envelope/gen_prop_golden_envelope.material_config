@@ -1,0 +1,14 @@
+<materials version="3">
+    <material name="mat_envelope" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_golden_envelope/gen_prop_golden_envelope_df"/>
+        <bump_normal_texture file="units/payday2/props/gen_prop_golden_envelope/gen_prop_golden_envelope_nm"/>
+        <variable value="0.10500000417233" type="scalar" name="glossiness_control"/>
+    </material>
+    
+    <material name="mat_contour" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" unique="true" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable value="0 1 0" type="vector3" name="contour_color"/>
+        <variable value="o" type="scalar" name="contour_opacity"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+</materials>

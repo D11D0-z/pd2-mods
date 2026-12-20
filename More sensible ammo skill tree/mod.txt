@@ -1,0 +1,19 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-more-sensible-ammo-skill-tree", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-more-sensible-ammo-skill-tree.json" } } ],
+  "name": "More sensible ammo skill tree",
+  "description": "",
+  "author": "",
+  "contact": "",
+  "blt_version": 2,
+  "version": "1.0",
+  "hooks": [
+    {
+      "hook_id": "lib/tweak_data/skilltreetweakdata",
+      "script_path": "mod.lua"
+    },
+    {
+      "hook_id": "lib/managers/skilltreemanager",
+      "script_path": "points_fix.lua"
+    }
+  ]
+}

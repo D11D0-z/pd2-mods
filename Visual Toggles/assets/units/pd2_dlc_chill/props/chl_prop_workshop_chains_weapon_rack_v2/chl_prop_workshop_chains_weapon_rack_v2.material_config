@@ -1,0 +1,18 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_metal_rack" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_chains_weapon_rack_v2/chl_prop_workshop_chains_weapon_rack_v2_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_chains_weapon_rack_v2/chl_prop_workshop_chains_weapon_rack_v2_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_chains_weapon_rack_v2/chl_prop_workshop_chains_weapon_rack_v2_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_metal_rack_lod1" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_chains_weapon_rack_v2/chl_prop_workshop_chains_weapon_rack_v2_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_chains_weapon_rack_v2/chl_prop_workshop_chains_weapon_rack_v2_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_chains_weapon_rack_v2/chl_prop_workshop_chains_weapon_rack_v2_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_metal_rack_lod2" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_chains_weapon_rack_v2/chl_prop_workshop_chains_weapon_rack_v2_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_chains_weapon_rack_v2/chl_prop_workshop_chains_weapon_rack_v2_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_chains_weapon_rack_v2/chl_prop_workshop_chains_weapon_rack_v2_gsma"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

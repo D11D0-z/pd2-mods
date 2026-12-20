@@ -1,0 +1,122 @@
+<materials version="3">
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+
+    <!-- Interior -->
+    <material name="mat_ceiling_steel" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_ceiling/ind_cardealership_ceiling_steel_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_ceiling/ind_cardealership_ceiling_steel_nm"/>
+    </material>
+    <material name="mat_ceiling_steel_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_ceiling/ind_cardealership_ceiling_steel_df" mip="5"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_ceiling/ind_cardealership_ceiling_steel_nm" mip="5"/>
+    </material>
+
+    <material name="mat_int_white_walls" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_wall_white_df" />
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_wall_white_nm" />
+    </material>
+	<material name="mat_int_white_walls_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_wall_white_df" mip="5"/>
+		<bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_wall_white_nm" mip="5"/>
+	</material>
+
+    <material name="mat_floor_carpet" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_floor_carpet_df" />
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_floor_carpet_nm" />
+    </material>
+	<material name="mat_floor_carpet_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_floor_carpet_df" mip="5"/>
+		<bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_floor_carpet_nm" mip="5"/>
+	</material>
+
+    <material name="mat_floor_stone" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_floor_stone_df" />
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_floor_stone_nm" />
+    </material>
+	<material name="mat_floor_stone_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_floor_stone_df" mip="5"/>
+		<bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_floor_stone_nm" mip="5"/>
+	</material>
+
+    <material name="mat_white" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_white_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_white_nm"/>
+    </material>
+    <material name="mat_white_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_white_df" mip="5"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_white_nm" mip="5"/>
+    </material>
+	
+	<!-- Exterior -->
+    <material name="mat_concrete" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_concrete_nm"/>
+    </material>
+
+    <material name="mat_concrete_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_concrete_df" mip="5"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_concrete_nm" mip="5"/>
+    </material>
+
+    <material name="mat_roof" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_nm"/>
+    </material>
+    <material name="mat_roof_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_df" mip="5" />
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_nm" mip="5" />
+    </material>
+
+    <material name="mat_panels" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_panels_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_panels_nm"/>
+    </material>
+    <material name="mat_panels_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_panels_df" mip="5"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_panels_nm" mip="5"/>
+    </material>
+
+    <material name="mat_diner_sidewalk" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_jerry/terrain/jry_sidewalk_df"/>
+        <bump_normal_texture file="units/pd2_dlc_jerry/terrain/jry_sidewalk_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_jerry/terrain/jry_gravel_path_df"/>
+        <variable value="0.20000000298023 0.30000001192093 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_jerry/terrain/jry_gravel_path_nm"/>
+        <material_texture file="units/pd2_dlc_jerry/terrain/jry_sidewalk_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_jerry/terrain/jry_gravel_path_gsma"/>
+    </material>
+	<material name="mat_diner_sidewalk_lod_1" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_jerry/terrain/jry_sidewalk_df" mip="5"/>
+        <bump_normal_texture file="units/pd2_dlc_jerry/terrain/jry_sidewalk_nm" mip="5"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_jerry/terrain/jry_gravel_path_df" mip="5"/>
+        <variable value="0.20000000298023 0.30000001192093 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_jerry/terrain/jry_gravel_path_nm" mip="5"/>
+        <material_texture file="units/pd2_dlc_jerry/terrain/jry_sidewalk_gsma" mip="5"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_jerry/terrain/jry_gravel_path_gsma" mip="5"/>
+    </material>
+
+    <material name="mat_aluminium" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_aluminium_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_aluminium_nm"/>
+    </material>
+    <material name="mat_aluminium_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_aluminium_df" mip="5"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_aluminium_nm" mip="5"/>
+    </material>
+
+<!--     <material name="mat_wall" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/str_ext_park/str_ext_park_wall_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc1/architecture/str_ext_park/str_ext_park_wall_01_nm"/>
+    </material>
+ -->    
+	<!-- Garage -->
+    <material name="mat_garage_concrete_a" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_concrete_df"/>
+    </material>
+    <material name="mat_garage_concrete_a_lod_1" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_concrete_df" mip="3"/>
+    </material>
+    <material name="mat_garage_concrete_a_lod_2" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_concrete_df" mip="5"/>
+    </material>
+</materials>

@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_cowskin_rug" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/props/ranc_prop_cowskin_rug/ranc_prop_cowskin_rug_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/props/ranc_prop_cowskin_rug/ranc_prop_cowskin_rug_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/props/ranc_prop_cowskin_rug/ranc_prop_cowskin_rug_gsma"/>
+    </material>
+</materials>

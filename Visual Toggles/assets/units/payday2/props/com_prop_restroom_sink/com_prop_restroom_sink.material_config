@@ -1,0 +1,5 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_restroom_sink" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_restroom_sink/com_prop_restroom_sink_df"/>
+    </material>
+</materials>

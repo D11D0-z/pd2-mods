@@ -1,0 +1,45 @@
+{
+	"menu_id" : "wac_menu_spec_m79",
+	"parent_menu_id" : "wac_menu_spec",
+	"title" : "bm_w_gre_m79",
+	"items" : [
+		{
+			"title" : "bm_wp_m79_barrel_short",
+			"id" : "text_bm_wp_m79_barrel_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m79sawoffb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m79sawoffb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_m79sawoffb",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_gre_m79_s_leather",
+			"id" : "text_bm_wp_gre_m79_s_leather",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m79sawoffst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m79sawoffst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_m79sawoffst",
+			"default_value" : 1
+		}
+	]
+}

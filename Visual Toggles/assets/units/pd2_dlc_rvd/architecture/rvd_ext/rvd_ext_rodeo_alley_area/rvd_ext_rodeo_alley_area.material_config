@@ -1,0 +1,176 @@
+<materials version="3">
+    <material render_template="generic:VERTEX_COLOR" name="mat_blinn" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_fence" version="2">
+        <diffuse_texture file="units/pd2_dlc_run/props/run_prop_fence_01/run_prop_fence_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_run/props/run_prop_fence_01/run_prop_fence_01_nm"/>
+    </material>
+    <material name="mat_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE" version="2" src="GLOBAL">
+        <variable type="vector3" name="fresnel_settings" value="2 0 0.37000000476837"/>
+        <opacity_texture file="units/glass/window_glass/window_op_texture_01_op"/>
+        <diffuse_texture file="units/glass/window_glass/window_glass_gray_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="opacity_fade" value="4572 4385 0"/>
+    </material>
+    <material name="mat_glass_covered" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" version="2" src="GLOBAL">
+        <opacity_texture file="units/payday2/architecture/hcm/hcm_int_01_glass_op"/>
+        <diffuse_texture file="units/payday2/architecture/hcm/hcm_int_01_glass_df"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="10 10000 0"/>
+        <reflection_texture file="units/pd2_dlc_rvd/environments/cubemaps/cubemap_rvd_stage2" type="cubemap"/>
+        <variable type="vector3" name="fresnel_settings" value="1.0799999237061 1 1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_plywood" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_plywood_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_plywood_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_police_tape" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_rodeo_alley_area/rvd_ext_yellow_police_tape_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_rodeo_alley_area/rvd_ext_yellow_police_tape_nm"/>
+    </material>
+    <material render_template="generic" name="mat_white_tape" version="2"/>
+    <material render_template="generic:BLUE_MASK_TINT:DIFFUSE_TEXTURE:NORMALMAP" name="mat_marquee" version="2">
+        <variable type="vector3" name="tint_color" value="0.40944880247116 0.40944880247116 0.40944880247116"/>
+        <diffuse_texture file="units/world/architecture/street/marquee/marquee01_df"/>
+        <bump_normal_texture file="units/world/architecture/street/marquee/marquee01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_building_top_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_rodeo_alley_area/rvd_ext_rodeo_alley_area_building_top_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_rodeo_alley_area/rvd_ext_rodeo_alley_area_building_top_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_gold" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_bedroom_ceiling_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_standard_building" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_backdrop_building_overlay_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_backdrop_building_overlay_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_backdrop_building_overlay_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_standard_building_vxtc" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_backdrop_building_overlay_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_backdrop_building_overlay_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_black_fabric_awning_vxtc" version="2">
+        <diffuse_texture file="units/payday2/props/test_mus_area/white_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_fabric_awning_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_standard_building_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_c_ext_bottom_df_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_ext/gov_c_ext_bottom_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_metal_lock" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_lock_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_lock_metal_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_rvd_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_road_and_path_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_road_and_path_nm" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_marble_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_marble_floor_dark_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_marble_floor_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_marble_floor_dark_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="rvd_construction_store_pattern" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_construction_store_pattern_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_construction_store_pattern_nm"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF" name="rvd_construction_store_logo" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_construction_store_logo_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.48200002289377"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="rvd_construction_store_icons" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_rodeo_alley_area/rvd_construction_store_icons_df"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_FADE" name="mat_glass_shattered" version="2">
+        <variable type="vector3" name="fresnel_settings" value="1.8399999141693 0.41999998688698 0.46999999880791"/>
+        <opacity_texture file="units/payday2/glass/glass_shattered_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_shattered_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="opacity_fade" value="4572 4385 0"/>
+        <bump_normal_texture file="units/payday2/glass/glass_shattered_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_standard_building_03" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_wall_marble_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_wall_marble_tiles_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_standard_building_03_vxtc" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_wall_marble_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_wall_marble_tiles_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_hand_rail_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_hand_rail_nm"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mull" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_mullplan/ch_int_mullplan_circle_df"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:OPACITY_TEXTURE" name="mat_tiling_window_pattern" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_rodeo_alley_window_pattern_df"/>
+        <opacity_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_rodeo_alley_window_pattern_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.99900004744995"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_facade_pattern" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_rodeo_alley_area/rvd_ext_rodeo_alley_facade_pattern_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_rodeo_alley_area/rvd_ext_rodeo_alley_facade_pattern_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_metal_black" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_metal_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_metal_black_vxtc" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_metal_nm"/>
+    </material>
+    <material decal_material="concrete" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:NORMALMAP:VERTEX_COLOR" name="mat_cobble_stone_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_cobble_stone_v2_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_cobble_stone_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_cobble_stone_df"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_cobble_stone_nm"/>
+        <variable type="vector3" name="blend_control" value="0.55000001192093 0.90000003576279 0"/>
+        <reflection_texture file="environments/cubemaps/cubemap_bank_01" type="cubemap"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_black_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_marble_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_black_marble_vxtc" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_marble_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="blinn23" version="2"/>
+    <material render_template="effect:DIFFUSE0_TEXTURE" name="mat_logo_breffuet" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_rodeo_alley_area/rvd_ext_backdrop_building_logo_breffuet_df"/>
+        <variable type="scalar" name="intensity" value="dimlight"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_marbel_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_backdrop_building_overlay_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_stone_wall/rvd_ext_v_stoce_balcony_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_backdrop_building_overlay_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rvd_rodeo_pavement" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_road_sidewalk_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_road_sidewalk_tiles_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_road_sidewalk_tiles_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_rvd_road_sidewalk_slate" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_road_sidewalk_slate_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_road_sidewalk_slate_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_road_sidewalk_slate_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_marquee03" version="2">
+        <diffuse_texture file="units/world/architecture/street/marquee/marquee_2_df"/>
+    </material>
+    <material name="mat_ground_trim_end_building" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" version="2" src="GLOBAL">
+        <diffuse_texture file="units/payday2/architecture/hcm_e_ext/hcm_e_ext_bottom_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_e_ext/hcm_e_ext_bottom_nm"/>
+    </material>
+    <material render_template="generic:VERTEX_COLOR" name="blinn26" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_sidewalk_tile" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_road_sidewalk_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_road_sidewalk_tiles_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_standard_building_02_vxtc" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_c_ext_bottom_df_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_ext/gov_c_ext_bottom_nm"/>
+    </material>
+</materials>

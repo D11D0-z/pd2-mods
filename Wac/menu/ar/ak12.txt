@@ -1,0 +1,113 @@
+{
+	"menu_id" : "wac_menu_ar_ak12",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_ak12",
+	"items" : [
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_ak12pbs1",
+			"title" : "wac_replace_uniquesupp_title",
+			"callback" : "callback_toggle_replace_ak12pbs1",
+			"value" : "replace_ak12pbs1",
+			"default_value" : false
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_ak12flashhider",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_ak12flashhider",
+			"value" : "replace_ak12flashhider",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_ak12stndgrip",
+			"title" : "wac_replace_usestndgrip_title",
+			"callback" : "callback_toggle_replace_ak12stndgrip",
+			"value" : "replace_ak12stndgrip",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_upg_ak_m_quad",
+			"id" : "text_bm_wp_upg_ak_m_quad",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ak12quad",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ak12quad",
+			"items" : [
+				"wac_default_multi",
+				"bm_w_rpk",
+				"bm_wp_aa12_mag_drum",
+				"bm_w_ak12",
+				"bm_w_ak74",
+				"bm_w_akm",
+				"bm_wp_upg_ak_m_uspalm"
+			],
+			"value" : "replace_ak12quad",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_ak_m_uspalm",
+			"id" : "text_bm_wp_upg_ak_m_uspalm",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ak12uspalm",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ak12uspalm",
+			"items" : [
+				"wac_default_multi",
+				"bm_w_ak12",
+				"bm_w_ak74",
+				"bm_w_akm"
+			],
+			"value" : "replace_ak12uspalm",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_ak_m_quick",
+			"id" : "text_bm_wp_ak_m_quick",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ak12magpulassist",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ak12magpulassist",
+			"items" : [
+				"wac_default_multi",
+				"bm_w_ak12",
+				"bm_w_ak74",
+				"bm_w_akm",
+				"bm_wp_upg_ak_m_uspalm",
+				"bm_wp_upg_ak_m_quad"
+			],
+			"value" : "replace_ak12magpulassist",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_ak12stock",
+			"title" : "wac_replace_usestndst_title",
+			"callback" : "callback_toggle_replace_ak12stock",
+			"value" : "replace_ak12stock",
+			"default_value" : false
+		}
+	]
+}

@@ -1,0 +1,6 @@
+{
+	"namelabel_size_slider" : "Name Label Size",
+	"namelabel_options_desc" : "Adjust Name Label Size"
+	"namelabel_reduction_desc" : "Adjust Name Label Size, it is applied after the restart of the heist",
+	"namelabel_reduction_title" : "Size"
+}

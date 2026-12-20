@@ -1,0 +1,24 @@
+<materials version="3">
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+	<material name="mat_res_apartment_corridor_floor_int_05" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_floor_int_05_dirt_df"/>
+		<diffuse_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_floor_int_05_df"/>
+		<diffuse_layer1_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_floor_int_05_mask_df"/>
+		<bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_floor_int_05_nm"/>
+		<normal_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_floor_int_05_nm"/>
+	</material>
+	<material name="mat_res_apartment_ceiling_int_01" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_ceiling_int_01_dirt_df"/>
+		<diffuse_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_ceiling_int_01_df"/>
+		<diffuse_layer1_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_ceiling_int_01_mask_df"/>
+		<bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_ceiling_int_01_nm"/>
+		<normal_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_ceiling_int_01_nm"/>
+	</material>
+	<material name="mat_res_apartment_wall_int_05" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_wall_int_05_dirt_df"/>
+		<diffuse_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_wall_int_05_df"/>
+		<diffuse_layer1_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_wall_int_01_mask_df"/>
+		<bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_wall_int_01_nm"/>
+		<normal_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_wall_int_01_nm"/>
+	</material>
+</materials>

@@ -1,0 +1,10 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:VERTEX_COLOR" name="mat_skyscraper_15" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_15/pent_ext_bdrop_skyscraper_15_df"/>
+        <material_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_15/pent_ext_bdrop_skyscraper_15_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_15/pent_ext_bdrop_skyscraper_15_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_15/pent_ext_bdrop_skyscraper_15_il"/>
+        <variable type="scalar" name="il_bloom" value="4.1460001969244"/>
+        <variable type="scalar" name="il_multiplier" value="searchlight"/>
+    </material>
+</materials>

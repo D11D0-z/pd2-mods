@@ -1,0 +1,48 @@
+<materials version="3" group="grain_train">
+    <material name="mat_chw_prop_grain_car_metal" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_chew/props/chw_prop_grain_car/chw_prop_grain_car_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chew/props/chw_prop_grain_car/chw_prop_grain_car_metal_nm"/>
+        <variable value="0.48000001907349" type="scalar" name="alpha_ref"/>
+        <opacity_texture file="units/pd2_dlc_chew/props/chw_prop_grain_car/chw_prop_grain_car_metal_op"/>
+    </material>
+    <material name="mat_chw_vehicle_train_carriage_bottom" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_dark/props/drk_vehicle_train_carriage/drk_vehicle_train_carriage_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dark/props/drk_vehicle_train_carriage/drk_vehicle_train_carriage_nm"/>
+    </material>
+    <material name="mat_chw_vehicle_train_decal" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF" version="2">
+        <diffuse_texture file="units/pd2_dlc_dark/props/drk_vehicle_train_carriage/drk_vehicle_train_carriage_decal_df"/>
+        <variable value="0" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_chw_vehicle_train_wheel" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_dark/props/drk_vehicle_train_carriage/drk_vehicle_train_wheels_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dark/props/drk_vehicle_train_carriage/drk_vehicle_train_wheels_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material name="mat_chw_prop_grain_car_decal" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_chew/props/chw_prop_grain_car/chw_prop_grain_car_logo_df"/>
+    </material>
+    <material name="mat_metal_floor_anti_slip" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_rusty_df"/>
+        <variable value="0.14000000059605 0.5 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_rusty_nm"/>
+        <material_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_rusty_gsma"/>
+    </material>
+    <material name="mat_metal_trim" render_template="generic:BLEND_DIFFUSE:BLEND_DIFFUSE_UV2:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:BLEND_NORMAL_UV2:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_chew/props/chw_prop_coal_car/chw_train_coal_metal_trim_white_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chew/props/chw_prop_coal_car/chw_train_coal_metal_trim_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_df"/>
+        <variable value="0.20000000298023 0.20000000298023 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_nm"/>
+        <material_texture file="units/pd2_dlc_chew/props/chw_prop_coal_car/chw_train_coal_metal_trim_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_df"/>
+        <reflection_texture global_texture="current_global_texture" type="cube"/>
+    </material>
+    <material name="mat_metal_decorations_decal" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_train_metal_decoration_green_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_train_metal_decoration_nm"/>
+        <material_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_train_metal_decoration_gsma"/>
+    </material>
+</materials>

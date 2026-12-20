@@ -1,0 +1,5 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:INSTANCED" name="mat_nmh_interior_props" version="2">
+        <diffuse_texture file="units/pd2_dlc_nmh/architecture/textures/nmh_architecture_interior_props_ras_df"/>
+    </material>
+</materials>

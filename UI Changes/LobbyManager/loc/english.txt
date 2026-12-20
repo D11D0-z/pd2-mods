@@ -1,0 +1,12 @@
+{
+	"lm_menu_lobby_name":       "Lobby Name",
+	"lm_menu_lobby_name_help":  "Type a custom lobby name and press Enter to apply. Leave blank if want use your Steam username.",
+	"lm_menu_max_players":      "Max Players",
+	"lm_menu_max_players_help": "Maximum number of players allowed in your lobby (1-4). Changes take effect immediately.",
+	"lm_menu_max_bots":         "Max Bots",
+	"lm_menu_max_bots_help":    "Maximum number of AI teammates (0-3). Replaces the on/off toggle. This will take effect immediately.",
+	"lm_menu_min_infamy":       "Min Infamy",
+	"lm_menu_min_infamy_help":  "Minimum infamy rank to join your lobby.",
+	"lm_menu_replace_bots":       "New Players Replace Bots",
+	"lm_menu_replace_bots_help":  "When ON, a player who joins takes an existing bot's slot instead of an empty slot."
+}

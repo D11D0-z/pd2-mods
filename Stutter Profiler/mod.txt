@@ -1,0 +1,35 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-stutter-profiler", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-stutter-profiler.json" } } ],
+	"name" : "Frame Profiler",
+	"description" : "",
+	"author" : "",
+	"version" : "2.0",
+	"blt_version" : 2,
+	"priority" : 1000,
+	"hooks" : [
+		{ "hook_id" : "core/lib/system/coresystem", "script_path" : "lua/loadtimes.lua" },
+		{ "hook_id" : "lib/setups/gamesetup", "script_path" : "lua/profiler.lua" },
+		{ "hook_id" : "lib/setups/menusetup", "script_path" : "lua/profiler.lua" },
+		{ "hook_id" : "lib/managers/menumanager", "script_path" : "lua/menu.lua" }
+	],
+	"keybinds" : [
+		{
+			"keybind_id" : "stutter_profiler_report",
+			"name" : "Frame Profiler: save report",
+			"description" : "Writes the profiler report now and shows a short summary.",
+			"script_path" : "lua/keybind_report.lua",
+			"run_in_menu" : true,
+			"run_in_game" : true,
+			"localized" : false
+		},
+		{
+			"keybind_id" : "stutter_profiler_toggle",
+			"name" : "Frame Profiler: start / stop",
+			"description" : "Turns profiling on or off (the setting is remembered).",
+			"script_path" : "lua/keybind_toggle.lua",
+			"run_in_menu" : true,
+			"run_in_game" : true,
+			"localized" : false
+		}
+	]
+}

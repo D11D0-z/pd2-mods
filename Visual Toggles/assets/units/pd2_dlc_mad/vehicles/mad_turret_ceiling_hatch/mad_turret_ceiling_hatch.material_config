@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="mat_turret_hatch" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/vehicles/mad_turret_ceiling_hatch/mad_turret_ceiling_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/vehicles/mad_turret_ceiling_hatch/mad_turret_ceiling_nm"/>
+    </material>
+</materials>

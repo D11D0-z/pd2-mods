@@ -1,0 +1,163 @@
+<materials version="3">
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material name="mat_temp" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" decal_material="concrete" name="mat_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_dirty_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_dirty_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_df"/>
+        <variable value="0.44999998807907 0.5 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_dirty_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" decal_material="concrete" name="mat_concrete_lod" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_dirty_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_dirty_nm"/>
+        <diffuse_layer0_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_df"/>
+        <variable value="0.44999998807907 0.5 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_dirty_gsma"/>
+        <diffuse_layer2_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" decal_material="concrete" name="mat_concrete_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_floor_dirty_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_dirty_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_floor_df"/>
+        <variable value="0.34999999403954 0.60000002384186 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_floor_dirty_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_floor_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" decal_material="concrete" name="mat_concrete_floor_lod" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_floor_dirty_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_dirty_nm"/>
+        <diffuse_layer0_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_floor_df"/>
+        <variable value="0.34999999403954 0.60000002384186 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_walls_concrete_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_floor_dirty_gsma"/>
+        <diffuse_layer2_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_floor_gsma"/>
+    </material>
+    <material decal_material="metal" name="mat_metal_walls_paralax" version="2" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:NORMALMAP_DEPTH_TEXTURE:NORMALMAP_UV1:PARALLAX:PARALLAX_RELIEF" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_metal_walls_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_metal_walls_dnm"/>
+        <variable value="20" type="scalar" name="parallax_layers"/>
+        <variable value="0.022000001743436" type="scalar" name="parallax_scale"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_metal_walls_gsma"/>
+    </material>
+    <material decal_material="metal" name="mat_metal_walls_paralax_lod" version="2" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:NORMALMAP_DEPTH_TEXTURE:NORMALMAP_UV1:PARALLAX:PARALLAX_RELIEF" src="GLOBAL">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_metal_walls_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_metal_walls_dnm"/>
+        <variable value="20" type="scalar" name="parallax_layers"/>
+        <variable value="0.022000001743436" type="scalar" name="parallax_scale"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_metal_walls_gsma"/>
+    </material>
+    <material name="mat_metal_walls" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_metal_walls_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_metal_walls_dnm"/>
+    </material>
+    <material name="mat_metal_walls_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_metal_walls_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_metal_walls_dnm"/>
+    </material>
+    <material name="mat_rebar" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_construction_rebar_df"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_road_upper_highway_rebar_nm"/>
+    </material>
+    <material name="mat_rebar_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_construction_rebar_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_road_upper_highway_rebar_nm"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:OPACITY_TEXTURE" decal_material="concrete" name="mat_concrete_graffiti" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_graffiti_df"/>
+        <opacity_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_graffiti_op"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:OPACITY_TEXTURE" decal_material="concrete" name="mat_concrete_graffiti_lod" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_graffiti_df"/>
+        <opacity_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_graffiti_op"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GLOSS_CONTROL_VALUE:NORMALMAP" decal_material="concrete" name="mat_concrete_cracks" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_cracks_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_cracks_nm"/>
+        <variable value="0.05800000205636" type="scalar" name="alpha_ref"/>
+        <variable value="0.29000002145767" type="scalar" name="glossiness_control"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GLOSS_CONTROL_VALUE:NORMALMAP" decal_material="concrete" name="mat_concrete_cracks_lod" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_cracks_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_concrete_cracks_nm"/>
+        <variable value="0.05800000205636" type="scalar" name="alpha_ref"/>
+        <variable value="0.29000002145767" type="scalar" name="glossiness_control"/>
+    </material>
+    <material name="mat_plastic" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_plastic_df"/>
+        <bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_plastic_02_nm"/>
+        <variable value="0.015000000596046" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_plastic_lod" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_plastic_df"/>
+        <bump_normal_texture mip="4" file="units/payday2/architecture/res_ext_apartment/res_apartment_plastic_02_nm"/>
+        <variable value="0.015000000596046" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_cables" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm"/>
+    </material>
+    <material name="mat_bunker_floor" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/born_bunker_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/born_bunker_floor_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_bunker/born_bunker_floor_gsma"/>
+    </material>
+    <material name="mat_bunker_floor_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/born_bunker_floor_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/born_bunker_floor_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/born_bunker_floor_gsma"/>
+    </material>
+    <material name="mat_bunker_room" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_room_walls_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_room_walls_nm"/>
+    </material>
+    <material name="mat_bunker_room_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_room_walls_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_room_walls_nm"/>
+    </material>
+    <material name="mat_pipes" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_pipes_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_pipes_nm"/>
+    </material>
+    <material name="mat_pipes_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_pipes_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_pipes_nm"/>
+    </material>
+    <material name="mat_wall_machine" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_wall_machine_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_wall_machine_nm"/>
+    </material>
+    <material name="mat_wall_machine_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_wall_machine_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_wall_machine_nm"/>
+    </material>
+    <material name="mat_metal_bars" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_rust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_rust_nm"/>
+    </material>
+    <material name="mat_metal_bars_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_rust_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_rust_nm"/>
+    </material>
+    <material name="mat_stickers" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2_cash/safes/cola/sticker/sticker_yellow_waring_2_df"/>
+    </material>
+    <material name="mat_stickers_lod" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture mip="4" file="units/payday2_cash/safes/cola/sticker/sticker_yellow_waring_2_df"/>
+    </material>
+    <material name="mat_floor_crap" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_floor_crap_df"/>
+        <variable value="0.25400000810623" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_hatch" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_hatch_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bunker/bor_bunker_hatch_nm"/>
+    </material>
+</materials>

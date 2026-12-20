@@ -1,0 +1,14 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_prison_window" version="2">
+        <diffuse_texture file="units/pd2_dlc_bph/props/bph_prop_prison_window/bph_prop_prison_window_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bph/props/bph_prop_prison_window/bph_prop_prison_window_nm"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" name="mat_glass" version="2">
+        <opacity_texture file="units/glass/window_glass/windows_op_texture_03_op"/>
+        <diffuse_texture file="units/glass/window_glass/window_glass_brown_df"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="8479 1688 0"/>
+        <reflection_texture file="units/pd2_dlc_dah/environments/cubemaps/cubemap_white_highlight_blurry" type="cubemap"/>
+        <variable type="vector3" name="fresnel_settings" value="1.2799999713898 0.61000001430511 0.87000000476837"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

@@ -1,0 +1,15 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-aspect-ratio", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-aspect-ratio.json" } } ],
+	"name": "aspect ratio",
+	"description": "tiktok",
+	"author": "",
+	"contact": "",
+	"version": "1",
+	"priority": 1,
+	"hooks": [
+		{
+			"hook_id": "lib/managers/menumanager",
+			"script_path": "aspectratio.lua"
+		}
+	]
+}

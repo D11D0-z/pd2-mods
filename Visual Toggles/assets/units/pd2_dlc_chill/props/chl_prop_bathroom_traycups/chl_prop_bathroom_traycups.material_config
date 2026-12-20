@@ -1,0 +1,11 @@
+<materials version="3">
+    <material name="mat_traycups" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_bathroom_traycups/chl_prop_bathroom_traycups_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_bathroom_traycups/chl_prop_bathroom_traycups_nm"/>
+    </material>
+    <material name="mat_traycups_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture  file="units/pd2_dlc_chill/props/chl_prop_bathroom_traycups/chl_prop_bathroom_traycups_df" mip="1" />
+        <bump_normal_texture  file="units/pd2_dlc_chill/props/chl_prop_bathroom_traycups/chl_prop_bathroom_traycups_nm" mip="1" />
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

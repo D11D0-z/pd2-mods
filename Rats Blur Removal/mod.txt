@@ -1,0 +1,15 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-rats-blur-removal", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-rats-blur-removal.json" } } ],
+	"name": "Rats Smoke Removal",
+	"description": "Removes smoke from rats.",
+	"author": "",
+	"contact": "",
+	"version": "1",
+	"priority": 0,
+	"hooks": [
+		{
+			"hook_id": "lib/managers/mission/elementblurzone",
+			"script_path": "ratsblurremoval.lua"
+		}
+	]
+}

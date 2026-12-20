@@ -1,0 +1,6 @@
+<materials version="3">
+	<material name="mat_cables" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_ext_apartment_power_cable_df"/>
+        <bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_ext_apartment_power_cable_nm"/>
+    </material>
+</materials>

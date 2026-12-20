@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_chinese_wall_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_wall_trim/chca_prop_chinese_wall_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_wall_trim/chca_prop_chinese_wall_trim_nm"/>
+        <material_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_wall_trim/chca_prop_chinese_wall_trim_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_chinese_wall_trim_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_wall_trim/chca_prop_chinese_wall_trim_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_wall_trim/chca_prop_chinese_wall_trim_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_wall_trim/chca_prop_chinese_wall_trim_gsma"/>
+    </material>
+</materials>

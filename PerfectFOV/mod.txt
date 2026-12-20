@@ -1,0 +1,17 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-perfectfov", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-perfectfov.json" } } ],
+    "name": "Perfect FOV",
+    "description": "Custom FOV, but with actual values instead of a multiplier.",
+    "author": "",
+    "contact": "",
+    "version": "1.0",
+    "image" : "icon.dds",
+	"color" : "0.62 0 0.72",
+    "priority": 10,
+    "blt_version": 2,
+    "hooks": [{
+            "hook_id": "lib/managers/menumanager",
+            "script_path": "lua/init.lua"
+        }
+    ]
+}

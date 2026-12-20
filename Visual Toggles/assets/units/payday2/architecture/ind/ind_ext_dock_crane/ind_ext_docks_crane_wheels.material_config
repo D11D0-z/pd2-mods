@@ -1,0 +1,7 @@
+<materials version="3">
+    <material name="mtr_reachstacker" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BIGPROPS" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_dock_crane/ind_ext_docks_crane_wheels_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_dock_crane/ind_ext_docks_crane_wheels_nm"/>
+    </material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

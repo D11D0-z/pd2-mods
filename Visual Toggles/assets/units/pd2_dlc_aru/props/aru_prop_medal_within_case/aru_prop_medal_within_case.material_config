@@ -1,0 +1,6 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_prop_medal_case" version="2">
+        <diffuse_texture file="units/pd2_dlc_aru/props/aru_prop_medal_within_case/aru_prop_medal_within_case_df"/>
+        <bump_normal_texture file="units/pd2_dlc_aru/props/aru_prop_medal_within_case/aru_prop_medal_within_case_nm"/>
+    </material>
+</materials>

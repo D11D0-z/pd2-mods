@@ -1,0 +1,7 @@
+<materials version="3" group="sand_adrenaline_syringe">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_adrenaline_syringe" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/pickups/sand_pku_adrenaline_syringe/sand_pku_adrenaline_syringe_df"/>
+        <material_texture file="units/pd2_dlc_sand/pickups/sand_pku_adrenaline_syringe/sand_pku_adrenaline_syringe_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/pickups/sand_pku_adrenaline_syringe/sand_pku_adrenaline_syringe_nm"/>
+    </material>
+</materials>

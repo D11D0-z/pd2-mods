@@ -1,0 +1,12 @@
+<materials version="3">
+    <material name="toilet_water" decal_material="water" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/dev_tools/deleted_unit/deleted_unit_df"/>
+    </material>
+    <material name="mtr_toilet" decal_material="ceramic" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <bump_normal_texture file="units/world/props/suburbia_bathroom/toilet_suburbia_nm"/>
+        <diffuse_texture file="units/world/props/suburbia_bathroom/toilet_suburbia_df"/>
+    </material>
+    <material name="mtr_toiletpaper" decal_material="ceramic" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/world/props/suburbia_bathroom/toiletpaper_suburbia_df"/>
+    </material>
+</materials>

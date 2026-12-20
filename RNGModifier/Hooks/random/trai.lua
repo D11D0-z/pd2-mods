@@ -1,0 +1,42 @@
+local RNGModifier = rawget(_G, "RNGModifier")
+local _tmp_data = RNGModifier._random_tmp
+local _level_id = RNGModifier._random_level
+
+RNGModifier._random_ids = {
+	[100549] = "_walkietalkie",
+	[102018] = "_c4",
+	[100962] = "_pc",
+	[101992] = "_keygen",
+	[100899] = "_sensor",
+	[100126] = "_spawn",
+	[100928] = "_thermite",
+	[103008] = "_company",
+	[102474] = "_fence_circuit",
+	[100618] = "_notepad",
+	[102109] = { flag = "_easy_colors", rand = 1 },
+	[102158] = { flag = "_easy_colors", rand = 1 },
+	[102179] = { flag = "_easy_colors", rand = 1 },
+	[102214] = { flag = "_easy_colors", rand = 1 },
+	[102249] = { flag = "_easy_colors", rand = 1 },
+	[102284] = { flag = "_easy_colors", rand = 1 },
+	[102319] = { flag = "_easy_colors", rand = 2 },
+	[102354] = { flag = "_easy_colors", rand = 1 },
+	[102389] = { flag = "_easy_colors", rand = 1 },
+	[101867] = { flag = "_easy_notepad", rand = 1 },
+	[101869] = { flag = "_easy_notepad", rand = 1 },
+	[101870] = { flag = "_easy_notepad", rand = 1 },
+	[101871] = { flag = "_easy_notepad", rand = 1 },
+	[101903] = { flag = "_easy_sensor", rand = 1 },
+	[101904] = { flag = "_easy_sensor", rand = 1 },
+	[101905] = { flag = "_easy_sensor", rand = 1 },
+	[101906] = { flag = "_easy_sensor", rand = 1 },
+	[102101] = { flag = "_easy_wires", rand = 3 },
+	[102166] = { flag = "_easy_wires", rand = 3 },
+	[102201] = { flag = "_easy_wires", rand = 1 },
+	[102236] = { flag = "_easy_wires", rand = 3 },
+	[102271] = { flag = "_easy_wires", rand = 3 },
+	[102306] = { flag = "_easy_wires", rand = 1 },
+	[102341] = { flag = "_easy_wires", rand = 3 },
+	[102376] = { flag = "_easy_wires", rand = 1 },
+	[102411] = { flag = "_easy_wires", rand = 1 }
+}

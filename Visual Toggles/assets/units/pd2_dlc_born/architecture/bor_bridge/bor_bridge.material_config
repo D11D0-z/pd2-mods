@@ -1,0 +1,27 @@
+<materials version="3">
+    <material name="mtr_bridge_blend" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bridge/bor_bridge_b_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_born/architecture/bor_bridge/bor_bridge_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_born/architecture/bor_bridge/bor_bridge_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_bridge/bor_bridge_b_nm"/>
+        <normal_layer0_texture file="units/pd2_dlc_born/architecture/bor_bridge/bor_bridge_nm"/>
+    </material>
+    <material name="mat_drain_pipes" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/props/bor_prop_drain_pipes/bor_prop_drain_pipes_rust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_born/props/bor_prop_drain_pipes/bor_prop_drain_pipes_df"/>
+        <variable value="0.25999999046326 0.40000000596046 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_born/props/bor_prop_drain_pipes/bor_prop_drain_pipes_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_born/props/bor_prop_drain_pipes/bor_prop_drain_pipes_gsma"/>
+    </material>
+    <material name="mtr_bridge_rail" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:OPACITY_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bridge/bor_bridge_rail_df"/>
+        <variable value="0.12400000542402" type="scalar" name="alpha_ref"/>
+        <opacity_texture file="units/pd2_dlc_born/architecture/bor_bridge/bor_bridge_rail_df"/>
+    </material>
+    <material name="mtr_shadow" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_bridge/shadowplane_df"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

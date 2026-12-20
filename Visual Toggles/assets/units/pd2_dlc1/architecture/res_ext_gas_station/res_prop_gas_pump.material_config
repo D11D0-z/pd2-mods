@@ -1,0 +1,15 @@
+<materials version="3">
+    <material name="mat_gas_pump" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/res_ext_gas_station/res_prop_gas_pump_df"/>
+        <variable value="0.15500000119209" type="scalar" name="glossiness_control"/>
+        <bump_normal_texture file="units/pd2_dlc1/architecture/res_ext_gas_station/res_prop_gas_pump_nm"/>
+    </material>
+    <material name="mat_gas_pump_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/res_ext_gas_station/res_prop_gas_pump_df" mip="3"/> 
+        <bump_normal_texture file="units/pd2_dlc1/architecture/res_ext_gas_station/res_prop_gas_pump_nm" mip="3" />
+    </material>
+    <material name="mat_gas_pump_lod_2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/res_ext_gas_station/res_prop_gas_pump_df" mip="6"/> 
+        <bump_normal_texture file="units/pd2_dlc1/architecture/res_ext_gas_station/res_prop_gas_pump_nm" mip="6" />
+    </material>
+</materials>

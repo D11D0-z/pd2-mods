@@ -1,0 +1,10 @@
+<materials version="3">
+    <material version="2" decal_material="metal" name="fireextinguisher" render_template="generic:DIFFUSE_TEXTURE">
+        <diffuse_texture file="units/world/props/fire_extinguisher/fire_extinguisher_df"/>
+    </material>
+	
+	    <material version="2" decal_material="metal" name="fireextinguisher_lod_1" render_template="generic:DIFFUSE_TEXTURE">
+        <diffuse_texture file="units/world/props/fire_extinguisher/fire_extinguisher_df" mip="5"/>
+    </material>
+	
+</materials>

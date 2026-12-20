@@ -1,0 +1,27 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_hoover" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_d_ext/gov_d_ext_hoover_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_d_ext/gov_d_ext_hoover_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_wall_a" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_d_int_wall_a_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_d_int_wall_a_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_tag/architecture/tiling_textures/tag_carpet/tag_carpet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_tag/architecture/tiling_textures/tag_carpet/tag_carpet_nm"/>
+        <material_texture file="units/pd2_dlc_tag/architecture/tiling_textures/tag_carpet/tag_carpet_gsma"/>
+    </material>
+    <material name="mat_glass_a" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2" decal_material="glass_breakable">
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.59999996423721"/>
+        <opacity_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_d_int_door_glass_op"/>
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_d_int_door_glass_df"/>
+        <reflection_texture type="cubemap" file="environments/cubemaps/cubemap_electionday_df"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_TINT" name="mat_window_glow" version="2">
+        <variable type="scalar" name="intensity" value="candle"/>
+        <diffuse_texture file="units/pd2_dlc_tag/props/tag_prop_glow_ext_window/tag_prop_glow_ext_window_il"/>
+        <variable type="vector3" name="tint_diffuse0_color" value="0.62992125749588 0.49899649620056 0.3384282886982"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

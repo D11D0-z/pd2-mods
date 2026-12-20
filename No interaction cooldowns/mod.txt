@@ -1,0 +1,13 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-no-interaction-cooldowns", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-no-interaction-cooldowns.json" } } ],
+	"name" : "No interaction cooldowns",
+	"description" : "Pick bags up again right after throwing one, and throw bags with a quick tap even while switching weapons or interacting.",
+	"author" : "",
+	"blt_version" : 2,
+	"color" : "60 150 85",
+	"contact" : "",
+	"version" : "0.0.3",
+	"hooks" : [
+		{ "hook_id" : "lib/units/beings/player/states/playerstandard", "script_path" : "NoCooldowns.lua" }
+	]
+}

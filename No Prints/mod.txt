@@ -1,0 +1,20 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-no-prints", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-no-prints.json" } } ],
+    "name" : "No Print",
+    "description" : "",
+    "author" : "",
+    "contact" : "",
+    "version" : "3",
+    "blt_version" : 2,
+    "priority" : 1001,
+    "hooks":[  
+        {  
+            "hook_id":"lib/entry",
+            "script_path":"ded.lua"
+        },
+        {  
+            "hook_id":"core/lib/utils/coredebug",
+            "script_path":"ded.lua"
+        }
+    ]
+}

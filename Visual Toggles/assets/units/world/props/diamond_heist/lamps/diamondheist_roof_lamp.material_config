@@ -1,0 +1,5 @@
+<materials version="3">
+    <material name="lamp"  render_template="generic:DIFFUSE_TEXTURE:INSTANCED" version="2">
+        <diffuse_texture file="units/world/props/diamond_heist/lamps/haning_lamp_df" />
+    </material>
+</materials>

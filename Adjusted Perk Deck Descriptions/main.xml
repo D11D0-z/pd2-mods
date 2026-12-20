@@ -1,0 +1,9 @@
+<table name="Adjusted Perk Deck Descriptions v2.5" priority="-30">
+
+	<Localization directory="Localization" default="english.txt">
+	</Localization>
+	
+	<Hooks directory="Hooks">
+		<hook file="skilltreetweakdata.lua" source_file="lib/tweak_data/skilltreetweakdata"/>
+	</Hooks>
+</table>

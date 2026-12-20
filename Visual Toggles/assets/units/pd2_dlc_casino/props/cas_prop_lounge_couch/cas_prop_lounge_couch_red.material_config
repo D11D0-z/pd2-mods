@@ -1,0 +1,10 @@
+<materials version="3">
+    <material name="mtr_couch" render_template="generic:DIFFUSE_TEXTURE:INSTANCED:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_lounge_couch/cas_prop_lounge_couch_red_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_lounge_couch/cas_prop_lounge_couch_nm"/>
+    </material>
+    <material name="mat_mull" render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE:INSTANCED" version="2">
+        <diffuse_texture file="units/payday2/props/shadow_mullplan/mullplan_branchbank_df"/>
+        <variable value="sun" type="scalar" name="intensity"/>
+    </material>
+</materials>

@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_peacock_screen" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/chca_int_open_spa/chca_int_wallpaper_peacock_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/chca_int_open_spa/chca_int_wallpaper_peacock_nm"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/chca_int_open_spa/chca_int_wallpaper_peacock_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GSMA_TEXTURE" name="mat_peacock_screen_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/chca_int_open_spa/chca_int_wallpaper_peacock_df" mip="4"/>
+        <variable type="scalar" name="alpha_ref" value="0"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/chca_int_open_spa/chca_int_wallpaper_peacock_gsma"/>
+    </material>
+</materials>

@@ -1,0 +1,183 @@
+{
+	"menu_id" : "wac_menu_pis_92fs",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_b92fs",
+	"items" : [
+		{
+			"title" : "bm_wp_beretta_co_co1",
+			"id" : "text_bm_wp_beretta_co_co1",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_92fscomp1",
+			"title" : "",
+			"callback" : "callback_toggle_replace_92fscomp1",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_beretta_co_co2",
+				"bm_wp_upg_pis_ns_flash",
+				"bm_wp_upg_ns_meatgrinder",
+				"bm_wp_upg_ns_ipsccomp",
+				"wac_nomodel_multi"
+			],
+			"value" : "replace_92fscomp1",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_beretta_co_co2",
+			"id" : "text_bm_wp_beretta_co_co2",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_92fscomp2",
+			"title" : "",
+			"callback" : "callback_toggle_replace_92fscomp2",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_beretta_co_co1",
+				"bm_wp_upg_pis_ns_flash",
+				"bm_wp_upg_ns_meatgrinder",
+				"bm_wp_upg_ns_ipsccomp",
+				"wac_nomodel_multi"
+			],
+			"value" : "replace_92fscomp2",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_ns_ipsccomp",
+			"id" : "text_bm_wp_upg_ns_ipsccomp",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_92fs_ipsccomp",
+			"title" : "",
+			"callback" : "callback_toggle_replace_92fs_ipsccomp",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_beretta_co_co2",
+				"bm_wp_beretta_co_co1",
+				"bm_wp_upg_ns_meatgrinder",
+				"bm_wp_upg_pis_ns_flash",
+				"wac_nomodel_multi"
+			],
+			"value" : "replace_92fs_ipsccomp",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_ns_meatgrinder",
+			"id" : "text_bm_wp_upg_ns_meatgrinder",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_92fs_meatgrinder",
+			"title" : "",
+			"callback" : "callback_toggle_replace_92fs_meatgrinder",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_beretta_co_co2",
+				"bm_wp_beretta_co_co1",
+				"bm_wp_upg_ns_ipsccomp",
+				"bm_wp_upg_pis_ns_flash",
+				"wac_nomodel_multi"
+			],
+			"value" : "replace_92fs_meatgrinder",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_pis_ns_flash",
+			"id" : "text_bm_wp_upg_pis_ns_flash",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_92fs_pisflash",
+			"title" : "",
+			"callback" : "callback_toggle_replace_92fs_pisflash",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_beretta_co_co2",
+				"bm_wp_beretta_co_co1",
+				"bm_wp_upg_ns_ipsccomp",
+				"bm_wp_upg_ns_meatgrinder",
+				"wac_nomodel_multi"
+			],
+			"value" : "replace_92fs_pisflash",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_beretta_g_ergo",
+			"id" : "text_bm_wp_beretta_g_ergo",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_92fsergogrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_92fsergogrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_92fsergogrip",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_beretta_g_engraved",
+			"id" : "text_bm_wp_beretta_g_engraved",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_92fsengravedgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_92fsengravedgrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_92fsengravedgrip",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_92fsextmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_92fsextmag",
+			"value" : "replace_92fsextmag",
+			"default_value" : false
+		},
+				{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_beretta_sl_brigadier",
+			"id" : "text_bm_wp_beretta_sl_brigadier",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_92fselite2",
+			"title" : "",
+			"callback" : "callback_toggle_replace_92fselite2",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_pis_usp_b_tactical"
+			],
+			"value" : "replace_92fselite2",
+			"default_value" : 1
+		}
+	]
+}

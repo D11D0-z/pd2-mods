@@ -1,0 +1,6 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE" name="mat_table_end" version="2">
+        <diffuse_texture file="units/pd2_dlc_nmh/props/nmh_table_end/nmh_table_end_df"/>
+        <variable type="scalar" name="glossiness_control" value="0.53900002560113"/>
+    </material>
+</materials>

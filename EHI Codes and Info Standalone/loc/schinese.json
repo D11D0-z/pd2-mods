@@ -1,0 +1,49 @@
+{
+    "ehi_cai_mod_title" : "EHI Codes and Info Standalone",
+    "ehi_cai_mod_desc" : "更多劫案信息",
+
+    "ehi_cai_level_restart_required" : "重启劫案以应用更改",
+
+    "ehi_cai_language" : "语言(Language)",
+    "ehi_cai_language_desc" : "修改 EHI 的显示语言。重启劫案以生效",
+    "ehi_cai_language_1" : "自动侦测",
+
+    "ehi_cai_preview" : "预览 (重启劫案以应用更改)\n带有红色角标的窗口为第一个追踪器出现的位置",
+
+    "ehi_cai_x_offset" : "X轴偏移",
+    "ehi_cai_y_offset" : "Y轴偏移",
+    
+    "ehi_cai_text_scale" : "文本大小",
+    "ehi_cai_text_scale_desc" : "设置追踪器中文本的显示大小",
+
+    "ehi_cai_scale" : "追踪器大小",
+    "ehi_cai_scale_desc" : "更改追踪器大小，数值越大追踪器越大",
+
+    "ehi_cai_tracker_alignment" : "追踪器对齐",
+    "ehi_cai_tracker_alignment_desc" : "设置追踪器对齐模式",
+    "ehi_cai_tracker_alignment_1" : "垂直; 从上至下",
+    "ehi_cai_tracker_alignment_2" : "垂直; 从下至上",
+    "ehi_cai_tracker_alignment_3" : "水平; 从左至右",
+    "ehi_cai_tracker_alignment_4" : "水平; 从右至左",
+
+    "ehi_cai_tracker_vertical_w_anim" : "界面宽度变化动画",
+    "ehi_cai_tracker_vertical_w_anim_desc" : "设置追踪器界面变化时动画的方向",
+    "ehi_cai_tracker_vertical_w_anim_1" : "从左至右",
+    "ehi_cai_tracker_vertical_w_anim_2" : "从右至左",
+
+    "ehi_cai_show_tracker_bg" : "追踪器背景",
+    "ehi_cai_show_tracker_bg_desc" : "显示追踪器的底色与边框\n取消勾选后，追踪器的底色与边框将被隐藏且动画不会生效",
+
+    "ehi_cai_show_tracker_corners" : "显示追踪器边框",
+    "ehi_cai_show_tracker_corners_desc" : "显示追踪器四周的白色边框",
+
+    "ehi_cai_show_icon_position" : "图标位置",
+    "ehi_cai_show_icon_position_desc" : "设置追踪器中图标的位置",
+    "ehi_cai_show_icon_position_1" : "左侧",
+    "ehi_cai_show_icon_position_2" : "右侧",
+
+    "ehi_cai_show_trackers" : "显示追踪器",
+
+    "ehi_cai_show_waypoints" : "显示路径导航点",
+    "ehi_cai_show_waypoints_desc" : "在游戏中显示路径导航点"
+}

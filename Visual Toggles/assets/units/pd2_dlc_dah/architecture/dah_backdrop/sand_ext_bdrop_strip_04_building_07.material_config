@@ -1,0 +1,16 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_245park" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_245park_df"/>
+        <self_illumination_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_245park_il"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_245park_nm"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_245park_gsma"/>
+        <variable type="scalar" name="il_bloom" value="2.6820001273882"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_bianco" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_bianco_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_soprany" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_soprany_df"/>
+    </material>
+</materials>

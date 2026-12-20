@@ -1,0 +1,235 @@
+<materials version="3">
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_brick_red" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_brick_red_deep" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_03_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_03_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_03_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_brick_white" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_brick_large_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_brick_large_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_brick_large_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_corrugated_metal_stripe" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_metal_orangestripe_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_metal_orangestripe_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_metal_orangestripe_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_misc" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_misc_textures_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_mortar" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_mortar_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_plaster_white" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_plaster_white" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_roof_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roof_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roof_trim_nm"/>
+    </material>
+    <material render_template="generic:VERTEX_COLOR" name="mat_warehouse" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_corrugated_shed" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_shed_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_shed_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_roofing_plates_green" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roofing_metal_plates_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roofing_metal_plates_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roofing_metal_plates_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_cinderblocks" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_cinderblocks_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_cinderblocks_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_cinderblocks_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_corrugated_roof" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_metal_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_metal_roof_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_metal_roof_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_peeling_paint_blue" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_peeling_paint_blue_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_peeling_paint_blue_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_peeling_paint_blue_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_roof_asphalt" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_road_concrete_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_walls_vertextint" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_walls_vertextint_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_walls_vertextint_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" name="mat_window_frame" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_dock_bld_window_solid_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_dock_bld_window_solid_nm"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_FADE" name="mat_window_glass" version="2">
+        <variable type="vector3" name="fresnel_settings" value="2 1 1"/>
+        <opacity_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_window_glass_op"/>
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_window_glass_df"/>
+        <reflection_texture file="units/payday2/cubemaps/cubemap_window_weak_df" type="cubemap"/>
+        <variable type="vector3" name="opacity_fade" value="10 20000 0"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_dock_bld_window_glass_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_concrete_ground" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_temp" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_brick_mortar_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_mortar_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_mortar_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_df"/>
+        <variable type="vector3" name="blend_control" value="0.019999999552965 0.90000003576279 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_mortar_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_gsma"/>
+    </material>
+        <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_brickclean_mortar_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_mortar_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_mortar_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_clean_df"/>
+        <variable type="vector3" name="blend_control" value="0.019999999552965 0.90000003576279 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_clean_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_mortar_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_red_brick_clean_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_concrete_peelingpaint_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_peeling_paint_blue_df"/>
+        <variable type="vector3" name="blend_control" value="0.019999999552965 0.90000003576279 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_peeling_paint_blue_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_peeling_paint_blue_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_painted_brick" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_painted_brick_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_painted_brick_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_painted_brick_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_white_plaster_smooth" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_smooth_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_smooth_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_smooth_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_white_plaster_smooth_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_smooth_df"/>
+        <variable type="vector3" name="blend_control" value="0.35999998450279 0.69999998807907 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_smooth_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_smooth_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_mortar_block_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_brick_large_df"/>
+        <variable type="vector3" name="blend_control" value="0.019999999552965 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_brick_large_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_brick_large_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_roof" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_nm"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:VERTEX_COLOR" name="mat_ext_edge_decals" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_edge_decals_df"/>
+        <opacity_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_edge_decals_op"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_edge_decals_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_moss_plaster_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_df"/>
+        <variable type="vector3" name="blend_control" value="0.55000001192093 0.69999998807907 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_mortar_block_bare_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_cinderblocks_df"/>
+        <variable type="vector3" name="blend_control" value="0.049999997019768 0.10000000149012 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_cinderblocks_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_plaster_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_cinderblocks_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_trims_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_trims_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_corrugated_moss_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_shed_df"/>
+        <variable type="vector3" name="blend_control" value="0.55000001192093 0.69999998807907 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_shed_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_metal_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_white_planks" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_planks_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_planks_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_white_planks_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_alley_concrete_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_alley_concrete_01_df"/>
+        <variable type="vector3" name="blend_control" value="0.42999997735023 0 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_alley_concrete_01_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_alley_concrete_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_concrete_slab_moss_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_df"/>
+        <variable type="vector3" name="blend_control" value="0.68000000715256 0.60000002384186 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_concrete_moss_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_df"/>
+        <variable type="vector3" name="blend_control" value="0.55000001192093 0.69999998807907 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_gsma"/>
+    </material>
+    <material version="2" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE" name="mat_glass" decal_material="glass">
+        <variable type="vector3" name="fresnel_settings" value="2 1 0.5"/>
+        <opacity_texture file="units/payday2/architecture/lcm/lcm_glass_op"/>
+        <diffuse_texture file="units/payday2/architecture/lcm/lcm_glass_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="opacity_fade" value="10 4000 0"/>
+    </material>
+</materials>

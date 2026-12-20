@@ -1,0 +1,38 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-ecm-rush-announcer", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-ecm-rush-announcer.json" } } ],
+	"name" : "ECM Rush Announcer",
+	"description" : "Announces in chat whose turn it is to place an ECM during an ECM rush (GREEN > BLUE > RED > YELLOW). Arm it with the keybind. Only players with ECM Specialist aced (pager jamming) are included.",
+	"author" : "",
+	"version" : "1.2.1",
+	"blt_version" : 2,
+	"color" : "0.2 0.8 0.3",
+	"hooks" : [
+		{
+			"hook_id" : "lib/setups/setup",
+			"script_path" : "lua/ecm_hooks.lua"
+		},
+		{
+			"hook_id" : "lib/managers/playermanager",
+			"script_path" : "lua/player_hooks.lua"
+		},
+		{
+			"hook_id" : "lib/network/handlers/unitnetworkhandler",
+			"script_path" : "lua/network_hooks.lua"
+		},
+		{
+			"hook_id" : "lib/managers/menumanager",
+			"script_path" : "lua/menu.lua"
+		}
+	],
+	"keybinds" : [
+		{
+			"keybind_id" : "ecm_rush_toggle",
+			"name" : "Arm / disarm ECM rush",
+			"description" : "Start or stop the ECM rush announcer for this heist.",
+			"script_path" : "lua/toggle.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"localized" : false
+		}
+	]
+}

@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:INSTANCED:NORMALMAP" name="mat_wooden_barrel" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/props/fex_prop_wooden_barrel/fex_prop_wooden_barrel_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_fex/props/fex_prop_wooden_barrel/fex_prop_wooden_barrel_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_fex/props/fex_prop_wooden_barrel/fex_prop_wooden_barrel_gsma" mip="2"/>
+    </material>
+</materials>

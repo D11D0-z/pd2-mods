@@ -1,0 +1,30 @@
+{
+    "ehi_cai_mod_title" : "EHI Codes and Info Standalone",
+    "ehi_cai_mod_desc" : "",
+
+    "ehi_cai_language" : "Idioma",
+    "ehi_cai_language_desc" : "Mude o idioma do mod. Carregar um mapa é preciso para ter efeito.",
+    "ehi_cai_language_1" : "Auto detectação",
+
+    "ehi_cai_color_r" : "V",
+    "ehi_cai_color_g" : "V",
+    "ehi_cai_color_b" : "Az",
+    "ehi_cai_color_y" : "Am",
+
+    "ehi_cai_preview" : "Prévia (É necessário recarregar o mapa para ter efeito)\nO canto vermelho indica onde o primeiro Tracker vai ser pocisionado",
+
+    "ehi_cai_x_offset" : "Posição X",
+    "ehi_cai_y_offset" : "Posição Y",
+
+    "ehi_cai_text_scale" : "Tamanho do Texto",
+    "ehi_cai_text_scale_desc" : "Definie o tamanho do texto.\nEssa opção é útil para jogadores que tem mods de fontes",
+
+    "ehi_cai_scale" : "Tamanho",
+    "ehi_cai_scale_desc" : "Edite o tamanho dos Trackers. Mais alto o número, mais grande os Trackers e vice versa",
+
+    "ehi_cai_show_tracker_bg" : "Mostrar o fundo do Tracker",
+	"ehi_cai_show_tracker_bg_desc" : "Mostra o fundo do Tracker\nQuando desativado, o fundo é escondido e a animação não é visível",
+
+    "ehi_cai_show_waypoints" : "Mostrar Waypoints",
+    "ehi_cai_show_waypoints_desc" : "Mostra waypoints no mapa do jogo"
+}

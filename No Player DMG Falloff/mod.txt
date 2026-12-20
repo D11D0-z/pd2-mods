@@ -1,0 +1,14 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-no-player-dmg-falloff", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-no-player-dmg-falloff.json" } } ],
+	"name" : "No Player DMG Falloff",
+	"description" : "Your weapons never lose damage with distance. Range bonuses (snipers far away, akimbo pistols up close) are kept.",
+	"author" : "",
+	"blt_version" : 2,
+	"version" : "1.1",
+	"hooks" : [
+		{
+			"hook_id": "lib/tweak_data/weaponfallofftweakdata",
+			"script_path": "weaponfallofftweakdata.lua"
+		}
+	]
+}

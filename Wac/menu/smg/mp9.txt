@@ -1,0 +1,139 @@
+{
+	"menu_id" : "wac_menu_smg_mp9",
+	"parent_menu_id" : "wac_menu_smg",
+	"title" : "bm_w_mp9",
+	"items" : [
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_mp9supp",
+			"title" : "wac_replace_uniquesupp_title",
+			"callback" : "callback_toggle_replace_mp9supp",
+			"value" : "replace_mp9supp",
+			"default_value" : false
+		},
+		{
+			"title" : "bm_wp_mp9_b_suppressed",
+			"id" : "text_bm_wp_mp9_b_suppressed",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mp9supp_model",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mp9supp_model",
+			"items" : [
+				"wac_default_multi",
+				"wac_nomodel_multi"
+				"bm_wp_upg_ns_ass_smg_small",
+				"bm_wp_upg_ns_ass_smg_medium",
+				"bm_wp_upg_ns_ass_smg_large",
+				"bm_wp_upg_ns_ass_pbs1",
+				"bm_wp_upg_ns_pis_small",
+				"bm_wp_upg_ns_pis_medium",
+				"bm_wp_upg_ns_pis_large",
+				"bm_wp_upg_ns_medium_gem",
+				"bm_wp_upg_ns_pis_medium_slim",
+				"bm_wp_upg_ns_large_kac",
+				"bm_wp_upg_ns_ass_filter",
+				"bm_wp_upg_ns_pis_jungle",
+				"bm_wp_upg_ns_shot_thick",
+				"bm_wp_upg_ns_sho_salvo_large",
+				"bm_wp_upg_ns_pis_putnik",
+				"bm_wp_polymer_ns_silencer",
+				"bm_wp_cobray_ns_silencer",
+				"bm_wp_sr2_ns_silencer",
+				"bm_wp_mp7_b_suppressed",
+				"bm_wp_schakal_ns_silencer",
+				"bm_wp_scorpion_b_suppressed",
+				"bm_wp_uzi_b_suppressed",
+				"bm_wp_baka_b_smallsupp",
+				"bm_wp_baka_b_midsupp",
+				"bm_wp_baka_b_longsupp",
+				"bm_wp_shak12_ns_suppressor",
+				"bm_wp_m4_upg_fg_mk12",
+				"bm_wp_kacchainsaw_suppressor",
+				"bm_wp_upg_ak_ns_tgp"
+			],
+			"value" : "replace_mp9supp_model",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_g18c_m_mag_17rnd",
+			"id" : "text_bm_wp_g18c_m_mag_17rnd",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mp9stndmag",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mp9stndmag",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_mp9_m_extended"
+			],
+			"value" : "replace_mp9stndmag",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_mp9_m_extended",
+			"id" : "text_bm_wp_mp9_m_extended",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mp9extmag",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mp9extmag",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g18c_m_mag_17rnd"
+			],
+			"value" : "replace_mp9extmag",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_m4_s_standard",
+			"id" : "text_bm_wp_m4_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mp9stndst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mp9stndst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_mp9_s_skel",
+				"bm_wp_baka_s_standard"
+			],
+			"value" : "replace_mp9stndst",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_mp9_s_skel",
+			"id" : "text_bm_wp_mp9_s_skel",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mp9skeletalst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mp9skeletalst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard",
+				"bm_wp_baka_s_standard"
+			],
+			"value" : "replace_mp9skeletalst",
+			"default_value" : 1
+		}
+	]
+}

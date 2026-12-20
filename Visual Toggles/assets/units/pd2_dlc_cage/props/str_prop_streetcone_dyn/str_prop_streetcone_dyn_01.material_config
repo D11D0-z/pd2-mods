@@ -1,0 +1,8 @@
+<materials version="3">
+    <material name="streetcone" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+        <diffuse_texture file="units/world/props/street/streetcone_df"/>
+        <variable value="0.20000000298023" type="scalar" name="glossiness_control"/>
+        <bump_normal_texture file="units/payday2/textures/blank_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

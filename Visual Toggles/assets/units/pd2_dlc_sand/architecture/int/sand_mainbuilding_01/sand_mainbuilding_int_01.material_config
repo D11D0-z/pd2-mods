@@ -1,0 +1,220 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_bunker_concrete_trim_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_bunker_concrete_trim_01_df"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_bunker_concrete_trim_01_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_bunker_concrete_trim_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_concrete_wall_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_wall_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_roads/pta_concrete_01_nm"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_wall_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wall_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_nm"/>
+        <variable type="vector3" name="tint_color" value="0.68503940105438 0.63399732112885 0.48087081313133"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_ceiling_dark" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_nm"/>
+        <variable type="vector3" name="tint_color" value="0.14173227548599 0.13561834394932 0.12616953253746"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_bathroom_floor_01_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:SIMPLE_TINT:VERTEX_COLOR" name="mat_concrete_decals_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_decals_01_df"/>
+        <opacity_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_decals_01_op"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_decals_01_nm"/>
+        <variable type="vector3" name="tint_color" value="0.64909684658051 0.68562614917755 0.71653544902802"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_concrete_wall_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_wall_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_roads/pta_concrete_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_df"/>
+        <variable type="vector3" name="blend_control" value="0.47999998927116 0.10000000149012 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_wall_01_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_warehouse_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/ext/chas_ext_road/chas_ext_road_patched_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/architecture/ext/chas_ext_road/chas_ext_road_patched_nm"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/ext/chas_ext_road/chas_ext_road_dirt_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_int_ceiling_panel" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_ceiling_panels_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_ceiling_panels_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_ceiling_panels_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.44881892204285 0.44353872537613 0.4206577539444"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wood_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wooden_floor/vit_int_wooden_floor_straight_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wooden_floor/vit_int_wooden_floor_straight_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wooden_floor/vit_int_wooden_floor_straight_gsma" mip="1"/>
+        <variable type="vector3" name="tint_color" value="0.15748029947281 0.15686273574829 0.12783695757389"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wood_floor_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wooden_floor/vit_int_wooden_floor_straight_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wooden_floor/vit_int_wooden_floor_straight_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wooden_floor/vit_int_wooden_floor_straight_gsma" mip="1"/>
+        <variable type="vector3" name="tint_color" value="0.047244071960449 0.047058802098036 0.045020826160908"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wood_darkbrown" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wooden_floor/vit_int_wooden_floor_straight_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wooden_floor/vit_int_wooden_floor_straight_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wooden_floor/vit_int_wooden_floor_straight_gsma" mip="1"/>
+        <variable type="vector3" name="tint_color" value="0.27472600340843 0.32283467054367 0.31777063012123"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_dark_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_wood_floor_black/sand_wooden_floor_black_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_wood_floor_black/sand_wooden_floor_black_nm"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_wood_floor_black/sand_wooden_floor_black_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_floor_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_polished_concrete/sand_polished_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_polished_concrete/sand_polished_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_polished_concrete/sand_polished_concrete_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_corrugated_metal_painted" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_corrugated_metal_roof_df"/>
+        <variable type="vector3" name="blend_control" value="0.3299999833107 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_corrugated_metal_roof_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_corrugated_metal_roof_gsma" mip="2"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GSMA_TEXTURE:NORMALMAP" name="mat_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_big_marble_tiles_messy_white_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.5"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_big_marble_tiles_messy_white_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_big_marble_tiles_messy_white_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_int_wall_tiles_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_bathroom_wall_tiles_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_bathroom_wall_tiles_01_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_bathroom_wall_tiles_01_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.24270497262478 0.33904588222504 0.47244095802307"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_int_wall_tiles_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_bathroom_wall_tiles_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_bathroom_wall_tiles_01_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_bathroom_wall_tiles_01_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.76377952098846 0.72184658050537 0.69788485765457"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_marble_bathroom_tiles_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/architecture/int/int_textures/fex_int_marble_bathroom_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_fex/architecture/int/int_textures/fex_int_marble_bathroom_tiles_nm"/>
+        <material_texture file="units/pd2_dlc_fex/architecture/int/int_textures/fex_int_marble_bathroom_tiles_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="sand_int_bricktile_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_bricktile_floor/sand_int_bricktile_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_bricktile_floor/sand_int_bricktile_floor_nm"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_bricktile_floor/sand_int_bricktile_floor_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.27012506127357 0.27901807427406 0.28346455097198"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="sand_int_wall_woodpanels" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_wall_woodpanels/sand_int_wall_woodpanels_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_wall_woodpanels/sand_int_wall_woodpanels_nm"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_wall_woodpanels/sand_int_wall_woodpanels_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.39370077848434 0.35664662718773 0.31032887101173"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="sand_int_white_tiles_small" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_white_tiles_small/sand_int_white_tiles_small_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_white_tiles_small/sand_int_white_tiles_small_nm"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_white_tiles_small/sand_int_white_tiles_small_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.51181101799011 0.50378262996674 0.50378262996674"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_int_metal_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_metal_trims_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_metal_trims_01_nm"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_metal_trims_01_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.33858269453049 0.31866610050201 0.27750506997108"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_walls_plaster_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_df"/>
+        <variable type="vector3" name="blend_control" value="0.53999996185303 0.10000000149012 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_metal_floor_anti_slip" version="2">
+        <diffuse_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_rusty_df"/>
+        <variable type="vector3" name="blend_control" value="0.51999998092651 0.90000003576279 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_rusty_nm"/>
+        <material_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_chew/props/chw_prop_excess_height_car/chw_metal_floor_anti_slip_rusty_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_warehouse_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.33061602711678 0.56896716356277 0.6535432934761"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_FADE" name="mat_ext_industrial_window_01_glass" version="2">
+        <variable type="vector3" name="fresnel_settings" value="0 0 1"/>
+        <opacity_texture file="units/payday2/architecture/ind/ind_ext_dock_bld_window_glass_op"/>
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_dock_bld_window_glass_df"/>
+        <reflection_texture file="units/payday2/cubemaps/cubemap_window_weak_df" type="cubemap"/>
+        <variable type="vector3" name="opacity_fade" value="0 8950 0"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_dock_bld_window_glass_nm"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" name="mat_glass_int" version="2">
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.66999995708466"/>
+        <opacity_texture file="units/payday2/architecture/lux/lux_ext_glass_01_op"/>
+        <diffuse_texture file="units/payday2/architecture/lux/lux_ext_glass_01_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="5369 10000 0"/>
+    </material>
+        <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_floorboards" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_trims_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_trims_01_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_trims_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_painted_concrete_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_worn_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_df"/>
+        <variable type="vector3" name="blend_control" value="0.46999999880791 0.5 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_peeling_paint_blue_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_int_carpettiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_carpettiles_01/sand_int_carpettiles_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_carpettiles_01/sand_int_carpettiles_01_nm"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_carpettiles_01/sand_int_carpettiles_01_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:VERTEX_COLOR" name="mat_edge_damage_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_df"/>
+        <opacity_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_edge_damage_op"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_edge_damage_nm"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:SIMPLE_TINT:VERTEX_COLOR" name="mat_bottom_dirt_decal" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_decal_bottom_df"/>
+        <opacity_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_decal_bottom_mask" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm" mip="1"/>
+        <variable type="vector3" name="tint_color" value="0.70050954818726 0.79203337430954 0.89763778448105"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:SIMPLE_TINT:VERTEX_COLOR" name="mat_decals_leaking" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_decals_leaking_df"/>
+        <opacity_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_decals_leaking_mask" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm" mip="1"/>
+        <variable type="vector3" name="tint_color" value="1 1 1"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:SIMPLE_TINT:VERTEX_COLOR" name="mat_int_edge_decals_vtxc" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_concrete_wall_df"/>
+        <opacity_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_edge_damage_op"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_edge_damage_nm"/>
+        <variable type="vector3" name="tint_color" value="0.69291341304779 0.69291341304779 0.69291341304779"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_windows" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/ext/ext_textures/chas_ext_windows_residential_df"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/ext/ext_textures/chas_ext_windows_residential_gsma"/>
+        <bump_normal_texture file="units/world/props/street/blank_nm"/>
+    </material>
+</materials>

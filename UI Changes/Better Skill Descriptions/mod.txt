@@ -1,0 +1,22 @@
+{
+	"name" : "Better Skill Descriptions",
+	"description" : "Changes the default skill descriptions to what they actually do, and adds each skill's exact values read from the game's own data (toggle in Mod Options).",
+	"author" : "",
+	"contact" : "",
+	"version" : "1.6.0",
+	"blt_version" : 2,
+	"hooks" : [
+		{
+			"hook_id" : "lib/managers/localizationmanager",
+			"script_path" : "BSD.lua"
+		},
+		{
+			"hook_id" : "lib/managers/localizationmanager",
+			"script_path" : "bsd_values.lua"
+		},
+		{
+			"hook_id" : "lib/managers/menumanager",
+			"script_path" : "menu.lua"
+		}
+	]
+}

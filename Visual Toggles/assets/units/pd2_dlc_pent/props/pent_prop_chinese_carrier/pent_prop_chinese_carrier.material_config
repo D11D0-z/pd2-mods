@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pent_prop_chinese_carrier" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_carrier/pent_prop_chinese_carrier_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_carrier/pent_prop_chinese_carrier_nm"/>
+        <material_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_carrier/pent_prop_chinese_carrier_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pent_prop_chinese_carrier_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_carrier/pent_prop_chinese_carrier_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_carrier/pent_prop_chinese_carrier_nm"/>
+        <material_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_carrier/pent_prop_chinese_carrier_gsma"/>
+    </material>
+</materials>

@@ -1,0 +1,45 @@
+<materials version="3" group="tst_vehicle_suburban_animated">
+    <material name="suburban" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BIGPROPS">
+        <diffuse_texture file="units/payday2/vehicles/str_vehicle_car_suburban/str_vehicle_car_suburban_df"/>
+        <bump_normal_texture file="units/payday2/vehicles/str_vehicle_car_suburban/str_vehicle_car_suburban_nm"/>
+    </material>
+    <material name="sub_logo" version="2" render_template="decal:DIFFUSE_TEXTURE">
+        <diffuse_texture file="units/payday2/vehicles/str_vehicle_suburban_fbi/murkywater_logos_df"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" decal_material="glass_breakable" version="2" name="glass_breakable">
+        <variable value="0 1 0.59999996423721" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_vehicle_dark_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_vehicle_dark_a_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+        <variable value="10 4000 0" type="vector3" name="opacity_fade_to_solid"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP" decal_material="glass_breakable" version="2" name="glass_shattered">
+        <variable value="0 1 0.59999996423721" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_vehicle_dark_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_shattered_dark_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+        <bump_normal_texture file="units/payday2/glass/glass_shattered_nm"/>
+    </material>
+    <material name="mtr_head" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CIVILIANS:SKINNED_3WEIGHTS" version="2">
+        <bump_normal_texture file="units/payday2/characters/shared_textures/merit_head_nm"/>
+        <diffuse_texture file="units/payday2/characters/shared_textures/merit_head_df"/>
+    </material>
+    <material name="mtr_suite_body" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CIVILIANS:SKINNED_3WEIGHTS" version="2">
+        <bump_normal_texture file="units/payday2/characters/shared_textures/suite_driver_body_nm"/>
+        <diffuse_texture file="units/payday2/characters/shared_textures/suite_driver_body_df"/>
+    </material>
+    <material name="mtr_hands" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CIVILIANS:SKINNED_3WEIGHTS" version="2">
+        <bump_normal_texture file="units/payday2/characters/shared_textures/driver_gloves_nm"/>
+        <diffuse_texture file="units/payday2/characters/shared_textures/driver_gloves_df"/>
+    </material>
+    <material name="swat" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/vehicles/gen_vehicle_truck_fbi/gen_vehicle_truck_fbi_df"/>
+        <bump_normal_texture file="units/payday2/vehicles/gen_vehicle_truck_fbi/gen_vehicle_truck_fbi_nm"/>
+    </material>
+    <material name="net" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+        <diffuse_texture file="units/world/props/shared_textures/fence_tile_df"/>
+        <bump_normal_texture file="units/world/props/shared_textures/fence_tile_nm"/>
+        <variable value="0.053000003099442" type="scalar" name="alpha_ref"/>
+    </material>
+</materials>

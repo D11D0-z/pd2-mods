@@ -1,0 +1,7 @@
+<materials version="3">
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_de_train_signalbox">
+        <diffuse_texture file="units/payday2/props/ind_prop_train_signalbox/ind_prop_train_signalbox_df"/>
+        <bump_normal_texture file="units/payday2/props/ind_prop_train_signalbox/ind_prop_train_signalbox_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

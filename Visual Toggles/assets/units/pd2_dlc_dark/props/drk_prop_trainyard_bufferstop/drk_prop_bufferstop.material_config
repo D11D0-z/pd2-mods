@@ -1,0 +1,12 @@
+<materials version="3">
+    <material name="mat_bufferstop" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_dark/props/drk_prop_trainyard_bufferstop/drk_prop_trainyard_bufferstop_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dark/props/drk_prop_trainyard_bufferstop/drk_prop_trainyard_bufferstop_nm"/>
+    </material>
+    <material name="mat_stopper" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_dark/props/drk_prop_trainyard_bufferstop/drk_prop_bufferstop_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dark/props/drk_prop_trainyard_bufferstop/drk_prop_bufferstop_nm"/>
+        <variable value="0.11200000345707" type="scalar" name="glossiness_control"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

@@ -1,0 +1,33 @@
+<materials version="3">
+    <material name="lambert1" render_template="generic" version="2" />
+	<material name="mat_creeper" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/vegetation/cas_prop_ext_creeper/cas_prop_ext_creeper_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/vegetation/cas_prop_ext_creeper/cas_prop_ext_creeper_nm"/>
+        <variable value="0.043000001460314" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_ext_clb_03" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_clubbed_03_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_clubbed_03_nm"/>
+    </material>
+    <material name="mat_ext_led" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_clubbed_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_clubbed_01_nm"/>
+    </material>
+    <material name="mat_ext_roof" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_roof_nm"/>
+    </material>
+    <material name="mat_ext_roof_03" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_roof_03_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_roof_03_nm"/>
+    </material>
+    <material name="mat_ext_wall" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_wall_nm"/>
+    </material>
+    <material name="mat_pillar" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_clubbed_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_clubbed_02_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

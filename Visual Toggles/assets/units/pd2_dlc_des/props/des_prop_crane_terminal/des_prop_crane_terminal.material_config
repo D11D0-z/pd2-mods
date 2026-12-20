@@ -1,0 +1,45 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_crane_screen" version="2">
+        <diffuse_texture file="units/dev_tools/temp_textures/temp_texture_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_des_prop_crane_terminal" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_nm"/>
+        <material_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_gsma"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_outline" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="1.0 0.5 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" name="mat_screen" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_terminal_screen_df"/>
+        <self_illumination_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_terminal_screen_il"/>
+        <variable type="scalar" name="il_multiplier" value="desklight"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" name="mat_screen_done" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_done_df"/>
+        <self_illumination_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_done_df"/>
+        <variable type="scalar" name="il_multiplier" value="desklight"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:OPACITY_TEXTURE:SIMPLE_TINT" name="mat_screen_graphics" version="2">
+        <variable type="scalar" name="alpha_ref" value="0.49000002327375"/>
+        <diffuse_texture file="units/pd2_dlc_big/masks/msk_franklin/grey_df"/>
+        <opacity_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_screen_df"/>
+        <variable type="vector3" name="tint_color" value="0.64705884456635 1 0.57647061347961"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_screens_off" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_terminal_screen_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE" name="mat_terminal_prop_main" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_main_df"/>
+        <material_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_main_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_keyboard" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_keyboard_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_keyboard_nm"/>
+        <material_texture file="units/pd2_dlc_des/props/des_prop_crane_terminal/des_prop_crane_terminal_keyboard_gsma"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

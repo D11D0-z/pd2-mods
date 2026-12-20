@@ -1,0 +1,38 @@
+<materials version="3">
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE:SKINNED_1WEIGHT" name="mat_moo_prop_golden_bells" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_df"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_nm"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.14700000698213"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE" name="mat_moo_prop_golden_bells_big" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_df"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_nm"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.074000003514811"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE:SKINNED_1WEIGHT" name="mat_moo_prop_golden_bells_v2" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_v2_df"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_nm"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.14700000698213"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE:SKINNED_1WEIGHT" name="mat_moo_prop_golden_bells_v3" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_v3_df"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_nm"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.14700000698213"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE:SKINNED_1WEIGHT" name="mat_moo_prop_golden_bells_v4" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_v4_df"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_nm"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.14700000698213"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE:SKINNED_1WEIGHT" name="mat_moo_prop_golden_bells_v5" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_v5_df"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_nm"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.14700000698213"/>
+    </material>
+</materials>

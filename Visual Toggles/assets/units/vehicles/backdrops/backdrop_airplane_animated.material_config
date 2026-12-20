@@ -1,0 +1,17 @@
+<materials version="3">
+    <material name="m_airbus" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/vehicles/airport/airport_backdrop_plane/airport_backdrop_plane_df"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM:VIEW_ANGLE_FALLOFF_OP" decal_m="sheet_metal" version="2" name="red_diod_blink">
+        <diffuse_texture file="units/vehicles/helicopter/helicopter_ranger/light_glow_df"/>
+        <variable value="1" type="scalar" name="falloff_exp"/>
+        <variable value="candle" type="scalar" name="intensity"/>
+        <variable value="1 0 0" type="vector3" name="uv0_speed"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM:VIEW_ANGLE_FALLOFF_OP" decal_m="sheet_metal" version="2" name="white_diod_blink">
+        <diffuse_texture file="units/vehicles/helicopter/helicopter_ranger/light_glow_white_df"/>
+        <variable value="1" type="scalar" name="falloff_exp"/>
+        <variable value="candle" type="scalar" name="intensity"/>
+        <variable value="0.43300008773804 5 0" type="vector3" name="uv0_speed"/>
+    </material>
+</materials>

@@ -1,0 +1,14 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_corp_pku_paper_pile" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/props/corp_pku_prop_paper_pile/corp_pku_paper_pile_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/props/corp_pku_prop_paper_pile/corp_pku_paper_pile_nm"/>
+        <material_texture file="units/pd2_dlc_corp/props/corp_pku_prop_paper_pile/corp_pku_paper_pile_gsma"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_outline" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="1.0 0.5 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+        <variable type="scalar" name="contour_distance" value="300"/>
+    </material>
+</materials>

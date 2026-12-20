@@ -1,0 +1,23 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_ibc_water_tank" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_cage_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:GSMA_ALPHA_MASKING:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_ibc_water_tank_grill" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_cage_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_cage_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_cage_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:GSMA_ALPHA_MASKING:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_ibc_water_tank_grill_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_cage_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_cage_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_cage_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_ibc_water_tank_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_ranc/props/ranc_prop_ibc_water_tank/ranc_prop_ibc_water_tank_gsma"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

@@ -1,0 +1,274 @@
+<materials version="3">
+    <material render_template="generic" name="mat_road" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_ext_pavement_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_pavement_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_ext_road_asphalt" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_road_01_df"/>
+    </material>
+    <material render_template="water" name="mat_water" version="2">
+        <diffuse_texture file="units/world/water/water_foam_df"/>
+        <variable type="vector3" name="water_settings_c" value="0.10830000042915 5.4512996673584 0"/>
+        <variable type="vector3" name="water_settings_b" value="0 0 0.27399998903275"/>
+        <bump_normal_texture file="units/world/water/water_weak_nm"/>
+        <variable type="vector3" name="water_settings_d" value="103 309 0.40900000929832"/>
+        <variable type="vector3" name="water_color_shallow" value="0 0.56692910194397 0.55358964204788"/>
+        <variable type="vector3" name="water_settings" value="0.94999998807907 1.1000000238419 0"/>
+        <reflection_texture file="units/payday2/cubemaps/cubemap_lxy_ext_df" type="cubemap"/>
+        <variable type="vector3" name="water_color_deep" value="0.25993517041206 0.27840051054955 0.36220473051071"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DIFFUSE_UVANIM:EXTERNAL_ALPHA_REF:VEGETATION_BENDING" name="mat_water_foam" version="2">
+        <diffuse_texture file="units/pd2_dlc_fish/nature/lxy_ext_bdrop_water/foam_fringe_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.5"/>
+        <variable type="scalar" name="speed" value="0.05"/>
+        <variable type="vector3" name="detail_settings" value="0 0 0"/>
+        <variable type="vector3" name="branch_settings" value="5 10 0"/>
+        <variable type="vector3" name="uv_speed" value="0 0.019999999552965 0"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:DIFFUSE_UVANIM:NORMALMAP:NORMAL_UVANIM:VEGETATION_BENDING" name="mat_stream" version="2">
+        <opacity_texture file="units/pd2_dlc_fex/architecture/fex_ext_fountain/fex_ext_fountain_water_alpha_op" mip="1"/>
+        <diffuse_texture file="units/world/water/water_foam_df"/>
+        <bump_normal_texture file="units/test/water_shader/water_nm"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="fresnel_settings" value="1.4900000095367 0.46999999880791 0.68000000715256"/>
+        <variable type="vector3" name="uv_speed" value="1.2000000476837 2.3748725652695e-07 0"/>
+        <variable type="scalar" name="speed" value="1.9"/>
+        <variable type="vector3" name="detail_settings" value="43.84400177002 0.94000005722046 0"/>
+        <variable type="vector3" name="branch_settings" value="60.475002288818 0.64300000667572 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_lake_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_concrete_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_grass" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_grass_01/corp_ext_grass_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_grass_01/corp_ext_grass_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE" name="mat_wall_stones" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_stone_wall_irregular_02_df"/>
+        <material_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_stone_wall_irregular_02_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_concrete_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_painted_concrete_walls_df"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_painted_concrete_walls_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_painted_concrete_walls_nm"/>
+        <variable type="vector3" name="tint_color" value="0.33858269453049 0.33858269453049 0.33858269453049"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE" name="mat_soil" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_df"/>
+        <material_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_tiles_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/corp_ext_ground_main/corp_ext_tiles_floor_df"/>
+        <material_texture file="units/pd2_dlc_corp/architecture/ext/corp_ext_ground_main/corp_ext_tiles_floor_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/ext/corp_ext_ground_main/corp_ext_tiles_floor_nm"/>
+        <variable type="vector3" name="tint_color" value="0.45372861623764 0.48818898200989 0.48436006903648"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_wood_planks" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_wood_planks_01/corp_ext_wood_planks_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_wood_planks_01/corp_ext_wood_planks_01_nm"/>
+        <material_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_wood_planks_01/corp_ext_wood_planks_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_tiles_floor_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/small_tiles_01/corp_ext_small_tiles_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/ext/textures/small_tiles_01/corp_ext_small_tiles_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="teak_deck" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/ext/chca_ext_front_deck/chca_ext_teak_deck_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/ext/chca_ext_front_deck/chca_ext_teak_deck_dnm"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/ext/chca_ext_front_deck/chca_ext_teak_deck_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="polished_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_int_polished_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_int_polished_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_int_polished_concrete_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="mat_ext_stonewall" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_stonewall_01/corp_ext_stonewall_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_stonewall_01/corp_ext_stonewall_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.035000001662411"/>
+        <variable type="vector3" name="tint_color" value="1 1 1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_ext_trim_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_trim_01/corp_ext_trim_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_trim_01/corp_ext_trim_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_metal_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_metal_trim_01/corp_int_metal_trim_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_metal_trim_01/corp_int_metal_trim_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.025"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_wall_plastic" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_plastic_panels_01/corp_int_floor_tiles_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_concrete_panels" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_concrete_panels_01/corp_int_concrete_panels_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_concrete_panels_01/corp_int_concrete_panels_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" name="wood_tile_black" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_wood_tiling_01/corp_int_wood_tiling_01_paint_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_wood_tiling_01/corp_int_wood_tiling_01_nm"/>
+        <variable type="vector3" name="tint_color" value="0.1176470592618 0.1176470592618 0.1176470592618"/>
+    </material>
+    <material render_template="generic:VERTEX_COLOR" name="collison" version="2"/>
+    <material render_template="generic" name="mat_int_tiling_black" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_plaster" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/int/int_textures/trai_int_plaster_01/trai_int_plaster_clean_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_wood_tiling_01/corp_int_wood_tiling_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_wood_tiling_01/corp_int_wood_tiling_01_nm"/>
+        <variable type="vector3" name="tint_color" value="0.38 0.38 0.38"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_il_on" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_spotlight_b/dah_prop_spotligh_b_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_spotlight" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_spotlight_b/dah_prop_spotligh_b_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/props/dah_prop_spotlight_b/dah_prop_spotligh_b_nm"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="mat_showcase_light1" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_light_df"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="scalar" name="falloff_exp" value="0.5"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="office_light" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/props/are_prop_office_lamp_ceiling/are_prop_office_lamp_ceiling_df"/>
+        <self_illumination_texture file="units/pd2_dlc_arena/props/are_prop_office_lamp_ceiling/are_prop_office_lamp_ceiling_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/props/are_prop_office_lamp_ceiling/are_prop_office_lamp_ceiling_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SIMPLE_TINT" name="tilling_black" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_df"/>
+        <variable type="vector3" name="tint_color" value="0 0 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SIMPLE_TINT" name="black" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_plaster_01/corp_int_plaster_dirty_01_df"/>
+        <variable type="vector3" name="tint_color" value="0.086614191532135 0.086614191532135 0.086614191532135"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_corp_small_rocks_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_small_rocks_01/corp_small_rocks_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_small_rocks_01/corp_small_rocks_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ext_concrete_light" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_nm"/>
+        <material_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP:VEGETATION_BENDING" name="mat_palm_alpha" version="2">
+        <diffuse_texture file="units/pd2_dlc_holly/mansion/vegetation/lxa_veg/lxa_veg_bush_palm_df"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/mansion/vegetation/lxa_veg/lxa_veg_bush_palm_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.08"/>
+        <variable type="scalar" name="speed" value="3.4960001660511"/>
+        <variable type="vector3" name="detail_settings" value="54.995002746582 3.4990000724792 0"/>
+        <variable type="vector3" name="branch_settings" value="529.99401855469 1.0950000286102 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_wood_plank_brett" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_wood_boards_01/corp_int_wood_boards_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_wood_boards_01/corp_int_wood_boards_01_nm"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:GSMA_ALPHA_MASKING:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="ranc_prop_shrubbery" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/vegetation/ranc_veg_prop_shrubbery/ranc_prop_shrubbery_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/vegetation/ranc_veg_prop_shrubbery/ranc_prop_shrubbery_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/vegetation/ranc_veg_prop_shrubbery/ranc_prop_shrubbery_gsma"/>
+        <variable type="scalar" name="alpha_ref" value="0.46600002213381"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <self_illumination_texture file="units/pd2_dlc_ranc/vegetation/ranc_veg_prop_shrubbery/ranc_prop_shrubbery_df"/>
+        <variable type="scalar" name="il_bloom" value="0.1"/>
+        <variable type="scalar" name="il_multiplier" value="match"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_wood_chips" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_wood_chips_01/corp_ext_wood_chips_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_wood_chips_01/corp_ext_wood_chips_01_nm"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" name="mat_fex_hedge" version="2">
+        <diffuse_texture file="units/world/props/hedge_buxbom/hedge_buxbom_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.010000000474975"/>
+        <bump_normal_texture file="units/world/props/hedge_buxbom/hedge_buxbom_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_emissive_1" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_trim_01/corp_ext_trim_01_df"/>
+        <variable type="scalar" name="il_multiplier" value="streetlight"/>
+        <self_illumination_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_trim_01/corp_ext_trim_01_df"/>
+        <variable type="scalar" name="il_bloom" value="0.37500001781154"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="m_corp_lab_furniture_set_01" version="2">
+        <diffuse_texture file="units/dev_tools/temp_textures/temp_texture_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="m_corp_lab_furniture_set_01_metal" version="2">
+        <diffuse_texture file="units/dev_tools/temp_textures/temp_texture_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_cushions" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_cushions_01/corp_cushions_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_rug" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_carpet_01/corp_int_carpet_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_wood_dark" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_wood_tiling_01/corp_int_wood_tiling_01_paint_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_wood_tint" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_wood_tiling_01/corp_int_wood_tiling_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_chair" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_election_chair/com_prop_election_chair_df"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_election_chair/com_prop_election_chair_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_int_vent_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_backstage_props/corp_vent_01/corp_prop_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_backstage_props/corp_vent_01/corp_prop_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_prop_backstage_ladder" version="2">
+        <diffuse_texture file="units/payday2/props/are_prop_backstage_ladder/are_prop_backstage_ladder_df"/>
+        <bump_normal_texture file="units/payday2/props/are_prop_backstage_ladder/are_prop_backstage_ladder_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_safehouse_light_fluorescent_hanging_a" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_light_fluorescent_hanging_a_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_safehouse_light_fluorescent_hanging_a_ill" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_light_fluorescent_hanging_a_df"/>
+        <self_illumination_texture file="units/payday2/architecture/safehouse/safehouse_light_fluorescent_hanging_a_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="3"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_table" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_election_table/com_prop_election_table_df"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_election_table/com_prop_election_table_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_int_concrete_wall_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_concrete_wall_01/corp_int_concrete_wall_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_concrete_wall_01/corp_int_concrete_wall_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_int_linoleum_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_linoleum_floor/corp_int_linoleum_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_linoleum_floor/corp_int_linoleum_floor_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_monitor_black" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/corp_computer/corp_prop_hack_computer_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/corp_computer/corp_prop_hack_computer_nm"/>
+        <material_texture file="units/pd2_dlc_corp/architecture/int/corp_computer/corp_prop_hack_computer_gsma"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" name="mat_glass" version="2">
+        <variable type="vector3" name="fresnel_settings" value="2 1 0.60000002384186"/>
+        <opacity_texture file="units/world/architecture/diamondheist/glass_door/glass_indoors_diamondheist_op"/>
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/windows/corp_windows_opaque/corp_windows_opaque_01_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="chair_mat" version="2">
+        <diffuse_texture file="units/payday2/props/off_prop_officehigh_chair/off_prop_officehigh_chair_deluxe_df"/>
+        <bump_normal_texture file="units/payday2/props/off_prop_officehigh_chair/off_prop_officehigh_chair_deluxe_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:DIFFUSE_UVANIM:NORMALMAP:NORMAL_UVANIM:SIMPLE_TINT" name="mat_int_water" version="2">
+        <diffuse_texture file="units/payday2/architecture/lux/lux_ext_pool_water_df"/>
+        <bump_normal_texture file="units/world/water/water_weak_nm"/>
+        <variable type="vector3" name="tint_color" value="0.11811023950577 0.11811023950577 0.11811023950577"/>
+        <variable type="vector3" name="uv_speed" value="0.0099999997764826 0 0"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" name="mat_signage_04" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_signage_04/corp_ext_signage_04_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/ext/textures/corp_ext_signage_04/corp_ext_signage_04_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.266"/>
+    </material>
+</materials>

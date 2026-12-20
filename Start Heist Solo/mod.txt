@@ -1,0 +1,18 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-start-heist-solo", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-start-heist-solo.json" } } ],
+	"name" : "Start Heist Solo",
+	"description" : "Marcmb is old",
+	"author" : "",
+	"version" : "1.0",
+	"keybinds" : [
+		{
+			"keybind_id" : "start_heist_solo",
+			"name" : "Start Heist Solo",
+			"description" : "Do it.",
+			"script_path" : "main.lua",
+			"run_in_menu" : true,
+			"run_in_game" : true,
+			"localized" : false
+		}
+	]
+}

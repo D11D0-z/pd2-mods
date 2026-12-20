@@ -1,0 +1,50 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE" name="mat_brown_monter" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_trim_df"/>
+        <variable type="scalar" name="glossiness_control" value="0.40300001914147"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_brown_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_brown_showcase_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_brown_showcase_tiles_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_brown_showcase_tiles_gsma"/>
+    </material>
+    <material version="2" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" decal_material="glass_breakable" name="mat_counter_glass">
+        <variable type="vector3" name="fresnel_settings" value="2 1 0.59999996423721"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_small_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_blue_df"/>
+        <reflection_texture file="units/pd2_dlc_rvd/environments/cubemaps/cubemap_rvd_stage2_int_jewlerystore" type="cubemap"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="mat_counter_light" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_jewelry_b_counters/com_prop_jewelry_b_counters_df" mip="1"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_jewelry_b_counters/com_prop_jewelry_b_counters_nm"/>
+        <self_illumination_texture file="units/payday2/props/com_prop_jewelry_b_counters/com_prop_jewelry_b_counters_il"/>
+        <variable type="scalar" name="il_multiplier" value="identity"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_white_monter" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_trim_white_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_monter_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_tiles_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_tiles_gsma"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="mat_showcase_light" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_light_df"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="scalar" name="falloff_exp" value="0.5"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_showcase_white_side" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_white_side_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_white_side_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_white_side_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:VERTEX_COLOR" name="mat_brown_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_brown_marble_df"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_brown_marble_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_mahogany_wood_df"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_mahogany_wood_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_mahogany_wood_nm"/>
+    </material>
+</materials>

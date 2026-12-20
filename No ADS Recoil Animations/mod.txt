@@ -1,0 +1,16 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-no-ads-recoil-animations", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-no-ads-recoil-animations.json" } } ],
+    "name" : "No ADS Recoil Animations",
+    "description" : "Disables recoil animations on most weapons when aiming down sights.",
+    "author" : "",
+	"contact" : "",
+    "version" : "1.8",
+	"blt_version" : 2,
+	"priority" : 0,
+	"hooks" : [
+    {
+        "hook_id" : "lib/units/beings/player/states/playerstandard",
+        "script_path" : "playerstandard.lua"
+    }
+    ]
+}

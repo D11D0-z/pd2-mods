@@ -1,0 +1,21 @@
+<materials version="3">
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:INSTANCED:OPACITY_FADE_TO_SOLID" name="glass_shattered" version="2">
+        <opacity_texture file="units/glass/window_glass/cracked_glass_op"/>
+        <diffuse_texture file="units/glass/window_glass/cracked_glass_df"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="3536 5784 0"/>
+        <reflection_texture file="environments/cubemaps/cubemap_diamond_01" type="cubemap"/>
+        <variable type="vector3" name="fresnel_settings" value="0 1 1"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:INSTANCED:OPACITY_FADE_TO_SOLID" name="mat_glass_int" version="2">
+        <opacity_texture file="units/glass/window_glass/windows_op_texture_04_op"/>
+        <diffuse_texture file="units/glass/window_glass/window_glass_blue_df"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="1331 6989 0"/>
+        <reflection_texture file="units/pd2_dlc_dah/environments/cubemaps/cubemap_white_highlight_blurry" type="cubemap"/>
+        <variable type="vector3" name="fresnel_settings" value="2 0.68000000715256 1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:INSTANCED:NORMALMAP" name="mat_rail_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_metallics_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_gsma"/>
+    </material>
+</materials>

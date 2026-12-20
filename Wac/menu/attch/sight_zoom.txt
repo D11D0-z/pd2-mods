@@ -1,0 +1,688 @@
+{
+	"menu_id" : "wac_menu_attch_sight_zoom",
+	"parent_menu_id" : "wac_menu_attch",
+	"title" : "wac_menu_attch_sightzoom_title",
+	"items" : [
+		{
+			"title" : "bm_wp_upg_o_specter",
+			"id" : "text_bm_wp_upg_o_specter",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_specter_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_specter_zoom",
+			"items" : [
+				"wac_zoom_4_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_specter_zoom",
+			"default_value" : 1
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_specterbackup_zoom",
+			"title" : "wac_replace_backupsightzoom_title",
+			"callback" : "callback_toggle_replace_specterbackup_zoom",
+			"items" : [
+				"wac_zoom_1_def_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi"
+			],
+			"value" : "replace_specterbackup_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_aimpoint",
+			"id" : "text_bm_wp_upg_o_aimpoint",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_aimpoint_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_aimpoint_zoom",
+			"items" : [
+				"wac_zoom_4_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_aimpoint_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_docter",
+			"id" : "text_bm_wp_upg_o_docter",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_docter_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_docter_zoom",
+			"items" : [
+				"wac_zoom_2_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_docter_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_eotech",
+			"id" : "text_bm_wp_upg_o_eotech",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_eotech_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_eotech_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_eotech_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_t1micro",
+			"id" : "text_bm_wp_upg_o_t1micro",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_t1micro_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_t1micro_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_t1micro_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_cmore",
+			"id" : "text_bm_wp_upg_o_cmore",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_cmore_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_cmore_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_cmore_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_acog",
+			"id" : "text_bm_wp_upg_o_acog",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_acog_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_acog_zoom",
+			"items" : [
+				"wac_zoom_6_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi"
+			],
+			"value" : "replace_acog_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_eotech_xps",
+			"id" : "text_bm_wp_upg_o_eotech_xps",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_eotech_xps_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_eotech_xps_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_eotech_xps_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_reflex",
+			"id" : "text_bm_wp_upg_o_reflex",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_reflex_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_reflex_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_reflex_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_rx01",
+			"id" : "text_bm_wp_upg_o_rx01",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_rx01_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_rx01_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_rx01_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_rx30",
+			"id" : "text_bm_wp_upg_o_rx30",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_rx30_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_rx30_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_rx30_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_cs",
+			"id" : "text_bm_wp_upg_o_cs",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_cs_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_cs_zoom",
+			"items" : [
+				"wac_zoom_4_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_cs_zoom",
+			"default_value" : 1
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_csbackup_zoom",
+			"title" : "wac_replace_backupsightzoom_title",
+			"callback" : "callback_toggle_replace_csbackup_zoom",
+			"items" : [
+				"wac_zoom_1_def_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi"
+			],
+			"value" : "replace_csbackup_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_spot",
+			"id" : "text_bm_wp_upg_o_spot",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_spot_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_spot_zoom",
+			"items" : [
+				"wac_zoom_4_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_spot_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_bmg",
+			"id" : "text_bm_wp_upg_o_bmg",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ta648_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ta648_zoom",
+			"items" : [
+				"wac_zoom_6_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi"
+			],
+			"value" : "replace_ta648_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_uh",
+			"id" : "text_bm_wp_upg_o_uh",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_uh1_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_uh1_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_uh1_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_fc1",
+			"id" : "text_bm_wp_upg_o_fc1",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_di_fc1_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_di_fc1_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_di_fc1_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_tf90",
+			"id" : "text_bm_wp_upg_o_tf90",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_tf90_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_tf90_zoom",
+			"items" : [
+				"wac_zoom_5_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_tf90_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_poe",
+			"id" : "text_bm_wp_upg_o_poe",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_poe_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_poe_zoom",
+			"items" : [
+				"wac_zoom_5_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_poe_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wpn_fps_upg_o_hamr",
+			"id" : "text_bm_wpn_fps_upg_o_hamr",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_hamr_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_hamr_zoom",
+			"items" : [
+				"wac_zoom_7_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_6_multi"
+			],
+			"value" : "replace_hamr_zoom",
+			"default_value" : 1
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_hamrbackup_zoom",
+			"title" : "wac_replace_backupsightzoom_title",
+			"callback" : "callback_toggle_replace_hamrbackup_zoom",
+			"items" : [
+				"wac_zoom_1_def_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi"
+			],
+			"value" : "replace_hamrbackup_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_atibal",
+			"id" : "text_bm_wp_upg_o_atibal",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_atibal_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_atibal_zoom",
+			"items" : [
+				"wac_zoom_6_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi"
+			],
+			"value" : "replace_atibal_zoom",
+			"default_value" : 1
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_atibalbackup_zoom",
+			"title" : "wac_replace_backupsightzoom_title",
+			"callback" : "callback_toggle_replace_atibalbackup_zoom",
+			"items" : [
+				"wac_zoom_1_def_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi"
+			],
+			"value" : "replace_atibalbackup_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_health",
+			"id" : "text_bm_wp_upg_o_health",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_health_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_health_zoom",
+			"items" : [
+				"wac_zoom_2_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_health_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_dardar",
+			"id" : "text_bm_wp_upg_o_dardar",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_dardar_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_dardar_zoom",
+			"items" : [
+				"wac_zoom_2_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_dardar_zoom",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_upg_o_rmr",
+			"id" : "text_bm_wp_upg_o_rmr",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_rmr_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_rmr_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_rmr_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_rms",
+			"id" : "text_bm_wp_upg_o_rms",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_shieldrms_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_shieldrms_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_shieldrms_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_o_rikt",
+			"id" : "text_bm_wp_upg_o_rikt",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_p1_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_p1_zoom",
+			"items" : [
+				"wac_zoom_3_def_multi",
+				"wac_zoom_1_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_0_multi"
+			],
+			"value" : "replace_p1_zoom",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wpn_fps_upg_o_xpsg33_magnifier",
+			"id" : "text_bm_wpn_fps_upg_o_xpsg33_magnifier",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g33magnifier_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g33magnifier_zoom",
+			"items" : [
+				"wac_zoom_9_def_multi",
+				"wac_zoom_8_multi",
+				"wac_zoom_7_multi",
+				"wac_zoom_5_multi",
+				"wac_zoom_6_multi"
+			],
+			"value" : "replace_g33magnifier_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wpn_fps_upg_o_sig",
+			"id" : "text_bm_wpn_fps_upg_o_sig",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_sigmagnifier_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_sigmagnifier_zoom",
+			"items" : [
+				"wac_zoom_9_def_multi",
+				"wac_zoom_8_multi",
+				"wac_zoom_7_multi",
+				"wac_zoom_6_multi",
+				"wac_zoom_5_multi"
+			],
+			"value" : "replace_sigmagnifier_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wpn_fps_upg_o_45rds",
+			"id" : "text_bm_wpn_fps_upg_o_45rds",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_45delta_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_45delta_zoom",
+			"items" : [
+				"wac_zoom_1_def_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi"
+			],
+			"value" : "replace_45delta_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wpn_fps_upg_o_45rds_v2",
+			"id" : "text_bm_wpn_fps_upg_o_45rds_v2",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_45t1micro_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_45t1micro_zoom",
+			"items" : [
+				"wac_zoom_1_def_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi"
+			],
+			"value" : "replace_45t1micro_zoom",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wpn_fps_upg_o_45steel",
+			"id" : "text_bm_wpn_fps_upg_o_45steel",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_dh_d45_zoom",
+			"title" : "",
+			"callback" : "callback_toggle_replace_dh_d45_zoom",
+			"items" : [
+				"wac_zoom_1_def_multi",
+				"wac_zoom_2_multi",
+				"wac_zoom_3_multi",
+				"wac_zoom_4_multi"
+			],
+			"value" : "replace_dh_d45_zoom",
+			"default_value" : 1
+		}
+	]
+}

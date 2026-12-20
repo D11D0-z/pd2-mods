@@ -1,0 +1,365 @@
+<materials version="3">
+	<material name="blend_concrete__blacktop_ext_02" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/blacktop_ext_04_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc2/csgo_textures/concrete/blacktop_ext_03_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc2/csgo_textures/concrete/blacktop_ext_04blend_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="buildings__gen20" render_template="generic:DIFFUSE_TEXTURE:RL_BACKDROP" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/buildings/gen20_df"/>
+	</material>
+	<material name="concrete__concrete_floor_04" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/concrete_floor_04_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__concrete_floor_02_blue" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/concrete_floor_02_blue_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__concrete_floor_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/concrete_floor_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__concrete_ext_09" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/concrete_ext_09_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__concrete_ext_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/concrete_ext_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__curba" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/curba_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__concretewall041c" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/concretewall041c_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__concrete_floor_10" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/concrete_floor_10_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="de_burger__bank_lockers" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/de_burger/bank_lockers_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__sewer_concretewall02a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/sewer_concretewall02a_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__rubble_floor_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/rubble_floor_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__highway_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/highway_02_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="nature__dirtfloor009c" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/nature/dirtfloor009c_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="de_train__train_brick_shortwall" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/de_train/train_brick_shortwall_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="de_piranesi__pi_wood3" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/de_piranesi/pi_wood3_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="de_nuke__nukdoorsb" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/de_nuke/nukdoorsb_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="de_cbble__grassfloor01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/de_cbble/grassfloor01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="de_train__train_brick_wall_06" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/de_train/train_brick_wall_06_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="de_train__train_brick_wall_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/de_train/train_brick_wall_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="metal__drtrimb" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/drtrimb_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/metal/metal_ext_09_nm"/>
+	</material>
+	<material name="metal__drtrimd" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/drtrimd_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="metal__freezerwall02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/freezerwall02_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="metal__metal_corrugated01b" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/metal_corrugated01b_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="metal__metal_ext_09" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/metal_ext_09_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/metal/metal_ext_09_nm"/>
+	</material>
+	<material name="metal__metal_floor_trim001" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/metal_floor_trim001_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/metal/metal_floor_trim001_nm"/>
+	</material>
+	<material name="metal__metal_ext_trim02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/metal_ext_trim02_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="metal__staircase_clean_beam_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/staircase_clean_beam_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="metal__metaldoor061a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/metaldoor061a_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="metal__metalcombine002" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/metalcombine002_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="nature__miltree005" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:RL_BACKDROP" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/nature/miltree005_df"/>
+		<variable value="0.096000000834465" type="scalar" name="alpha_ref"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="nature__giant_tree_card_01" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:RL_BIGPROPS" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/nature/giant_tree_card_01_df"/>
+		<variable value="0.043000001460314" type="scalar" name="alpha_ref"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="nature__dirtleaves01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/nature/dirtleaves01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="plaster__plaster03" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/plaster/plaster03_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="plaster__plaster_ceiling_03" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/plaster/plaster_ceiling_03_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="plaster__plaster_ext_19" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/plaster/plaster_ext_19_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="plaster__plaster_int_10" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/plaster/plaster_int_10_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="plaster__urban_plasterwall_00a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/plaster/urban_plasterwall_00a_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="plaster__urban_plasterwall_05a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/plaster/urban_plasterwall_05a_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="plaster__wall_white01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/plaster/wall_white01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="plaster__wallpaper01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/plaster/wallpaper01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="tile__urban_countertop01b" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/tile/urban_countertop01b_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="tile__tilefloor012a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/tile/tilefloor012a_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="tile__tile_mall_floor00" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/tile/tile_mall_floor00_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/tile/tile_mall_floor00_nm"/>
+	</material>
+	<material name="stone__wall_house01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/stone/wall_house01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="stone__stone_ext_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/stone/stone_ext_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="stone__stone_ext_04" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/stone/stone_ext_04_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/stone/stone_ext_04_nm"/>
+	</material>
+	<material name="wood__housesiding02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/wood/housesiding02_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/wood/housesiding02_nm"/>
+	</material>
+	<material name="wood__plywood_ext_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/wood/plywood_ext_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="wood__vertigo_plywoodb" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/wood/vertigo_plywoodb_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="wood__wood_ext_04" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/wood/wood_ext_04_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="wood__woodsiding_ext_05" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/wood/woodsiding_ext_05_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__cinderwall04" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/cinderwall04_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__cinderwall03c" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/cinderwall03c_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__cinderwall03b" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/cinderwall03b_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__blacktop_ext_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/blacktop_ext_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/concrete/blacktop_ext_01_nm"/>
+	</material>
+	<material name="buildings__gen20b" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/buildings/gen20b_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="buildings__gen20c" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/buildings/gen20c_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="buildings__tar_paper_ext_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/buildings/tar_paper_ext_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/buildings/tar_paper_ext_01_nm"/>
+	</material>
+	<material version="2" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="blend_nature__ground_grass01">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/nature/ground_grass02_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc2/csgo_textures/nature/ground_grass01_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc2/csgo_textures/nature/ground_grass01_mask_df"/>
+	</material>
+	<material name="buildings__concrete01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/buildings/concrete01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="buildings__composite005" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/buildings/composite005_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="buildings__asph_shingles02_a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/buildings/asph_shingles02_a_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="building_template__building_template001a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/building_template/building_template001a_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="metal__offgaragedr" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/offgaragedr_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="buildings__carpet004" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/buildings/carpet004_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="de_nuke_nukroofa" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/de_nuke/nukroofa_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="plaster__offwllb" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/plaster/offwllb_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/plaster/offwllb_nm"/>
+	</material>
+	<material name="stone__counter01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/stone/counter01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="wood__cabinets11" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/wood/cabinets11_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="tile__tile_int_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/tile/tile_int_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="metal__metal_ext_10" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/metal_ext_10_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/metal/metal_ext_09_nm"/>
+	</material>
+	<material name="signs__sign_milltown_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/signs/sign_milltown_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="wood__vostok_wood_ceiling" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/wood/vostok_wood_ceiling_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="blend_ground__ground_grass01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/brick/brick_ext_02_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="de_train__train_gravel_floor_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/de_train/train_gravel_floor_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="wood__plywood02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/wood/plywood02_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="metal__metalfence003a" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:RL_ENVIRONMENT" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/metal/metalfence003a_df"/>
+		<variable value="0.052999999374151" type="scalar" name="alpha_ref"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="wood__woodtrim_ext_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/wood/woodtrim_ext_02_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="brick__brick_ext_11" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/brick/brick_ext_11_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="concrete__blacktop_ext_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/blacktop_ext_02_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/concrete/blacktop_ext_01_nm"/>
+	</material>
+	<material name="nature__dirt02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/nature/dirt02_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material name="ground__farm_gravel_01a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/ground/farm_gravel_01a_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/csgo_textures/csgo_blank_nm"/>
+	</material>
+	<material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:VERTEX_COLOR" src="GLOBAL" version="2" name="glass">
+		<variable value="2 0.85999995470047 0.5" type="vector3" name="fresnel_settings"/>
+		<opacity_texture file="units/payday2/architecture/hcm/hcm_ext_01_glass_op"/>
+		<diffuse_texture file="units/payday2/architecture/hcm/hcm_ext_01_glass_df"/>
+		<reflection_texture global_texture="current_global_texture" type="cube"/>
+	</material>
+	<material version="2" render_template="generic:VERTEX_COLOR" name="mat_grey"/>
+	<material version="2" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:VEGETATION_BENDING" name="mat_csgo_rope">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/csgo_rope_df"/>
+		<variable value="0.034000001847744" type="scalar" name="alpha_ref"/>
+		<variable value="0.096000000834465" type="scalar" name="speed"/>
+		<variable value="1.9230000972748 0.24000000953674 0" type="vector3" name="detail_settings"/>
+		<variable value="19.231000900269 0.58600002527237 0" type="vector3" name="branch_settings"/>
+	</material>
+	<material version="2" render_template="generic:DIFFUSE_TEXTURE:RL_ENVIRONMENT" name="wood__woodwall005a">
+		<diffuse_texture file="units/pd2_dlc2/csgo_textures/wood/woodwall005a_df"/>
+	</material>
+	<material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" name="mat_bnk_int_wall_1">
+		<diffuse_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_df"/>
+		<bump_normal_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_nm"/>
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

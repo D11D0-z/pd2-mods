@@ -1,0 +1,14 @@
+<materials version="3">
+    <material name="mat_building" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_bdrop_near_institution/mus_bdrop_near_institution_club_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_bdrop_near_institution/mus_bdrop_near_institution_club_nm"/>
+    </material>
+    <material name="mat_building_a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_bdrop_near_institution/mus_bdrop_near_institution_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_bdrop_near_institution/mus_bdrop_near_institution_nm"/>
+    </material>
+    <material name="mat_effect" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_bdrop_near_institution/mus_bdrop_near_institution_il"/>
+        <variable value="sun" type="scalar" name="intensity"/>
+    </material>
+</materials>

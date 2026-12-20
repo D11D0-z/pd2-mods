@@ -1,0 +1,10 @@
+<materials version="3">
+    <material name="mat_donors" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/props/mus_prop_hallway_donorsign/mus_prop_hallway_donorsign_df"/>
+        <bump_normal_texture file="units/pd2_indiana/props/mus_prop_hallway_donorsign/mus_prop_hallway_donorsign_nm"/>
+    </material>	
+    <material name="mat_donors_lod1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/props/mus_prop_hallway_donorsign/mus_prop_hallway_donorsign_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_indiana/props/mus_prop_hallway_donorsign/mus_prop_hallway_donorsign_nm" mip="4"/>
+    </material>	
+</materials>

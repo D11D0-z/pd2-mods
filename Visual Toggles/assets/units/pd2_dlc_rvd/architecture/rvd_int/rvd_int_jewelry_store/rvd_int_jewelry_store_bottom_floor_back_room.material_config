@@ -1,0 +1,78 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_carved_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_carved_wood_basic_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_carved_wood_basic_nm"/>
+    </material>
+    <material render_template="generic" name="mat_white_panel_wall" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_wall_marble_brown" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_jewelry_store_tiles_brown_df"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_brown_marble_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_jewelry_store_tiles_brown_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="blinn7" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_carpet_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_carpet_floor_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_carpet" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_jewlerystore_carpet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_jewlerystore_carpet_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_jewlerystore_carpet_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_ceiling_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_ceiling_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_ceiling_floor_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_wooden_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_expensive_wood_panels_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_expensive_wood_panels_nm"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_beige_wooden_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_beige_wooden_trims_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_carpet_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_run/architecture/run_int_store_fronts/run_int_wall_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_carved_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_carved_wood_basic_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_carved_wood_basic_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_ceiling_illumination" version="2">
+        <diffuse_texture file="units/dev_tools/temp_textures/temp_texture_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_ceiling_light_glow" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_light_circle_ceiling_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_ceiling_light_glow_square" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_light_square_ceiling_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ceiling_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_ceiling_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_ceiling_tiles_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_int_white_walls" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_wall_white_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_wall_white_nm"/>
+        <variable type="vector3" name="tint_color" value="0.058823529630899 0.054901961237192 0.047058824449778"/>
+    </material>
+    <material render_template="generic:VERTEX_COLOR" name="mat_int_white_walls_color" version="2"/>
+    <material render_template="generic:VERTEX_COLOR" name="mat_int_white_walls_vxtc" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_wooden_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_white_painted_wood_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_wooden_wall_vxtc" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_expensive_wood_panels_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_expensive_wood_panels_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_gold_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/tiling_gold_df"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_int_jewelry_store/rvd_int_gold_v2_gsma"/>
+        <bump_normal_texture file="units/payday2/textures/blank_nm"/>
+        <variable type="vector3" name="tint_color" value="0.2392156869173 0.21960784494877 0.13725490868092"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_rvd_int_wall_steel" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_steel_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_steel_wall_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_steel_wall_gsma"/>
+    </material>
+</materials>

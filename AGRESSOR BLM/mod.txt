@@ -1,0 +1,40 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-agressor-blm", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-agressor-blm.json" } } ],
+	"name" : "AGRESSOR BLM",
+	"description" : "Best mod ever. Just extended BLM.",
+	"author" : "",
+	"contact" : "",
+	"version" : "1.6",
+	"blt_version" : 2,
+	"image"	: "agressor_blm.png",
+	"hooks" : [
+		{
+			"hook_id" : "lib/network/base/networkpeer",
+			"script_path" : "lua/networkpeer.lua"
+		},
+		{
+			"hook_id" : "lib/managers/menumanager", 
+			"script_path" : "lua/BerserkerLiveMatters.lua"
+		},
+		{
+			"hook_id" : "lib/managers/skilltreemanager", 
+			"script_path" : "lua/skilltreemanager.lua"
+		},
+		{
+			"hook_id" : "lib/player_actions/skills/playeractiontagteam", 
+			"script_path" : "lua/tagteamcancer.lua"
+		},
+		{
+			"hook_id" : "lib/units/beings/player/playerdamage", 
+			"script_path" : "lua/combatmediccancer.lua"
+		},
+		{
+			"hook_id" : "lib/units/beings/player/playerdamage", 
+			"script_path" : "lua/leechcancer.lua"
+		},
+		{
+			"hook_id" : "lib/units/beings/player/playerinventory",
+			"script_path" : "lua/hackercancer.lua"
+		}
+    ]
+}

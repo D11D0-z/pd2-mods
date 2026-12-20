@@ -1,0 +1,33 @@
+<materials version="3" group="melee_group">
+	<material name="mtr_fear" render_template="generic_customizable:CUBE_ENVIRONMENT_MAPPING:DECAL_STICKER_UV2:DEPTH_SCALING:DIFFUSE_TEXTURE:GRADIENTMAP:NORMALMAP:PATTERN_GRADIENTMAP:PATTERN_GRADIENTMAP_ANGLE_OFFSET:PATTERN_UV2:WEAR_TEAR_MASKING" unique="true" version="2">
+		<diffuse_texture file="units/pd2_dlc_ssm/weapons/wpn_fps_mel_fear/wpn_fps_mel_fear_df_wse_cc" />
+		<bump_normal_texture file="units/pd2_dlc_ssm/weapons/wpn_fps_mel_fear/wpn_fps_mel_fear_nm" />
+		<diffuse_layer1_texture file="units/payday2_cash/safes/default/base_gradient/base_default_df" />
+		<diffuse_layer2_texture file="units/payday2_cash/safes/default/pattern_gradient/gradient_default_df" />
+		<diffuse_layer0_texture file="units/payday2_cash/safes/default/pattern/pattern_default_df" />
+		<diffuse_layer3_texture file="units/payday2_cash/safes/default/sticker/sticker_default_df" />
+		<reflection_texture type="cube" global_texture="current_global_texture" />
+		<variable value="1 0 1" type="vector3" name="pattern_tweak" />
+		<variable value="0 0 0" type="vector3" name="pattern_pos" />
+		<variable value="1" type="scalar" name="wear_tear_value" />
+		<variable value="1 1 1" type="vector3" name="uv_scale" />
+		<variable value="0 0 0" type="vector3" name="uv_offset_rot" />
+		<variable value="0 0 0" type="vector3" name="cubemap_pattern_control" />
+	</material>
+	<material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:FPS" name="mtr_glass" version="2">
+		<variable type="vector3" name="fresnel_settings" value="0.45999997854233 0.87999999523163 0.9099999666214" />
+		<opacity_texture file="units/pd2_dlc_ssm/weapons/wpn_fps_mel_fear/wpn_fps_mel_fear_glass_df" />
+		<diffuse_texture file="units/pd2_dlc_ssm/weapons/wpn_fps_mel_fear/wpn_fps_mel_fear_glass_df_wse_cc" />
+		<reflection_texture type="cubemap" global_texture="current_global_texture" />
+	</material>
+	<material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:FPS" name="mat_label" version="2">
+		<diffuse_texture file="units/pd2_dlc_ssm/weapons/wpn_fps_mel_fear/wpn_fps_mel_fear_df_wse_cc" />
+		<variable type="scalar" name="intensity" value="identity" />
+	</material>
+	<material render_template="generic:DEPTH_SCALING:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:VERTEX_COLOR" name="mat_green_crap" version="2">
+		<diffuse_texture file="units/pd2_dlc_ssm/weapons/wpn_fps_mel_fear/wpn_fps_mel_fear_goop_df_wse_cc" />
+		<self_illumination_texture file="units/pd2_dlc_ssm/weapons/wpn_fps_mel_fear/wpn_fps_mel_fear_glass_df" />
+		<variable type="scalar" name="il_multiplier" value="candle" />
+		<variable type="scalar" name="il_bloom" value="0.89600004255772" />
+	</material>
+</materials>

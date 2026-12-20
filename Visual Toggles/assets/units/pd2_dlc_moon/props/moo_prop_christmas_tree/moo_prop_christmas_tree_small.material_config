@@ -1,0 +1,57 @@
+<materials version="3">
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE" name="mat_moo_prop_christmas_tree_branch" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_branch_df"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_branch_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.67000003182329"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_branch_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_moo_prop_christmas_tree_leaves" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_leaves_df"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_leaves_nm"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_moo_prop_christmas_tree_decoration_bones" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_decoration_df"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_decoration_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.49600002355874"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_decoration_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_decoration_il"/>
+        <variable type="scalar" name="il_multiplier" value="inside of borg queen"/>
+        <variable type="scalar" name="il_bloom" value="8.4100003994536"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_moo_prop_christmas_tree_decoration" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_decoration_df"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_decoration_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.49600002355874"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_decoration_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_decoration_il"/>
+        <variable type="scalar" name="il_multiplier" value="inside of borg queen"/>
+        <variable type="scalar" name="il_bloom" value="8.4100003994536"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE" name="mat_moo_prop_golden_bells" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_df"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_nm"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_golden_bells/moo_prop_golden_bells_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.14700000698213"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE" name="mat_moo_prop_tree_support" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_tree_support/moo_prop_tree_support_df"/>
+        <bump_normal_texture file="units/pd2_dlc_moon/props/moo_prop_tree_support/moo_prop_tree_support_nm"/>
+        <opacity_texture file="units/pd2_dlc_moon/props/moo_prop_tree_support/moo_prop_tree_support_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.79400003771298"/>
+    </material>
+    <material unique="true" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_lootbag" version="2">
+        <diffuse_texture file="units/payday2/pickups/gen_pku_lootbag/gen_pku_lootbag_df"/>
+        <bump_normal_texture file="units/payday2/pickups/gen_pku_lootbag/gen_pku_lootbag_nm"/>
+        <variable type="vector3" name="contour_color" value="1 0.5 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+    </material>
+    <material unique="true" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_special_bag" version="2">
+        <diffuse_texture file="units/payday2/pickups/gen_pku_cage_bag/gen_pku_cratebag_df"/>
+        <bump_normal_texture file="units/payday2/pickups/gen_pku_lootbag/gen_pku_lootbag_nm"/>
+        <variable type="vector3" name="contour_color" value="1 0.5 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_moo_prop_christmas_tree_trunk" version="2">
+        <diffuse_texture file="units/pd2_dlc_moon/props/moo_prop_christmas_tree/moo_prop_christmas_tree_trunk_df"/>
+    </material>
+</materials>

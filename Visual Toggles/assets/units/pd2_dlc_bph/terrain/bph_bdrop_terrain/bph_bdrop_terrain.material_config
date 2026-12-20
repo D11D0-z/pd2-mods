@@ -1,0 +1,20 @@
+<materials version="3">
+	<material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_temp" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/test_actors/temp_texture_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/test_actors/temp_texture_nm"/>
+        <material_texture file="units/pd2_dlc_sah/test_actors/temp_texture_gsma"/>
+    </material>
+	<material name="mat_terrain" render_template="generic" version="2" />
+	<material name="mat_concrete" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_d_int_concrete_df" />
+	</material>
+	<material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rock_soil_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_bph/terrain/ext_textures/bph_ext_rock_cliff_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bph/terrain/ext_textures/bph_ext_rock_cliff_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_bph/terrain/ext_textures/bph_ext_rocky_soil_df"/>
+        <variable type="vector3" name="blend_control" value="0.1499999910593 0.10000000149012 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_bph/terrain/ext_textures/bph_ext_rocky_soil_nm"/>
+        <material_texture file="units/pd2_dlc_bph/terrain/ext_textures/bph_ext_rock_cliff_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_bph/terrain/ext_textures/bph_ext_rocky_soil_gsma"/>
+    </material>
+</materials>

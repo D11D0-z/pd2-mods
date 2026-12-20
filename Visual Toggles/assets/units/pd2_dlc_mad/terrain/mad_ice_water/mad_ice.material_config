@@ -1,0 +1,22 @@
+<materials version="3">
+    <material name="mat_ice" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_ice_df"/>
+        <material_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_ice_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_ice_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_df"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_gsma"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_nm"/>
+        <variable value="0.26999998092651 0.5 0" type="vector3" name="blend_control"/>
+    </material>
+    <material name="mat_water" render_template="generic:CUBE_ENVIRONMENT_MAPPING:CUBE_ENVIRONMENT_MAPPING_WATER:DIFFUSE_TEXTURE:RL_BACKDROP:TRANSPARENT:WATER_BIG" version="2">
+        <diffuse_texture file="units/world/water/water_foam_df"/>
+        <variable value="0.30000001192093 1 0" type="vector3" name="water_settings_c"/>
+        <variable value="0.029999999329448 0.78139996528625 0.096000000834465" type="vector3" name="water_settings_b"/>
+        <bump_normal_texture file="units/world/water/water_2_nm"/>
+        <variable value="0.082136794924736 0.10418403893709 0.11023622006178" type="vector3" name="water_color_a"/>
+        <variable value="0.12496527284384 0.12555196881294 0.14960630238056" type="vector3" name="water_color_b"/>
+        <variable value="2.5 0 11240" type="vector3" name="water_settings"/>
+        <reflection_texture type="cubemap" file="environments/cubemaps/cubemap_mad_beach"/>
+        <variable value="135" type="scalar" name="depth_opacity"/>
+    </material>
+</materials>

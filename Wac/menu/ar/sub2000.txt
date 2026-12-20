@@ -1,0 +1,51 @@
+{
+	"menu_id" : "wac_menu_ar_sub2000",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_sub2000",
+	"items" : [
+		{
+			"title" : "bm_wp_sub2000_fg_gen2",
+			"id" : "text_bm_wp_sub2000_fg_gen2",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_sub2kgen2fg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_sub2kgen2fg",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_sub2000_fg_railed",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_sub2kgen2fg",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_sub2000_fg_railed",
+			"id" : "text_bm_wp_sub2000_fg_railed",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_sub2krailfg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_sub2krailfg",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_sub2000_fg_gen2",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_sub2krailfg",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_sub2ksupp",
+			"title" : "wac_replace_uniquesupp_title",
+			"callback" : "callback_toggle_replace_sub2ksupp",
+			"value" : "replace_sub2ksupp",
+			"default_value" : false
+		}
+	]
+}

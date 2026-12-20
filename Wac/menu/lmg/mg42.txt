@@ -1,0 +1,32 @@
+{
+	"menu_id" : "wac_menu_lmg_mg42",
+	"parent_menu_id" : "wac_menu_lmg",
+	"title" : "bm_w_mg42",
+	"items" : [
+		{
+			"title" : "bm_wp_mg42_b_mg34",
+			"id" : "text_bm_wp_mg42_b_mg34",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mg32barrel",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mg32barrel",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_mg32barrel",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_mg42_dlt19",
+			"title" : "wac_replace_uniquesupp_title",
+			"callback" : "callback_toggle_replace_mg42_dlt19",
+			"value" : "replace_mg42_dlt19",
+			"default_value" : false
+		}
+	]
+}

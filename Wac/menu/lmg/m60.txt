@@ -1,0 +1,93 @@
+{
+	"menu_id" : "wac_menu_lmg_m60",
+	"parent_menu_id" : "wac_menu_lmg",
+	"title" : "bm_w_m60",
+	"items" : [
+		{
+			"title" : "bm_wp_m60_b_short",
+			"id" : "text_bm_wp_m60_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m60shortb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m60shortb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_m60shortb",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_m60_ns",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_m60_ns",
+			"value" : "replace_m60_ns",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_m60_fg_tactical",
+			"id" : "text_bm_wp_m60_fg_tactical",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m60tactfg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m60tactfg",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m60_fg_tropical",
+				"bm_wp_m60_fg_keymod",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_m60tactfg",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_m60_fg_tropical",
+			"id" : "text_bm_wp_m60_fg_tropical",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m60wtffg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m60wtffg",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m60_fg_tactical",
+				"bm_wp_m60_fg_keymod",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_m60wtffg",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_m60_fg_keymod",
+			"id" : "text_bm_wp_m60_fg_keymod",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m60keymodfg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m60keymodfg",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m60_fg_tactical",
+				"bm_wp_m60_fg_tropical",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_m60keymodfg",
+			"default_value" : 1
+		}
+	]
+}

@@ -1,0 +1,9 @@
+<materials version="3">
+    <material name="mtr_safe" unique="true" version="2" render_template="generic:CONTOUR:DIFFUSE_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/payday2/equipment/gen_interactable_sec_safe_overkill/overkill_df"/>
+        <bump_normal_texture file="units/payday2/equipment/gen_interactable_sec_safe_overkill/overkill_nm"/>
+        <variable value="0" type="scalar" name="contour_opacity"/>
+        <variable value="1 1 1" type="vector3" name="contour_color"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

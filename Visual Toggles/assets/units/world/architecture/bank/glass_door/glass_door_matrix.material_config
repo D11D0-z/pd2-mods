@@ -1,0 +1,22 @@
+<materials version="3">
+    <material version="2" decal_material="glass_breakable" name="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE">
+        <variable value="0 1 0.59999996423721" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_default_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_default_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+    <material name="glass_shattered" decal_material="glass_breakable" version="2" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE">
+        <variable value="2 1 0.59999996423721" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/glass/glass_shattered_2_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_shattered_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+    <material name="logo_white" decal_material="metal" version="2" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:OPACITY_TEXTURE">
+        <variable value="0.5" type="scalar" name="alpha_ref"/>
+		<diffuse_texture file="units/world/props/blank_df"/>
+        <opacity_texture file="units/world/props/bank/first_world_bank_logo/fwb_decal_logo/first_world_bank_logo_op"/>
+    </material>
+    <material name="bank_atlas" render_template="generic:DIFFUSE_TEXTURE:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/world/architecture/bank/textures/bank_atlas_df"/>
+    </material>
+</materials>

@@ -1,0 +1,9 @@
+<materials version="3">
+	<material name="des_prop_lab_corner_counter"  render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/props/mad_prop_forensic_shelf_cupboard_desk/mad_forensic_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/props/mad_prop_forensic_shelf_cupboard_desk/mad_forensic_nm"/>
+    </material>
+    <material name="mat_mad_mulplanes" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/shadow_mullplan/shadow_mullplan_df"/>
+    </material>
+</materials>

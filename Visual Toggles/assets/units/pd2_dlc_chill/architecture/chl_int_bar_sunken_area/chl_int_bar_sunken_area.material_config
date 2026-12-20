@@ -1,0 +1,19 @@
+<materials version="3">
+    <material name="mat_chl_int_bar_sofa" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_sunken_area/chl_int_bar_sunken_area_sofa_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_sunken_area/chl_int_bar_sunken_area_sofa_nm" />
+    </material>
+    <material name="mat_chl_int_bar_frame" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_sunken_area/chl_int_bar_sunken_area_frame_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_sunken_area/chl_int_bar_sunken_area_frame_nm" />
+    </material>
+    <material name="mat_wall_a1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_building_concrete_floor_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_building_concrete_floor_01_nm" />
+    </material>
+	<material name="mat_concrete" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/mad_concrete_slabs_02_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/mad_concrete_slabs_02_nm" />
+    </material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

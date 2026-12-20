@@ -1,0 +1,13 @@
+<materials version="3">
+    <material render_template="generic" name="pasted__mat_party_cup" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_party_cup" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_party_cup/dah_prop_party_cup_red_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/props/dah_prop_party_cup/dah_prop_party_cup_red_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.027000001282431"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_party_cup_tint" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_party_cup/dah_prop_party_cup_red_white_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/props/dah_prop_party_cup/dah_prop_party_cup_red_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.023000001092441"/>
+    </material>
+</materials>

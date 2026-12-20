@@ -1,0 +1,11 @@
+local __send_begin_trade = TradeManager._send_begin_trade
+function TradeManager:_send_begin_trade(criminal)
+    if not criminal then return end
+	return __send_begin_trade(self, criminal)
+end
+
+local __send_cancel_trade = TradeManager._send_cancel_trade
+function TradeManager:_send_cancel_trade(criminal)
+    if not criminal then return end
+	return __send_cancel_trade(self, criminal)
+end

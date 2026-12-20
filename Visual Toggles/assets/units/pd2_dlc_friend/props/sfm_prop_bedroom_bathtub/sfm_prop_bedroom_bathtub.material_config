@@ -1,0 +1,33 @@
+<materials version="3">
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_sfm_bathtub" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_bathtub/sfm_prop_bedroom_bathtub_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_bathtub/sfm_prop_bedroom_bathtub_nm"/>
+        <material_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_bathtub/sfm_prop_bedroom_bathtub_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_grate" version="2">
+        <diffuse_texture file="units/payday2/props/ind_prop_sewer_grate/grate_df"/>
+        <bump_normal_texture file="units/payday2/props/ind_prop_sewer_grate/grate_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="mtr_grate_glowing" version="2">
+        <variable type="scalar" name="il_multiplier" value="identity"/>
+        <diffuse_texture file="units/payday2/props/ind_prop_sewer_grate/grate_df"/>
+        <bump_normal_texture file="units/payday2/props/ind_prop_sewer_grate/grate_nm"/>
+        <self_illumination_texture file="units/payday2/props/ind_prop_sewer_grate/grate_il"/>
+    </material>
+    <material render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="hud_brackets" version="2">
+        <diffuse_texture file="units/gui/gui_brackets_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="scalar" name="falloff_exp" value="1"/>
+    </material>
+    <material render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="hud_danger" version="2">
+        <diffuse_texture file="units/gui/thermite_indicator_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="scalar" name="falloff_exp" value="2"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_contour" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="0 1 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+</materials>

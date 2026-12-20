@@ -1,0 +1,12 @@
+<materials version="3">
+    <material name="mat_chl_carpet_trim" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_v2/chl_int_bar_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_v2/chl_int_bar_trim_nm"/>
+    </material>
+    <material name="mat_chl_int_bar_carpet" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_v2/bnk_int_part_01_df"/>
+    </material>
+    <material name="mat_chl_int_bar_ao" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_v2/chl_int_bar_ao_plane_df"/>
+    </material>
+</materials>

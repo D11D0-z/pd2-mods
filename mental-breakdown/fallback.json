@@ -1,0 +1,10 @@
+{
+  "enable": true,
+  "icon": "illum.dds",
+  "textures": {
+    "diffuse_texture": "base.dds",
+    "self_illumination_texture": "illum.dds"
+  },
+  "uv": { "x": 0.05, "y": 0.0 },
+  "il": { "bloom": 1.0, "multiplier": 1.0 }
+}

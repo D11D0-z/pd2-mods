@@ -1,0 +1,36 @@
+{
+	"menu_molvis_menu_title" : "Grenade and Molotov Radius Visualizer",
+	"menu_molvis_menu_desc" : "Change the appearance of the radius visualizers",
+	"menu_molvis_colorpicker_set_molotov_color_title" : "Customize fire puddle color",
+	"menu_molvis_colorpicker_set_molotov_color_desc" : "Set the molotov visualizer color. Requires Colorpicker mod.",
+	"menu_molvis_set_molotov_color_alpha_title" : "Alpha",
+	"menu_molvis_set_molotov_color_alpha_desc" : "Set visualizer transparency. Higher numbers are more visible.",
+	"menu_molvis_prompt_missing_colorpicker_title" : "Color Picker mod installation required",
+	"menu_molvis_prompt_missing_colorpicker_desc" : "You must install \"Color Picker\" in order to use this feature!\n\nYou can install it from here: $URL",
+	"menu_molvis_set_molotov_shape_draw_mode_title" : "Molotov Visualizer Shape",
+	"menu_molvis_set_molotov_shape_draw_mode_desc" : "Choose which preview shape to render for the Molotov's area of effect.",
+	"menu_molvis_colorpicker_set_grenade_color_title" : "Customize grenade radius color",
+	"menu_molvis_colorpicker_set_grenade_color_desc" : "Set the grenade radius color. Requires Colorpicker mod.",
+	"menu_molvis_set_grenade_color_alpha_title" : "Alpha",
+	"menu_molvis_set_grenade_color_alpha_desc" : "Set visualizer transparency. Higher numbers are more visible.",
+	"menu_molvis_set_grenade_shape_draw_mode_title" : "Grenade Visualizer Shape",
+	"menu_molvis_set_grenade_shape_draw_mode_desc" : "Choose which preview shape to render for grenades' radius visualizer.",
+	
+	"menu_molvis_colorpicker_set_smokeout_color_title" : "Customize Sicario smokescreen color",
+	"menu_molvis_colorpicker_set_smokeout_color_desc" : "Set the smokescreen visualizer color. Requires Colorpicker mod.\nThis color is used when you are outside of the smokescreen.",
+	"menu_molvis_set_smokeout_color_alpha_title" : "Alpha",
+	"menu_molvis_set_smokeout_color_alpha_desc" : "Set visualizer transparency. Higher numbers are more visible.",
+	"menu_molvis_set_smokeout_shape_draw_mode_title" : "Smokescreen Shape (Outside)",
+	"menu_molvis_set_smokeout_shape_draw_mode_desc" : "Choose which preview shape to render for Sicario's Smokescreen radius visualizer.\nThis shape is used when you are outside of the smokescreen.",
+	
+	"menu_molvis_colorpicker_set_smokein_color_title" : "Customize Sicario smokescreen color (inside smokescreen)",
+	"menu_molvis_colorpicker_set_smokein_color_desc" : "Set the smokescreen visualizer color. Requires Colorpicker mod.\nThis color is used when you are inside of the smokescreen.",
+	"menu_molvis_set_smokein_color_alpha_title" : "Alpha",
+	"menu_molvis_set_smokein_color_alpha_desc" : "Set visualizer transparency. Higher numbers are more visible.",
+	"menu_molvis_set_smokein_shape_draw_mode_title" : "Smokescreen Shape (Inside)",
+	"menu_molvis_set_smokein_shape_draw_mode_desc" : "Choose which preview shape to render for Sicario's Smokescreen radius visualizer.\nThis shape is used when you are inside of the smokescreen.",
+	
+	"menu_molvis_shape_1" : "None",
+	"menu_molvis_shape_2" : "Cylinder",
+	"menu_molvis_shape_3" : "Sphere"
+}

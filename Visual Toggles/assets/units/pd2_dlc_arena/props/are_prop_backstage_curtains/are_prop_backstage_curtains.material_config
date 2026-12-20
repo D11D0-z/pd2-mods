@@ -1,0 +1,10 @@
+<materials version="3">
+    <material name="mat_curtains_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="3" file="units/pd2_dlc_arena/props/are_prop_backstage_curtains/are_prop_backstage_curtains_df"/>
+        <bump_normal_texture mip="3" file="units/pd2_dlc_arena/props/are_prop_backstage_curtains/are_prop_backstage_curtains_nm"/>
+    </material>
+    <material name="mat_curtains" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/props/are_prop_backstage_curtains/are_prop_backstage_curtains_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/props/are_prop_backstage_curtains/are_prop_backstage_curtains_nm"/>
+    </material>
+</materials>

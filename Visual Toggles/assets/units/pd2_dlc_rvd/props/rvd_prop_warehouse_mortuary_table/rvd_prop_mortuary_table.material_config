@@ -1,0 +1,13 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rvd_interior_drain" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_warehouse_mortuary_table/rvd_prop_warehouse_mortuary_table_drain_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/props/rvd_prop_warehouse_mortuary_table/rvd_prop_warehouse_mortuary_table_drain_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_warehouse_mortuary_table/rvd_prop_warehouse_mortuary_table_drain_gsma"/>
+    </material>
+	<material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rvd_interior_tiles_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_tiles_wall_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_tiles_wall_02_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_tiles_wall_02_gsma"/>
+    </material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

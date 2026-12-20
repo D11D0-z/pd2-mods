@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_gen_prop_container_a" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_container_a/gen_prop_container_a_df"/>
+        <bump_normal_texture file="units/payday2/props/gen_prop_container_a/gen_prop_container_a_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.03"/>
+    </material>
+</materials>

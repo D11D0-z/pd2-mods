@@ -1,0 +1,17 @@
+<materials version="3">
+    <material version="2" src="GLOBAL" name="mat_glass" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR">
+        <diffuse_texture file="units/payday2/architecture/hcm/hcm_ext_01_glass_df"/>
+    </material>
+    <material name="mat_blinds" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm/hcm_ext_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm/hcm_ext_01_nm"/>
+    </material>
+    <material name="mat_hcm" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm/hcm_ext_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm/hcm_ext_01_nm"/>
+    </material>
+    <material name="mat_lod" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_drive/architecture/hcm_buildings/textures/hcm_04_lod_df"/>
+    </material>
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+</materials>

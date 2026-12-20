@@ -1,0 +1,39 @@
+<materials version="3">
+	 <material name="cellar_concrete_floor" version="2" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR">
+        <diffuse_texture file="units/world/architecture/suburbia/textures/cellar_concrete_df"/>
+    </material>
+	<material name="garage_plywood" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/world/architecture/suburbia/garage_plywood_df"/>
+    </material>
+	<material name="interior" render_template="generic:DIFFUSE_TEXTURE:RL_BIGPROPS:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/world/architecture/suburbia/textures/wallpaper_df"/>
+    </material>
+	<material name="interior_plaster" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_wall_white_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_int_wall_white_nm"/>
+    </material>
+	<material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" name="pool">
+        <diffuse_texture file="units/world/architecture/suburbia/textures/pool_tile_df"/>
+        <bump_normal_texture file="units/world/architecture/suburbia/textures/pool_tile_nm"/>
+    </material>
+	<material name="roof" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/world/architecture/suburbia/textures/roof1_df"/>
+        <bump_normal_texture file="units/world/architecture/suburbia/textures/roof1_nm"/>
+    </material>
+	<material name="wood" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BIGPROPS:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/world/architecture/suburbia/textures/wood_df"/>
+        <bump_normal_texture file="units/world/architecture/suburbia/textures/wood_nm"/>
+    </material>
+	<material name="wood_details" render_template="generic:DIFFUSE_TEXTURE:RL_BIGPROPS" version="2">
+        <diffuse_texture file="units/world/architecture/suburbia/textures/wood_df"/>
+    </material>
+	<material name="wood_floor" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/world/architecture/suburbia/childrens_room/wood_floor_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" decal_material="grass" name="mat_grass_xy" version="2">
+        <variable value="0" type="scalar" name="specular_power"/>
+        <diffuse_texture file="units/payday2/architecture/str_ext_park_ground/str_ext_park_ground_grass_xy_df"/>
+        <bump_normal_texture file="units/payday2/architecture/str_ext_park_ground/str_ext_park_ground_grass_xy_nm"/>
+    </material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

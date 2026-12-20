@@ -1,0 +1,61 @@
+<materials version="3">
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+    <material name="mat_hcm_lobby_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_01_nm"/>
+    </material>
+    <material name="mat_hcm_lobby_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_02_nm"/>
+    </material>
+    <material name="mat_hcm_lobby_03" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_03_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_03_nm"/>
+    </material>
+    <material name="mat_hcm_lobby_04" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_04_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_04_nm"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_hcm_lobby_01_cubemap">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_01_nm"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="mat_hcm_lobby_02_il">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_02_nm"/>
+        <self_illumination_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_02_il"/>
+        <variable value="sun" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mat_hcm_lobby_05" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_05_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_05_nm"/>
+    </material>
+    <material version="2" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_hcm_lobby_logo">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_logo_df"/>
+        <variable value="flashlight" type="scalar" name="intensity"/>
+    </material>
+    <material name="mat_hcm_lobby_logo_wall" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_logo_df"/>
+        <variable value="flashlight" type="scalar" name="intensity"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_hcm_lobby_02_cubemap">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_02_nm"/>
+    </material>
+    <material name="mat_hcm_lobby_logo_glow" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_logo_glow_df"/>
+        <variable value="inside of borg queen" type="scalar" name="intensity"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_hcm_lobby_03_cubemap">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_03_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_03_nm"/>
+    </material>
+    <material version="2" render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" name="mat_hcm_lobby_logo_glow_01">
+        <diffuse_texture file="units/payday2/architecture/hcm_tunnel/hcm_lobby_logo_glow_01_df"/>
+        <variable value="dimlight" type="scalar" name="intensity"/>
+    </material>
+	<material name="mat_conelight" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm_int_storefront/hcm_int_storefront_add_df"/>
+        <variable value="searchlight" type="scalar" name="intensity"/>
+    </material>
+</materials>

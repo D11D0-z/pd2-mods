@@ -1,0 +1,46 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_2WEIGHTS" name="mat_electrics" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/electrics_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/electrics_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_3WEIGHTS" name="mat_default_parts_low" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/default_parts_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/default_parts_nm"/>
+    </material>
+    <material render_template="generic:CONTOUR:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_3WEIGHTS" name="mat_default_parts_low_outline" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/default_parts_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/default_parts_nm"/>
+        <variable type="vector3" name="contour_color" value="1 1 1"/>
+        <variable type="scalar" name="contour_opacity" value="0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_2WEIGHTS" name="mat_frame" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/frame_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/frame_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_1WEIGHT" name="mat_battery" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/battery_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/battery_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_2WEIGHTS" name="mtr_lootbag" version="2">
+        <diffuse_texture file="units/payday2/pickups/gen_pku_lootbag/gen_pku_lootbag_df"/>
+        <bump_normal_texture file="units/payday2/pickups/gen_pku_lootbag/gen_pku_lootbag_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_2WEIGHTS" name="mtr_canvasbag" version="2">
+        <diffuse_texture file="units/payday2/pickups/gen_pku_canvasbag/gen_pku_canvasbag_df"/>
+        <bump_normal_texture file="units/payday2/pickups/gen_pku_canvasbag/gen_pku_canvasbag_nm"/>
+    </material>
+    <material render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM:SKINNED_3WEIGHTS" name="mat_cut" version="2">
+        <variable type="scalar" name="intensity" value="sun"/>
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/laser_trail_df"/>
+        <variable type="vector3" name="uv0_speed" value="1 0 0"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:SKINNED_1WEIGHT" name="mat_trail" version="2">
+        <variable type="scalar" name="intensity" value="sun"/>
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_drill/textures/laser_trail_df"/>
+    </material>
+    <material unique="true" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_sentrygun" version="2">
+        <diffuse_texture file="units/payday2/equipment/gen_equipment_sentry/sentry_df"/>
+        <bump_normal_texture file="units/payday2/equipment/gen_equipment_sentry/sentry_nm"/>
+    </material>
+    <material render_template="generic" name="Default" version="2"/>
+</materials>

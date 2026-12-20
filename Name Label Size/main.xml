@@ -1,0 +1,14 @@
+<table name="NameLabelSize" global_key="NameLabelSize">
+	<Localization directory="loc" default="english.txt"/>
+	
+		<Options name="Options" auto_build_menu="true" auto_load="true">
+			<options title_id="namelabel_size_slider" desc_id="namelabel_options_desc">
+				<option name="NameLabelSize1" title_id="namelabel_reduction_title" desc_id="namelabel_reduction_desc" type="number" min="8" max="24" default_value="12" show_value="true"/>
+				</option>
+			</options>
+	</Options>
+		
+	<Hooks directory="hooks">
+		<hook source_file="lib/managers/hudmanagerpd2" file="hudmanagerpd2.lua"/>
+	</Hooks>
+</table>

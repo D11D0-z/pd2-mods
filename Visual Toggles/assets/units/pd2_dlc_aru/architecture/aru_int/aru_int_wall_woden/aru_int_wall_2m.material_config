@@ -1,0 +1,36 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_lxy_int_ceiling_glossy" version="2">
+        <diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_ceiling_glossy_df"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_ceiling_glossy_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_aru_door" version="2">
+        <diffuse_texture file="units/pd2_dlc_aru/architecture/aru_int/int_textures/aru_int_wood_door_df"/>
+        <bump_normal_texture file="units/pd2_dlc_aru/architecture/aru_int/int_textures/aru_int_wood_door_nm"/>
+        <material_texture file="units/pd2_dlc_aru/architecture/aru_int/int_textures/aru_int_wood_door_gsma"/>
+    </material>
+    <material decal_material="no_decal" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_lxy_int_gold" version="2">
+        <diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_gold_df"/>
+        <material_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_gold_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_gold_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_lxy_int_veneer" version="2">
+        <diffuse_texture file="units/pd2_dlc_aru/architecture/aru_int/int_textures/aru_int_veneer_df"/>
+        <bump_normal_texture file="units/pd2_dlc_aru/architecture/aru_int/int_textures/aru_int_veneer_nm"/>
+        <material_texture file="units/pd2_dlc_aru/architecture/aru_int/int_textures/aru_int_veneer_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_lxy_mahogany_dark" version="2">
+        <diffuse_texture file="units/pd2_dlc_aru/architecture/aru_int/int_textures/aru_mahogany_dark_df"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_mahogany_dark_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_lxy_mahogany_dark_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_aru/architecture/aru_int/int_textures/aru_int_wood_dado_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_wood_dado_trim_nm"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_lxy_mahogany_light" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_mahogany_light_df"/>
+        <bump_normal_texture file="units/pd2_dlc_aru/architecture/aru_int/int_textures/aru_int_veneer_nm"/>
+        <material_texture file="units/pd2_dlc_aru/architecture/aru_int/int_textures/aru_mahogany_dark_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.38431373238564 0.3195079267025 0.2516878247261"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

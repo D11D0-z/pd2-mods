@@ -1,0 +1,7 @@
+<materials version="3">
+	 <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_pex_int_trims_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_trims_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_trims_01_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_trims_01_gsma"/>
+    </material>
+</materials>

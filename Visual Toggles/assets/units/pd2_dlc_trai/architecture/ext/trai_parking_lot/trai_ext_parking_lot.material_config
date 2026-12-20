@@ -1,0 +1,171 @@
+<materials version="3">
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:RL_BACKDROP" name="backdrop_forest_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/vegetation/trai_bdrop_forest_a_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/vegetation/trai_bdrop_forest_a_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.014"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:RL_BACKDROP" name="backdrop_trees_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/vegetation/trai_ext_bridge_backdrop_trees_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.010000000707805"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM" name="mat_cars" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/trai_ext_backdrop_cars_df"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="vector3" name="uv0_speed" value="0.096000194549561 0 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP" name="mat_ind_bdrop" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_bdrop_all_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_bdrop_all_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BACKDROP" version="2" name="mat_ind_bdrop_small">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_bdrop_small_all_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_bdrop_small_all_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2" name="mat_lcm_b_ext_rooftar_a">
+        <diffuse_texture file="units/payday2/architecture/lcm_b/lcm_b_ext_rooftar_a_df"/>
+        <bump_normal_texture file="units/payday2/architecture/lcm_b/lcm_b_ext_rooftar_a_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_ind_ext_01b" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_01a_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_01a_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_ind_ext_level_floor" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_floor_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_floor_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_ind_ext_level_0" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_0_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_0_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_ind_int_door_window_metal_01" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_int_door_window_metal_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_int_door_window_metal_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_ind_ext_01b_cube" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_01a_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_01a_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_ext_ground_cgfx_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_prop_mill_ground_b_wet_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_prop_mill_ground_a_wet_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_prop_mill_ground_mask_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_prop_mill_ground_b_nm"/>
+        <normal_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_prop_mill_ground_a_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_ext_ground_cgfx_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_soil_dead_shrubs_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_veg_forest_wall_bed_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_prop_mill_ground_mask_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_soil_dead_shrubs_nm"/>
+        <normal_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_veg_forest_wall_bed_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_ext_ground_cgfx_03" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_prop_mill_ground_b_wet_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_terrain_sand_02_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_prop_mill_ground_mask_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_terrain_sand_02_nm"/>
+        <normal_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_soil_dead_shrubs_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_ext_ground_cgfx_04" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_soil_dead_shrubs_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_terrain_sand_02_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_prop_mill_ground_mask_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_soil_dead_shrubs_nm"/>
+        <normal_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_terrain_sand_02_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_road_asphalt" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_road_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_road_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_ext_pavement_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_pavement_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_pavement_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_ext_grass_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_grass_01_df"/>
+        <variable type="vector3" name="tint_color" value="0.44881892204285 0.44177865982056 0.44177865982056"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_grass_01_nm"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:SIMPLE_TINT:VERTEX_COLOR" name="mat_ext_road_markings" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_road_markings_df"/>
+        <opacity_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_road_markings_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/road/trai_ext_road_markings_nm"/>
+        <variable type="vector3" name="tint_color" value="1 1 1"/>
+    </material>
+    <material decal_material="metal" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2" name="mtr_des_prop_str_electric_pole">
+        <variable type="scalar" name="specular_power" value="0"/>
+        <diffuse_texture file="units/payday2/props/ind_prop_alley_electric_pole/ind_prop_alley_electric_pole_df"/>
+        <bump_normal_texture file="units/payday2/props/ind_prop_alley_electric_pole/ind_prop_alley_electric_pole_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_transformer" version="2">
+        <diffuse_texture file="units/payday2/props/ind_ext_power_transformer/ind_ext_power_transformer_df"/>
+        <bump_normal_texture file="units/payday2/props/ind_ext_power_transformer/ind_ext_power_transformer_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_ext_dirt_pile" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_terrain_sand_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/backdrop/ground/trai_terrain_sand_02_nm"/>
+        <variable type="vector3" name="tint_color" value="0.30708658695221 0.30708658695221 0.30708658695221"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_trai_metal_panels_tint" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_trai_metal_beams" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_painted_metal_df"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_painted_metal_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_painted_metal_nm"/>
+        <variable type="vector3" name="tint_color" value="0.18110233545303 0.18110233545303 0.18110233545303"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_ext_concrete_walls" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_walls/trai_int_cast_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_walls/trai_int_cast_concrete_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_trai_windows" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_windows_02_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_trai_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_nm"/>
+        <material_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_trai_ext_brick_red" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_d_int_wall_brick_01_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_d_int_wall_brick_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_d_int_wall_brick_01_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_d_int_wall_brick_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_ext_flat_stone" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_flat_stone_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_flat_stone_nm"/>
+        <material_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_flat_stone_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.82677161693573 0.82677161693573 0.82677161693573"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_trai_metal_beam" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.40500001923647"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_trai_metal_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_floor/trai_int_metal_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_floor/trai_int_metal_floor_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_trai_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_nm"/>
+        <material_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_gsma"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:OPACITY_FADE" name="mat_trai_dirt_trim" version="2">
+        <opacity_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_dirt_skirt_mask"/>
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_dirt_skirt_df"/>
+        <variable type="vector3" name="opacity_fade" value="10 2286 0"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE" name="mat_trai_leaks" version="2">
+        <opacity_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_decals_leaking_mask"/>
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_decals_leaking_df"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

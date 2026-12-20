@@ -1,0 +1,14 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_gambling_skylight" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_casino_skylight/chca_int_casino_skylight_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_casino_skylight/chca_int_casino_skylight_nm"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_casino_skylight/chca_int_casino_skylight_glass_gsma"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:NORMALMAP" name="mat_gambling_skylight_Glass" version="2">
+        <opacity_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_casino_skylight/chca_int_casino_skylight_glass_op"/>
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_casino_skylight/chca_int_casino_skylight_glass_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_casino_skylight/chca_int_casino_skylight_glass_nm"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

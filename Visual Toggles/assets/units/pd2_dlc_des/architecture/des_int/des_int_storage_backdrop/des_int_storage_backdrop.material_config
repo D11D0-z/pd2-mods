@@ -1,0 +1,51 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_concrete_floor_clean" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/concrete_floor_rough/des_concrete_floor_rough _df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/tiling_textures/concrete_floor_rough/des_concrete_floor_rough _nm"/>
+        <material_texture file="units/pd2_dlc_des/tiling_textures/concrete_floor_rough/des_concrete_floor_rough _gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_stone_inside" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/des_int_covered_rock/des_int_covered_rock_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/tiling_textures/des_int_covered_rock/des_int_covered_rock_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_des/tiling_textures/des_int_covered_rock/des_int_covered_rock_concrete_gsma"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_des/tiling_textures/des_int_covered_rock/des_int_covered_rock_df"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_des/tiling_textures/des_int_covered_rock/des_int_covered_rock_gsma"/>
+        <normal_layer0_texture file="units/pd2_dlc_des/tiling_textures/des_int_covered_rock/des_int_covered_rock_nm"/>
+        <variable type="vector3" name="blend_control" value="0.41999998688698 0 0"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:VERTEX_COLOR" name="mat_metal_beam" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_bdrop_arena/are_bdrop_arena_metal_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.034000001847744"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_concrete_backdrop" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/concrete_broken_rebar_01/des_concrete_broken_rebar_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/tiling_textures/concrete_broken_rebar_01/des_concrete_broken_rebar_01_nm"/>
+        <material_texture file="units/pd2_dlc_des/tiling_textures/concrete_broken_rebar_01/des_concrete_broken_rebar_01_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF" name="mat_shelves_backdrop" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/architecture/des_int/des_int_storage_backdrop/des_int_shelves_backdrop_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.26200001244433"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_flare" version="2">
+        <diffuse_texture file="effects/payday2/textures/flares/flare01_df"/>
+        <variable type="scalar" name="intensity" value="dimlight"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" version="2" name="mat_flare_v2">
+        <diffuse_texture file="effects/payday2/textures/flares/street_light_flare_big_round_02_df"/>
+        <variable type="scalar" name="intensity" value="streetlight"/>
+    </material>
+    <material name="light_cone" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DOUBLE_SIDED:VIEW_ANGLE_FALLOFF_OP" decal_material="sheet_metal" version="2">
+        <diffuse_texture file="units/payday2/props/ind_prop_light_cones/ind_prop_light_cones_docks_df"/>
+        <variable type="scalar" name="falloff_exp" value="2.6900999546051"/>
+        <variable type="scalar" name="intensity" value="match"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_box_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/props/bry_prop_crate_wood_murkywater/gen_prop_crate_wood_green_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/props/bry_prop_crate_wood_murkywater/gen_prop_crate_wood_green_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_box_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_jfr/props/jfr_prop_crate_b/prop_crate_b_df"/>
+        <bump_normal_texture file="units/pd2_dlc_jfr/props/jfr_prop_crate_b/prop_crate_b_nm"/>
+        <material_texture file="units/pd2_dlc_jfr/props/jfr_prop_crate_b/prop_crate_b_gsma"/>
+    </material>
+</materials>

@@ -1,0 +1,24 @@
+<materials version="3">
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_ind_warehouse_vault">
+        <diffuse_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_df"/>
+        <bump_normal_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_nm"/>
+    </material>
+    <material name="mat_ind_warehouse_vault_ceiling" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_df"/>
+        <bump_normal_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_nm"/>
+        <variable value="candle" type="scalar" name="il_multiplier"/>
+        <self_illumination_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_il"/>
+    </material>
+    <material name="mat_ind_warehouse_vault_illum" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_df"/>
+        <bump_normal_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_nm"/>
+        <self_illumination_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_il"/>
+        <variable value="sun" type="scalar" name="il_multiplier"/>
+    </material>
+   
+</materials>
+
+
+
+

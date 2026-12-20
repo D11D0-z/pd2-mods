@@ -1,0 +1,74 @@
+{
+	"menu_id" : "wac_menu_pis_coltdef",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_shrew",
+	"items" : [
+		{
+			"title" : "bm_wp_shrew_g_bling",
+			"id" : "text_bm_wp_shrew_g_bling",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_coltdefblinggrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_coltdefblinggrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_coltdefblinggrip",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_shrew_g_ergo",
+			"id" : "text_bm_wp_shrew_g_ergo",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_coltdefergogrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_coltdefergogrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_coltdefergogrip",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_coltdefextmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_coltdefextmag",
+			"value" : "replace_coltdefextmag",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_shrew_sl_milled",
+			"id" : "text_bm_wp_shrew_sl_milled",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_coltdefmilledsl",
+			"title" : "",
+			"callback" : "callback_toggle_replace_coltdefmilledsl",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_pis_usp_b_tactical"
+			],
+			"value" : "replace_coltdefmilledsl",
+			"default_value" : 1
+		}
+	]
+}

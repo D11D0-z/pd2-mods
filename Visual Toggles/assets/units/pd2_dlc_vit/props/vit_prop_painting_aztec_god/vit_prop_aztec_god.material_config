@@ -1,0 +1,26 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_painting_aztec_god" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_painting_aztec_god/vit_prop_painting_aztec_art_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_paiting_frame" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_painting_aztec_god/vit_prop_painting_frame_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_painting_aztec_god/vit_prop_painting_frame_nm"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_painting_aztec_god/vit_prop_painting_frame_gsma"/>
+    </material>
+    <material unique="true" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_THRESHOLD_SWEEP" name="mat_glow" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_painting_aztec_god/vit_prop_painting_frame_glow_df"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="vector3" name="threshold_sweep_color_s" value="0.84251970052719 0.70705580711365 0.029735989868641"/>
+        <variable type="vector3" name="threshold_sweep_color_e" value="0.06299215555191 0.0086459824815392 0.047429393976927"/>
+        <variable type="scalar" name="threshold_sweep_op_s" value="0.026000001234934"/>
+        <variable type="scalar" name="threshold_sweep_op_e" value="0.99900004744995"/>
+        <variable type="scalar" name="threshold_sweep_fuzziness_s" value="0.23200001101941"/>
+        <variable type="scalar" name="threshold_sweep_fuzziness_e" value="0.99900004744995"/>
+        <variable type="scalar" name="threshold_sweep_speed" value="0.44900002132636"/>
+        <variable type="scalar" name="threshold_sweep_time_exp" value="1.0030000476399"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DOUBLE_SIDED" name="mat_glow_still" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_long_lamp/gen_prop_long_lamp_glow_v4_df"/>
+        <variable type="scalar" name="intensity" value="candle"/>
+    </material>
+</materials>

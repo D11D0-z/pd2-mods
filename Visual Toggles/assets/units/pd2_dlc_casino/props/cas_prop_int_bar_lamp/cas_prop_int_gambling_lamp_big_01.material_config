@@ -1,0 +1,30 @@
+<materials version="3" group="cas_prop_int_gambling_lamp_big_01">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="mat_cas_prop_hallway_lamp_pendent" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_int_bar_lamp/cas_prop_hallway_lamp_pendent_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_int_bar_lamp/cas_prop_hallway_lamp_pendent_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_casino/props/cas_prop_int_bar_lamp/cas_prop_hallway_lamp_pendent_il"/>
+        <variable type="scalar" name="il_multiplier" value="megatron"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_il" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_int_bar_lamp/cas_prop_int_bar_lamp_ilplane_df"/>
+        <variable type="scalar" name="intensity" value="dimlight"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:SELF_ILLUMINATION" name="mat_lamp" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_int_bar_lamp/cas_prop_int_bar_lamp_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_int_bar_lamp/cas_prop_int_bar_lamp_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.048000000417233"/>
+        <self_illumination_texture file="units/pd2_dlc_casino/props/cas_prop_int_bar_lamp/cas_prop_int_bar_lamp_02_il"/>
+        <variable type="scalar" name="il_multiplier" value="identity"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_gamb" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_clubbed_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_clubbed_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_gam_pillar_05" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_clubbed_05_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_clubbed_05_nm"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mull_desks" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_d_int_desk_mull_decal_df"/>
+    </material>
+</materials>

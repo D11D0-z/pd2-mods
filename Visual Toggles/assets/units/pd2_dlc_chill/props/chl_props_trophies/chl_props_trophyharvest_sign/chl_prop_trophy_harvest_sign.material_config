@@ -1,0 +1,14 @@
+<materials version="3">
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_ao" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_mullplan/ch_int_mullplan_circle_df"/>
+    </material>
+     <material name="mat_bnk_prop_harvest_sign_entrance" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BIGPROPS" version="2">
+        <diffuse_texture file="units/payday2/props/bnk_prop_harvest_sign/bnk_prop_harvest_sign_df"/>
+        <bump_normal_texture file="units/payday2/props/bnk_prop_harvest_sign/bnk_prop_harvest_sign_nm"/>
+    </material>
+	<material name="mat_trophy_base" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_chill/props/chl_props_trophies/chl_prop_trophy_base/chl_prop_trophy_base_df"  />
+		<bump_normal_texture file="units/pd2_dlc_chill/props/chl_props_trophies/chl_prop_trophy_base/chl_prop_trophy_base_nm"/>
+		<material_texture file="units/pd2_dlc_chill/props/chl_props_trophies/chl_prop_trophy_base/chl_prop_trophy_base_gsma"/>
+	</material>
+</materials>

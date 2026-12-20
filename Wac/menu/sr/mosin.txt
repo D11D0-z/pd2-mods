@@ -1,0 +1,55 @@
+{
+	"menu_id" : "wac_menu_sr_mosin",
+	"parent_menu_id" : "wac_menu_sr",
+	"title" : "bm_w_mosin",
+	"items" : [
+		{
+			"title" : "bm_wp_mosin_b_long",
+			"id" : "text_bm_wp_mosin_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mosinm9130barrel",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mosinm9130barrel",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_mosin_b_short"
+			],
+			"value" : "replace_mosinm9130barrel",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_mosin_b_short",
+			"id" : "text_bm_wp_mosin_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mosinm38barrel",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mosinm38barrel",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_mosin_b_long"
+			],
+			"value" : "replace_mosinm38barrel",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_mosinblackstock",
+			"title" : "wac_replace_usestndst_title",
+			"callback" : "callback_toggle_replace_mosinblackstock",
+			"value" : "replace_mosinblackstock",
+			"default_value" : false
+		}
+	]
+}

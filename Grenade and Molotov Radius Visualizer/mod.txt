@@ -1,0 +1,41 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-grenade-and-molotov-radius-visualizer", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-grenade-and-molotov-radius-visualizer.json" } } ],
+	"name" : "Grenade and Molotov Radius Visualizer",
+	"description" : "Shows the radius of player grenades, player-spawned fire puddles, and Sicario smokescreen grenades.",
+	"author" : "",
+	"contact" : "",
+	"version" : "1.1.1",
+	"blt_version" : 2,
+	"image" : "icon.png",
+	"color" : "255 255 0",
+	"hooks" : [
+		{
+			"hook_id" : "lib/managers/menumanager",
+			"script_path" : "lua/menumanager.lua"
+		},
+		{
+			"hook_id" : "lib/units/environment/environmentfire",
+			"script_path" : "lua/environmentfire.lua"
+		},
+		{
+			"hook_id" : "lib/units/weapons/grenades/grenadebase",
+			"script_path" : "lua/grenadebase.lua"
+		},
+		{
+			"hook_id" : "lib/units/weapons/grenades/m79grenadebase",
+			"script_path" : "lua/grenadebase.lua"
+		},
+		{
+			"hook_id" : "lib/units/weapons/grenades/stickygrenade",
+			"script_path" : "lua/grenadebase.lua"
+		},
+		{
+			"hook_id" : "lib/units/weapons/grenades/poisongasgrenade",
+			"script_path" : "lua/grenadebase.lua"
+		},
+		{
+			"hook_id" : "lib/managers/player/smokescreeneffect",
+			"script_path" : "lua/smokescreeneffect.lua"
+		}
+	]
+}

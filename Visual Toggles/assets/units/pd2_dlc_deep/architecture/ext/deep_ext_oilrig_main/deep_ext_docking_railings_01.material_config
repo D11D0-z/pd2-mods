@@ -1,0 +1,52 @@
+<materials version="3">
+	<material name="mat_deep_metal_railling_trim" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_railling_trim/deep_metal_railling_trim_df" />
+	</material>
+	<material name="mat_deep_metal_railling_trim1" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_railling_trim/deep_metal_railling_trim_df" />
+	</material>
+	<material name="mat_deep_metal_railling_trim3" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_railling_trim/deep_metal_railling_trim_df" />
+	</material>
+	<material name="mat_diamond_plate" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_nm" />
+		<variable name="glossiness_control" type="scalar" value="0.091000004322268" />
+		<variable name="blend_control" type="vector3" value="0.5 1 0" />
+		<diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_dirty_df" />
+		<diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_mask" />
+	</material>
+	<material name="mat_diamond_plate1" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_df" />
+		<variable name="alpha_ref" type="scalar" value="0" />
+	</material>
+	<material name="mat_metal_01" render_template="generic" version="2" />
+	<material name="mat_red_lamp" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" version="2">
+		<diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_security_door/dah_red_button_df" />
+		<self_illumination_texture file="units/pd2_dlc_dah/props/dah_prop_security_door/dah_red_button_df" />
+		<variable name="il_multiplier" type="scalar" value="sun" />
+		<variable name="il_bloom" type="scalar" value="9.999000474927" />
+	</material>
+	<material name="mat_ceiling" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_metal_ceiling_df" />
+		<bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_metal_ceiling_nm" />
+	</material>
+	<material name="mat_floor_beams" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_des/architecture/des_int/des_int_floor_beams/des_int_metal_floor_beam_df" />
+		<bump_normal_texture file="units/pd2_dlc_des/architecture/des_int/des_int_floor_beams/des_int_metal_floor_beam_nm" />
+	</material>
+	<material name="mat_metal_corrugated_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_corrugated_01/deep_metal_corrugated_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_corrugated_01/deep_metal_corrugated_01_nm" />
+	</material>
+	<material name="mat_metal_painted_white" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_nm" />
+	</material>
+	<material name="mat_trim_beams_01" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_trim_beams_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_trim_beams_01_nm" />
+		<material_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_trim_beams_01_gsma" />
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

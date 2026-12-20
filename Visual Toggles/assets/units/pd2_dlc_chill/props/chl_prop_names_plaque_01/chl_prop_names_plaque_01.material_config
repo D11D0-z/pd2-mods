@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_chl_prop_names_plaque" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_names_plaque_01/chl_prop_names_plaque_2023_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_names_plaque_01/chl_prop_names_plaque_2023_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_names_plaque_01/chl_prop_names_plaque_2023_gsma"/>
+    </material>
+</materials>

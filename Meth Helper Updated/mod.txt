@@ -1,0 +1,21 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-meth-helper-updated", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-meth-helper-updated.json" } } ],
+	"name" : "Meth Helper (Updated)",
+	"description" : "Updated version of Meth Helper.\nAdds a BLT mod options menu for silent/private message cooking,\nand support for Locke's cooking lines in U198.",
+	"author" : "",
+	"contact" : "",
+	"version" : "2.47",
+	"blt_version" : 2,
+	"image" : "mhu.png",
+	"color" : "255 255 0",
+	"hooks" : [
+		{
+			"hook_id" : "lib/managers/menumanager",
+			"script_path" : "lua/menumanager.lua"
+		},
+		{
+			"hook_id" : "lib/managers/dialogmanager"
+			"script_path" : "lua/dialogmanager.lua"
+		}
+	]
+}

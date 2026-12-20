@@ -1,0 +1,26 @@
+<materials version="3" group="com_int_gallery_paintings">
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+    <material name="mat_int_gallery" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/com_int_gallery/com_int_gallery_df"/>
+        <bump_normal_texture file="units/payday2/architecture/com_int_gallery/com_int_gallery_nm"/>
+    </material>
+    
+    <material name="mtr_painting" version="2" render_template="generic:DIFFUSE_TEXTURE">
+        <diffuse_texture file="units/payday2/props/shared_textures/com_int_gallery_wall_painting_large_ben_qwek_1_df"/>
+    </material>
+	
+	
+	
+	
+    <material name="hud_brackets" render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/gui/gui_brackets_df"/>
+        <variable value="identity" type="scalar" name="intensity"/>
+        <variable value="1" type="scalar" name="falloff_exp"/>
+    </material>
+    <material name="mtr_saw" render_template="effect:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/gui/sawblade_indicator_df"/>
+        <variable value="identity" type="scalar" name="intensity"/>
+        <variable value="2" type="scalar" name="falloff_exp"/>
+        <variable value="3 0 0" type="vector3" name="uv0_speed"/>
+    </material>
+</materials>

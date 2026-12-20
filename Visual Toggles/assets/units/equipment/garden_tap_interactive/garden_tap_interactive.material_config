@@ -1,0 +1,6 @@
+<materials version="3" group="garden_tap_interactive">
+    <material name="mtr_garden_tap" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/equipment/garden_tap_interactive/garden_tap_interactive_df"/>
+        <bump_normal_texture file="units/equipment/garden_tap_interactive/garden_tap_interactive_nm"/>
+    </material>
+</materials>

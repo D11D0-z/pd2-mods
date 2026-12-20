@@ -1,0 +1,15 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_metal" version="2">
+        <diffuse_texture file="units/payday2/architecture/com_int_election/com_int_election_metal_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/com_int_election/com_int_election_metal_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_wall_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_wall_marble_nm"/>
+        <material_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_wall_marble_gsma"/>
+    </material>
+    <material render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE:INSTANCED" name="mat_text" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_info_sign/auc_prop_info_text_op"/>
+        <variable type="scalar" name="intensity" value="searchlight"/>
+    </material>
+</materials>

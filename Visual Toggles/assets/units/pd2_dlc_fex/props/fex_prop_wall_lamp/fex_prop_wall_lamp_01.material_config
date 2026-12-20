@@ -1,0 +1,31 @@
+<materials version="3">
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mtr_outline" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="1.0 0.5 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:INSTANCED:NORMALMAP" name="mat_wall_lamp" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_df" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_gsma" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_nm" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:INSTANCED:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_glow" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_df" mip="1"/>
+        <self_illumination_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_df" mip="1"/>
+        <variable type="scalar" name="il_bloom" value="2.9370001395"/>
+        <variable type="scalar" name="il_multiplier" value="searchlight"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:INSTANCED:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_glow_frame" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_df" mip="1"/>
+        <self_illumination_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_df" mip="1"/>
+        <variable type="scalar" name="il_bloom" value="9.999000474927"/>
+        <variable type="scalar" name="il_multiplier" value="flashlight"/>
+        <material_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:INSTANCED:NORMALMAP" name="mat_light_off" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/props/sah_prop_wall_lamp/sah_prop_wall_lamp_01_gsma" mip="1"/>
+    </material>
+</materials>

@@ -1,0 +1,169 @@
+{
+	"menu_id" : "wac_menu_smg_microuzi",
+	"parent_menu_id" : "wac_menu_smg",
+	"title" : "bm_w_baka",
+	"items" : [
+		{
+			"title" : "bm_wp_baka_b_comp",
+			"id" : "text_bm_wp_baka_b_comp",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_microuzicomp",
+			"title" : "",
+			"callback" : "callback_toggle_replace_microuzicomp",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_microuzicomp",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "wac_replace_uniquesupp_title",
+			"id" : "text_wac_replace_uniquesupp_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_microuzisupp",
+			"title" : "",
+			"callback" : "callback_toggle_replace_microuzisupp",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_b_longsupp",
+				"bm_wp_baka_b_midsupp",
+				"bm_wp_baka_b_smallsupp"
+			],
+			"value" : "replace_microuzisupp",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_baka_b_longsupp",
+			"id" : "text_bm_wp_baka_b_longsupp",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_microuzi_supplong",
+			"title" : "",
+			"callback" : "callback_toggle_replace_microuzi_supplong",
+			"items" : [
+				"wac_default_multi",
+				"wac_nomodel_multi"
+				"bm_wp_upg_ns_ass_smg_small",
+				"bm_wp_upg_ns_ass_smg_medium",
+				"bm_wp_upg_ns_ass_smg_large",
+				"bm_wp_upg_ns_ass_pbs1",
+				"bm_wp_upg_ns_pis_small",
+				"bm_wp_upg_ns_pis_medium",
+				"bm_wp_upg_ns_pis_large",
+				"bm_wp_upg_ns_medium_gem",
+				"bm_wp_upg_ns_pis_medium_slim",
+				"bm_wp_upg_ns_large_kac",
+				"bm_wp_upg_ns_ass_filter",
+				"bm_wp_upg_ns_pis_jungle",
+				"bm_wp_upg_ns_shot_thick",
+				"bm_wp_upg_ns_sho_salvo_large",
+				"bm_wp_upg_ns_pis_putnik",
+				"bm_wp_polymer_ns_silencer",
+				"bm_wp_cobray_ns_silencer",
+				"bm_wp_sr2_ns_silencer",
+				"bm_wp_mp7_b_suppressed",
+				"bm_wp_schakal_ns_silencer",
+				"bm_wp_scorpion_b_suppressed",
+				"bm_wp_uzi_b_suppressed",
+				"bm_wp_baka_b_smallsupp",
+				"bm_wp_baka_b_midsupp",
+				"bm_wp_mp9_b_suppressed",
+				"bm_wp_shak12_ns_suppressor",
+				"bm_wp_m4_upg_fg_mk12",
+				"bm_wp_kacchainsaw_suppressor",
+				"bm_wp_upg_ak_ns_tgp"
+			],
+			"value" : "replace_microuzi_supplong",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_m4_s_standard",
+			"id" : "text_bm_wp_m4_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_microuzifoldedst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_microuzifoldedst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_s_unfolded",
+				"bm_wp_baka_s_standard"
+			],
+			"value" : "replace_microuzifoldedst",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_spas12_s_no",
+			"id" : "text_bm_wp_spas12_s_no",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_microuzinost",
+			"title" : "",
+			"callback" : "callback_toggle_replace_microuzinost",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_s_unfolded",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_microuzinost",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_baka_s_unfolded",
+			"id" : "text_bm_wp_baka_s_unfolded",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_microuzinunfoldst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_microuzinunfoldst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_s_standard",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_microuzinunfoldst",
+			"default_value" : 1
+		},
+		{
+			"title" : "wac_replace_akimbost_title",
+			"id" : "text_wac_replace_akimbost_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_microuzix_st",
+			"title" : "",
+			"callback" : "callback_toggle_replace_microuzix_st",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_s_standard",
+				"bm_wp_baka_s_unfolded"
+			],
+			"value" : "replace_microuzix_st",
+			"default_value" : 1
+		}
+	]
+}

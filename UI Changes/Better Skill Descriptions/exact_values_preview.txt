@@ -1,0 +1,271 @@
+Preview of the 'Exact values' block for every skill, generated from the game's data files.
+In game the values are read live from your installed game, and skill names in the
+'(... with <skill>)' notes appear translated instead of as internal ids. Safe to delete.
+
+[Combat Medic]
+Basic: Revive damage reduction x0.7 (-30%) for 5 s.
+Ace: Revived crew health x1.3 (+30%).
+[Pain Killer]
+Basic: Revived crew damage reduction x0.7 (-30%) for 5 s.
+Ace: Revived crew damage reduction x0.2 (-80%) for 5 s.
+[Quick Fix]
+Basic: First aid kit deploy time x0.5 (-50%).
+Ace: First aid kit damage reduction upgrade.
+[Combat Doctor]
+Basic: Doctor bag quantity +1.
+[Uppers]
+Basic: First aid kit quantity +7.
+Ace: First aid kit quantity +10; First aid kit auto-use radius 5 m.
+[Inspire]
+Basic: Revive interaction time x0.5 (-50%); Shout boost on crew, speed x1.2 (+20%), reload x1.2 (+20%) for 10 s, every 3.5 s.
+Ace: Revive crew by shouting, cooldown 20 s.
+[Forced Friendship]
+Basic: Cable tie quantity +4; Cable tie interact time x0.25 (-75%).
+Ace: Crew damage absorption +0.5 per hostage.
+[Joker]
+Basic: Converted enemies' damage x0.65 (-35%); Convert enemies; Convert enemies max minions 1 (2 with cable_guy).
+Ace: Converted enemies' damage x1; Convert interaction time x0.35 (-65%).
+[Confident]
+Basic: Intimidate range x1.5 (+50%); Intimidate aura 10 m; Civ intimidation x1.5 (+50%); Intimidation x1.5 (+50%).
+Ace: Convert enemies max minions 1 (2 with joker).
+[Partners in Crime]
+Basic: Minion master speed x1.1 (+10%); Converted enemies' damage taken x0.55 (-45%).
+Ace: Minion master health x1.3 (+30%); Converted enemies' damage taken x0.01 (-99%).
+[Stockholm Syndrome]
+Basic: Civ calming alerts.
+Ace: Super syndrome level 1.
+[Hostage Taker]
+Basic: Health regen with a hostage +1.5% health.
+Ace: Health regen with a hostage +4.5% health.
+[Stable Shot]
+Basic: Stability index +2.
+Ace: Standing-still accuracy index +4.
+[Marksman]
+Basic: Weapon single-fire accuracy index +2.
+Ace: Single-fire ADS spread x0.8 (-20%).
+[Rifleman]
+Basic: Weapon enter steelsight speed x2 (+100%); Steelsight normal movement speed.
+Ace: Assault rifle zoom increase +2; Sniper rifle zoom increase +2; SMG zoom increase +2; LMG zoom increase +2; Pistol zoom increase +2; Assault rifle moving accuracy index +2; Sniper rifle moving accuracy index +2; SMG moving accuracy index +2.
+[Aggressive Reload]
+Basic: Assault rifle reload speed x1.15 (+15%); SMG reload speed x1.15 (+15%); Sniper rifle reload speed x1.15 (+15%).
+Ace: Reload after a single-fire headshot kill x2 (+100%) for 4 s.
+[Ammo Effiency]
+Basic: Ammo back 1 ammo per 3 headshots within 6 s.
+Ace: Ammo back 1 ammo per 2 headshots within 6 s.
+[Graze]
+Basic: Sniper rifle graze 20% of the damage (headshot kill: 20%) within 1 m.
+Ace: Sniper rifle graze 20% of the damage (headshot kill: 100%) within 1 m.
+[Underdog]
+Basic: Damage when outnumbered x1.15 (+15%) for 7 s.
+Ace: Damage taken when outnumbered x0.9 (-10%) for 7 s.
+[Shotgun Impact]
+Basic: Shotgun stability index +2; Shotgun damage x1.05 (+5%).
+Ace: Shotgun damage x1.15 (+15%).
+[Shotgun CQB]
+Basic: Shotgun reload speed x1.15 (+15%).
+Ace: Shotgun enter steelsight speed x2.25 (+125%); Shotgun reload speed x1.5 (+50%).
+[Close By]
+Basic: Shotgun hip run and shoot.
+Ace: Shotgun hip rate of fire x1.35 (+35%); Shotgun magazine capacity inc +15.
+[Far Away]
+Basic: Shotgun ADS spread x0.6 (-40%).
+Ace: Shotgun ADS range x1.5 (+50%).
+[Overkill]
+Basic: Overkill damage x1.75 (+75%) for 20 s.
+Ace: Overkill all weapons; Weapon swap speed x1.8 (+80%).
+[Resilence]
+Basic: Armor regen delay time x0.85 (-15%).
+Ace: Flashbang x0.25 (-75%).
+[Transporter]
+Basic: Bag throw distance x1.5 (+50%).
+Ace: Armor carry bonus x1.01 (+1%).
+[Bullseye]
+Basic: Armor per headshot +5 armor.
+Ace: Armor per headshot +25 armor.
+[Die Hard]
+Basic: Damage taken while interacting x0.5 (-50%).
+Ace: Ballistic Vest +20 armor; Lightweight Ballistic Vest +20 armor; Heavy Ballistic Vest +20 armor.
+[Shock and Awe]
+Basic: Crew armor regen time x0.75 (-25%).
+Ace: Shield knock.
+[Iron Man]
+Basic: Armor x1.3 (+30%).
+Ace: Unlocks body armor6.
+[Scavenger]
+Basic: Increased pickup area x1.5 (+50%).
+Ace: Double drop 6.
+[Portable Saw]
+Basic: Unlocks saw secondary.
+Ace: OVE9000 saw extra ammo x1.5 (+50%); Saw time x0.65 (-35%); OVE9000 saw lock damage x1.4 (+40%).
+[Bulletstorm]
+Basic: No ammo cost.
+Ace: No ammo cost.
+[Saw Massacre]
+Basic: OVE9000 saw blade wear vs enemies level 1.
+Ace: OVE9000 saw ignore shields; OVE9000 saw panic on kill 50% chance within 10 m.
+[Extra Lead]
+Basic: Ammo bag quantity +1.
+[ Fully Loaded]
+Ace: Pick up ammo x1.75 (+75%); Throwable from ammo boxes 5% per ammo box, +1% per box without one.
+[Third Law]
+Basic: Sentry gun cost reduction level 2.
+Ace: Sentry gun shield.
+[Eco Sentry]
+Basic: Sentry gun cost reduction level 3.
+Ace: Sentry gun armor x2.5 (+150%).
+[Sentry Targeting Package]
+Basic: Sentry gun spread x2 (+100%).
+Ace: Sentry gun rot speed x2 (+100%); Sentry gun extra ammo x2 (+100%).
+[Jack of All Trades]
+Basic: Deployable interaction time x0.5 (-50%).
+Ace: Second deployable.
+[Engineering]
+Basic: Unlocks sentry gun silent.
+Ace: Sentry gun ap bullets; Sentry gun fire rate reduction x4 (+300%).
+[Tower Defense]
+Basic: Sentry gun quantity +1.
+Ace: Sentry gun quantity +3.
+[Hardware Expert]
+Basic: Drill fix interaction time x0.75 (-25%); Trip mine deploy time x0.8 (-20%) (time x0.6 (-40%) with trip_miner); Drill alert rad 9 m; Silent drill.
+Ace: Drill auto-repair chance 10%.
+[Drill Sawgeant]
+Basic: Drill time x0.85 (-15%).
+Ace: Drill time x0.7 (-30%).
+[Combat Engineering]
+Basic: Trip mine explosion size x1.3 (+30%).
+Ace: Trip mine damage x1.5 (+50%).
+[Kickstarter]
+Basic: Drill auto-repair chance 20%.
+Ace: Drill melee hit restart chance.
+[More Firepower]
+Basic: Shaped charge quantity +1; Trip mine quantity +4.
+Ace: Shaped charge quantity +3; Trip mine quantity +11.
+[Fire Trap]
+Basic: Trip mine fire trap fire duration +0 s, radius x1 (+0%).
+Ace: Trip mine fire trap fire duration +10 s, radius x1.5 (+50%).
+[Steady Grip]
+Basic: Accuracy index +2.
+Ace: Stability index +4.
+[Fire Control]
+Basic: Hip-fire accuracy index +3.
+Ace: Moving spread penalty x0.8 (-20%).
+[ Heavy Impact]
+Basic: Weapon stagger chance 5%.
+Ace: Weapon stagger chance 20%.
+[Lock N' Load]
+Basic: Run and shoot.
+Ace: Reload after kills after 2 kills, next reload up to x2 (+100%) faster; x0.98 (-2%) per bullet above 20, at least x1.4 (+40%).
+[Surefire]
+Basic: Automatic mag increase +15.
+Ace: Ap bullets.
+[Body Expertise]
+Basic: Weapon automatic-fire body shots get 30% of the headshot bonus.
+Ace: Weapon automatic-fire body shots get 90% of the headshot bonus.
+[Chameleon]
+Basic: Suspicion x0.75 (-25%); Sec camera highlight mask off; Special enemy highlight mask off.
+Ace: Mask off pickup; Small loot x1.3 (+30%).
+[Sixth Sense]
+Basic: Standstill omniscience.
+Ace: Buy bodybags asset; Additional assets; Cleaner cost x0.25 (-75%); Buy spotter asset.
+[Cleaner]
+Basic: Corpse dispose amount +2; Extra corpse dispose amount +1.
+Ace: Body bag case quantity +1.
+[ECM Overdrive]
+Basic: ECM duration; ECM feedback duration boost x1.25 (+25%).
+Ace: ECM can open sec doors.
+[Nimble]
+Basic: Tape loop duration 20 s.
+Ace: Pick lock hard; Pick lock easy speed x0.5 (-50%).
+[ECM Specialist]
+Basic: ECM quantity +1.
+Ace: ECM duration; ECM feedback duration boost x1.25 (+25%); ECM affects pagers.
+[Duck and Cover]
+Basic: Stamina regen timer time x0.75 (-25%); Stamina regen x1.25 (+25%); Run speed x1.25 (+25%).
+Ace: Run dodge chance 10%.
+[Inner Pockets]
+Basic: Melee concealment modifier 2.
+Ace: Ballistic vest concealment 4.
+[Parkour]
+Basic: Movement speed x1.1 (+10%); Climb speed x1.2 (+20%).
+Ace: Can free run; Run and reload.
+[Shockproof]
+Basic: Taser malfunction 30% chance every 1 s.
+Ace: Taser self shock; Escape taser 2.
+[Dire Need]
+Basic: Stagger lasts after armor regen 0 s.
+Ace: Stagger lasts after armor regen 6 s.
+[Sneaky Bastard]
+Basic: Dodge chance +1% per 3 detection risk below 35 (max 10%).
+Ace: Dodge chance +1% per 1 detection risk below 35 (max 10%).
+[Second Wind]
+Basic: Damage speed x1.3 (+30%) for 5 s.
+Ace: Team damage speed send.
+[The Professional]
+Basic: Weapon suppressed stability index +2; Weapon silencer enter steelsight speed x2 (+100%).
+Ace: Weapon suppressed accuracy index +3.
+[Optical Illusions]
+Basic: Chance to be targeted x0.65 (-35%).
+Ace: Silencer concealment penalty decrease 2; Silencer concealment increase +1.
+[High Value Target]
+Basic: Marked enemy extra damage.
+Ace: Damage on marked enemies x1.5 (+50%) beyond 10 m; Weapon steelsight highlight specials; Mark enemy time x2 (+100%).
+[Low Blow]
+Basic: Crit chance +3% per 3 detection risk below 35 (max 30%).
+Ace: Crit chance +3% per 1 detection risk below 35 (max 30%).
+[Unseen Strike]
+Basic: Crit chance +35% for 6 s after 4 s without taking damage; Unseen strike x1.35 (+35%) for 6 s.
+Ace: Crit chance +35% for 18 s after 4 s without taking damage; Unseen strike x1.35 (+35%) for 18 s.
+[Equilibrium]
+Basic: Pistol swap speed x1.5 (+50%).
+Ace: Pistol accuracy index +2.
+[Akimbo]
+Basic: Akimbo stability index -7.
+Ace: Akimbo extra ammo x1.5 (+50%); Akimbo stability index -5.
+[Gun Nut]
+Basic: Pistol magazine capacity inc +5.
+Ace: Pistol fire rate x1.5 (+50%).
+[Desperado]
+Basic: Pistol accuracy after a hit spread x0.9 per stack, up to 4 stacks, 10 s.
+Ace: Pistol reload speed x1.5 (+50%).
+[One Handed Talent]
+Basic: Pistol damage +5.
+Ace: Pistol damage +15.
+[Trigger Happy]
+Basic: Pistol damage after a hit x2.2 (+120%) for 2 s, max 1 stack(s).
+Ace: Pistol damage after a hit x2.2 (+120%) for 4 s, max 1 stack(s).
+[Nine Lives]
+Basic: Bleed out health x1.5 (+50%).
+Ace: Additional lives 1.
+[Up You Go]
+Basic: Revived damage resist x0.7 (-30%) for 10 s.
+Ace: Revived health regain x1.4 (+40%).
+[Running From Death]
+Basic: Swap weapon faster x2 (+100%) for 10 s; Reload weapon faster x2 (+100%) for 10 s.
+Ace: Increased movement speed x1.3 (+30%) for 10 s.
+[Feign Death]
+Basic: Cheat death chance 15%.
+Ace: Cheat death chance 45%.
+[Swan Song]
+Basic: Stay up in Swan Song for 3 s.
+Ace: Stay up in Swan Song for 6 s; Berserker no ammo cost.
+[Messiah]
+Basic: Messiah revive from bleed out 1.
+Ace: Recharge messiah 1.
+[Martial Arts]
+Basic: Melee damage taken x0.5 (-50%).
+Ace: Melee knockdown x1.5 (+50%).
+[Pumping Iron]
+Basic: Non special melee x2 (+100%).
+Ace: Melee damage x2 (+100%).
+[Bloodthirst]
+Basic: Melee damage +100% per ranged kill, up to 16 stacks.
+Ace: Melee kill increase reload speed x1.5 (+50%) for 10 s.
+[Berserker]
+Basic: Melee and saw damage at low health up to +250%.
+Ace: Ranged damage at low health up to +100%.
+[Counterstrike]
+Basic: Counter strike melee.
+Ace: Counter strike spooc.
+[Frenzy]
+Basic: Healing received x0.25 (-75%); Health damage taken x0.9 (-10%); Max health x0.3 (-70%).
+Ace: Healing received x1; Health damage taken x0.75 (-25%).

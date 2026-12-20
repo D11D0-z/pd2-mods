@@ -1,0 +1,146 @@
+{
+	"menu_id" : "wac_menu_smg_mac10",
+	"parent_menu_id" : "wac_menu_smg",
+	"title" : "bm_w_mac10",
+	"items" : [
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_mac10barrelext",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_mac10barrelext",
+			"value" : "replace_mac10barrelext",
+			"default_value" : false
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_mac10werbellssup",
+			"title" : "wac_replace_uniquesupp_title",
+			"callback" : "callback_toggle_replace_mac10werbellssup",
+			"value" : "replace_mac10werbellssup",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_mac10riskit",
+			"title" : "wac_replace_hideextrail_title",
+			"callback" : "callback_toggle_replace_mac10riskit",
+			"value" : "replace_mac10riskit",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_mac10_m_extended",
+			"id" : "text_bm_wp_mac10_m_extended",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mac10extmag",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mac10extmag",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g18c_m_mag_17rnd"
+			],
+			"value" : "replace_mac10extmag",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_mac10_m_quick",
+			"id" : "text_bm_wp_mac10_m_quick",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mac10magpulassist",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mac10magpulassist",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_mac10_m_extended",
+				"bm_wp_g18c_m_mag_17rnd"
+			],
+			"value" : "replace_mac10magpulassist",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_m4_s_standard",
+			"id" : "text_bm_wp_m4_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mac10_stndst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mac10_stndst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_s_standard",
+				"bm_w_m4",
+				"bm_wp_upg_m4_s_crane",
+				"bm_wp_upg_m4_s_ubr",
+				"bm_wp_tti_s_vltor",
+				"bm_wp_mac10_s_fold"
+			],
+			"value" : "replace_mac10_stndst",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_mac10_s_skel",
+			"id" : "text_bm_wp_mac10_s_skel",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mac10skelst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mac10skelst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard",
+				"bm_wp_baka_s_standard",
+				"bm_w_m4",
+				"bm_wp_upg_m4_s_crane",
+				"bm_wp_upg_m4_s_ubr",
+				"bm_wp_tti_s_vltor",
+				"bm_wp_mac10_s_fold"
+			],
+			"value" : "replace_mac10skelst",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_mac10_s_fold",
+			"id" : "text_bm_wp_mac10_s_fold",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mac10_s_fold2",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mac10_s_fold2",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard",
+				"bm_wp_mac10_s_skel",
+				"bm_wp_baka_s_standard",
+				"bm_w_m4",
+				"bm_wp_upg_m4_s_crane",
+				"bm_wp_upg_m4_s_ubr",
+				"bm_wp_tti_s_vltor"
+			],
+			"value" : "replace_mac10_s_fold2",
+			"default_value" : 1
+		}
+	]
+}

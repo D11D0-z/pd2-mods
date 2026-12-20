@@ -1,0 +1,14 @@
+<mod name="MarkCiv" global_key="MarkCiv">
+	<Hooks directory="lua">
+		<hook file="markciv.lua" source_file="lib/units/beings/player/states/playerstandard"/>
+		<hook file="markciv.lua" source_file="lib/units/contourext"/>
+	</Hooks>
+	<Localization>
+		<loc language="english" file="loc/english.txt"/>
+	</Localization>
+	<Options save_file="MarkCiv_Options.txt" title_id="MarkCiv_options_title" desc_id="MarkCiv_options_desc">
+		<options title_id="MarkCiv_options_title" desc_id="MarkCiv_options_desc">
+			<option name="Color" type="color" alpha="false" default_value="Color(0, 1, 1)" title_id="MarkCiv_color_title" desc_id="MarkCiv_color_desc"/>
+		</options>
+	</Options>
+</mod>

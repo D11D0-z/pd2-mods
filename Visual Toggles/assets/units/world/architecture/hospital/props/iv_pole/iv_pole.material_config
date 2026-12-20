@@ -1,0 +1,5 @@
+<materials version="3">
+    <material name="mat_iv_pole" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/world/architecture/hospital/props/iv_pole/iv_pole_df"/>
+    </material>
+</materials>

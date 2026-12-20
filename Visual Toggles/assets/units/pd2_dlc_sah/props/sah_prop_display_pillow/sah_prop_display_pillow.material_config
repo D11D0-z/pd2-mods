@@ -1,0 +1,31 @@
+<materials version="3">
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" name="mat_diamond" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_red_diamond/dah_prop_red_diamond_df" mip="1"/>
+        <opacity_texture file="units/world/props/diamondheist_diamond_pickups/gems_op" mip="1"/>
+        <reflection_texture file="environments/cubemaps/cubemap_gold_strong_df" type="cubemap"/>
+        <variable type="vector3" name="fresnel_settings" value="1.0900000333786 0.26999998092651 0.70999997854233"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" name="mat_diamond_back" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_red_diamond/dah_prop_red_diamond_back_df" mip="1"/>
+        <self_illumination_texture file="units/pd2_dlc_dah/props/dah_prop_red_diamond/dah_prop_red_diamond_back_df" mip="1"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_pillow" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_red_diamond/dah_prop_red_diamond_pillow_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/props/dah_prop_red_diamond/dah_prop_red_diamond_pillow_nm" mip="1"/>
+        <variable type="vector3" name="tint_color" value="1 0 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_pillow_golden_edge" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_red_diamond/dah_prop_red_diamond_pillow_edge_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/props/dah_prop_window_cleaning_platform/dah_prop_wire_nm" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_stand" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_diamond_display_pillow/dah_prop_diamond_display_pillow_df" mip="1"/>
+    </material>
+    <material version="2" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DOUBLE_SIDED:VIEW_ANGLE_FALLOFF_OP" decal_material="sheet_metal" name="mat_diamond_glow">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_red_diamond/dah_prop_red_diamond_df" mip="1"/>
+        <variable type="scalar" name="falloff_exp" value="2"/>
+        <variable type="scalar" name="intensity" value="streetlight"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

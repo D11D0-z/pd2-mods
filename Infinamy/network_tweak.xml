@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<tweaks>
+    <tweak version="2" name="settings/network" extension="network_settings">
+        <search>
+            <network/>
+            <rpc/>
+            <message name="request_join"/>
+            <param type="int" min="0" max="500"/>
+        </search>
+        <target mode="replace">
+            <param type="int" min="0" max="511"/>
+        </target>
+    </tweak>
+    
+    <tweak version="2" name="settings/network" extension="network_settings">
+        <search>
+            <network/>
+            <rpc/>
+            <message name="lobby_info"/>
+            <param type="int" min="0" max="500"/>
+        </search>
+        <target mode="replace">
+            <param type="int" min="0" max="511"/>
+        </target>
+    </tweak>
+    
+    <tweak version="2" name="settings/network" extension="network_settings">
+        <search>
+            <network/>
+            <rpc/>
+            <message name="sync_profile"/>
+            <param type="int" min="0" max="500"/>
+        </search>
+        <target mode="replace">
+            <param type="int" min="0" max="511"/>
+        </target>
+    </tweak>
+</tweaks>

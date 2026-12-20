@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="garbage_bags" version="2" render_template="generic:DIFFUSE_TEXTURE:INSTANCED:NORMALMAP">
+        <bump_normal_texture file="units/world/props/street/garbage_bags/garbage_bags_nm"/>
+        <diffuse_texture file="units/world/props/street/garbage_bags/garbage_bags_df"/>
+    </material>
+</materials>

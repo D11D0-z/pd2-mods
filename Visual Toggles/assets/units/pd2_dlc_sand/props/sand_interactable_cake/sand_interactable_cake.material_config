@@ -1,0 +1,7 @@
+<materials version="3" group="sand_cake">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_cake" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/props/sand_interactable_cake/sand_interactable_cake_df"/>
+        <material_texture file="units/pd2_dlc_sand/props/sand_interactable_cake/sand_interactable_cake_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/props/sand_interactable_cake/sand_interactable_cake_nm"/>
+    </material>
+</materials>

@@ -1,0 +1,15 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_small_a4_sign" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_a4_sign_01/sah_prop_a4_sign_df" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/props/sah_prop_a4_sign_01/sah_prop_a4_sign_gsma" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_prop_a4_sign_01/sah_prop_a4_sign_nm" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_a4_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_a4_sign_01/sah_prop_sign_a4_papper_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_prop_a4_sign_01/sah_prop_sign_a4_papper_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/props/sah_prop_a4_sign_01/sah_prop_sign_a4_papper_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_a4_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_a4_sign_01/sah_prop_sign_a4_papper_df"/>
+    </material>
+</materials>

@@ -1,0 +1,6 @@
+{
+	"MarkCiv_options_title": "MarkCiv",
+	"MarkCiv_options_desc": "Options for the MarkCiv mod.",
+	"MarkCiv_color_title": "Marker Color",
+	"MarkCiv_color_desc": "Outline color applied to civilians you mark."
+}

@@ -1,0 +1,196 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="BIS_are_int_double_door" version="2">
+        <diffuse_texture file="units/payday2/props/are_int_double_door/are_int_double_door_df"/>
+        <bump_normal_texture file="units/payday2/props/are_int_double_door/are_int_double_door_nm"/>
+    </material>
+    <material name="BIS_mat_corriguated_flat" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" version="2" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_corrugated_01/deep_metal_corrugated_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_corrugated_01/deep_metal_corrugated_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.21500001021195"/>
+        <variable type="vector3" name="blend_control" value="0.5 1 0"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_corrugated_01/deep_metal_corrugated_01_dirt_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_corrugated_01/deep_metal_corrugated_01_mask"/>
+        <variable type="vector3" name="tint_color" value="0.52135246992111 0.52755904197693 0.48204419016838"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="BIS_mat_deep_ceiling_tiles_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_ceiling_tiles_01/deep_ceiling_tiles_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_ceiling_tiles_01/deep_ceiling_tiles_01_nm"/>
+    </material>
+
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="BIS_mat_ext_ceiling_lamp_on" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_ext_ceiling_lamp/deep_ext_ceiling_lamp_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_ext_ceiling_lamp/deep_ext_ceiling_lamp_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_ext_ceiling_lamp/deep_ext_ceiling_lamp_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+    </material>
+    
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_mechanical_01_on" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_mechanical_01/deep_mechanical_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_mechanical_01/deep_mechanical_01_nm"/>
+        <variable type="scalar" name="il_multiplier" value="flashlight"/>
+        <self_illumination_texture file="units/pd2_dlc_deep/architecture/textures/deep_mechanical_01/deep_mechanical_01_il"/>
+        <variable type="scalar" name="il_bloom" value="0.42300002009142"/>
+    </material>
+
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="BIS_mat_int_epoxy_floor_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_epoxy_floor/deep_int_epoxy_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_epoxy_floor/deep_int_epoxy_floor_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.6"/>
+        <variable type="vector3" name="blend_control" value="0.40999999642372 1 0"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_epoxy_floor/deep_int_epoxy_floor_01_dirt_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_epoxy_floor/deep_int_epoxy_floor_01_mask"/>
+        <variable type="vector3" name="tint_color" value="0.1803921610117 0.20000000298023 0.2352941185236"/>
+    </material>
+
+    <material name="BIS_mat_rug_01" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_carpet_02/deep_int_carpet_02_df" />
+    </material>
+
+    <material name="BIS_mat_deep_trim_various_prop_mapped" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_df" />
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_nm" />
+        <variable name="blend_control" type="vector3" value="0.52999997138977 1 0" />
+        <variable name="glossiness_control" type="scalar" value="0.03" />
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df" />
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask" />
+        <variable name="tint_color" type="vector3" value="0.3464567065239 0.3464567065239 0.3464567065239" />
+    </material>
+    
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="BIS_mat_canister" version="2">
+        <diffuse_texture file="units/pd2_dlc_glace/props/glc_prop_construction_canister_large/glc_prop_construction_canister_df"/>
+        <bump_normal_texture file="units/pd2_dlc_glace/props/glc_prop_construction_canister_large/glc_prop_construction_canister_nm"/>
+    </material>
+
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE" name="mat_lightswitches" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_lightswitches/deep_lightswitches_df"/>
+        <variable type="scalar" name="glossiness_control" value="0.8"/>
+    </material>
+
+    <material name="RELINK_BIS_mat_ind_prop_mechfanical_water_meter_metal" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/ind_prop_mechanical_water_meter/ind_prop_mechanical_water_meter_df"/>
+        <bump_normal_texture file="units/payday2/props/ind_prop_mechanical_water_meter/ind_prop_mechanical_water_meter_nm"/>
+    </material>
+    <material name="RELINK_BIS_mat_ind_prop_mechanical_water_meter_op" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/ind_prop_mechanical_water_meter/ind_prop_mechanical_water_meter_df"/>
+        <bump_normal_texture file="units/payday2/props/ind_prop_mechanical_water_meter/ind_prop_mechanical_water_meter_nm"/>
+        <variable value="0.091000005602837" type="scalar" name="alpha_ref"/>
+    </material>
+
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="BIS_mat_deep_ceiling_tiles_alternative" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_ceiling_tiles_03/deep_ceiling_03_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_ceiling_tiles_03/deep_ceiling_03_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.2"/>
+        <variable type="vector3" name="tint_color" value="0.3464567065239 0.3464567065239 0.3464567065239"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="BIS_mat_deep_diamond_plate_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.091000004322268"/>
+        <variable type="vector3" name="blend_control" value="0.5 1 0"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_mask"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" name="BIS_mat_deep_metal_fence" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/int/int_textures/trai_int_metal_fence_square_01/trai_int_metal_fence_square_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/int/int_textures/trai_int_metal_fence_square_01/trai_int_metal_fence_square_01_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.19"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="BIS_mat_deep_metal_railling_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_railling_trim/deep_metal_railling_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_railling_trim/deep_metal_railling_trim_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.03"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="BIS_mat_deep_trim_catwalk_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_nm"/>
+        <variable type="vector3" name="blend_control" value="0.81999999284744 1 0"/>
+        <variable type="scalar" name="glossiness_control" value="0.0090000004274771"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask"/>
+        <variable type="vector3" name="tint_color" value="0.22047245502472 0.22047245502472 0.22047245502472"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="BIS_mat_deep_trim_pipe" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_nm"/>
+        <variable type="vector3" name="blend_control" value="0.52999997138977 1 0"/>
+        <variable type="scalar" name="glossiness_control" value="0.03"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask"/>
+        <variable type="vector3" name="tint_color" value="0.3464567065239 0.3464567065239 0.3464567065239"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="BIS_mat_deep_trim_walls_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_nm"/>
+        <variable type="vector3" name="blend_control" value="0.52999997138977 1 0"/>
+        <variable type="scalar" name="glossiness_control" value="0.015000000712462"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask"/>
+        <variable type="vector3" name="tint_color" value="0.21259844303131 0.21259844303131 0.21259844303131"/>
+    </material>
+    <material name="BIS_mat_electrical_boxes_version_A" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2" decal_material="metal">
+        <variable type="scalar" name="specular_power" value="0"/>
+        <diffuse_texture file="units/world/props/mansion/man_prop_int_electric_circuit/man_prop_int_electric_circuits_df"/>
+        <bump_normal_texture file="units/world/props/mansion/man_prop_int_electric_circuit/man_prop_int_electric_circuits_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="BIS_mat_ext_ceiling_lamp" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_ext_ceiling_lamp/deep_ext_ceiling_lamp_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_ext_ceiling_lamp/deep_ext_ceiling_lamp_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:VERTEX_COLOR" name="BIS_mat_hardhat" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_hardhat/deep_hardhat_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_hardhat/deep_hardhat_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.9"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="BIS_mat_hvac_large" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/ext/ext_textures/pent_hvac_large_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="BIS_mat_int_lab_walls_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_oil_lab_wall_panels/deep_int_plastic_panels_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_oil_lab_wall_panels/deep_int_plastic_panels_02_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="BIS_mat_int_locker_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_locker/deep_int_locker_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_locker/deep_int_locker_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE" name="BIS_mat_lightswitches" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_lightswitches/deep_lightswitches_df"/>
+        <variable type="scalar" name="glossiness_control" value="0.8"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="BIS_mat_mechanical_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_mechanical_01/deep_mechanical_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_mechanical_01/deep_mechanical_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.025"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="BIS_mat_metal_trim_01_Corp" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_01/deep_int_metal_trim_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_01/deep_int_metal_trim_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.025"/>
+        <variable type="vector3" name="tint_color" value="1 1 1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="BIS_mat_nmh_medicalcabinet" version="2">
+        <diffuse_texture file="units/pd2_dlc_nmh/props/nmh_prop_medicalcabinet/nmh_prop_medicalcabinet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_nmh/props/nmh_prop_medicalcabinet/nmh_prop_medicalcabinet_nm"/>
+    </material>
+        <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="BIS_mat_painted_walls" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_wall_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_wall_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_df"/>
+        <variable type="vector3" name="blend_control" value="0.5 0.30000001192093 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_wall_01_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/sand_ext_painted_concrete_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="BIS_mat_sprinkler" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_ceiling_sprinkler/deep_sprinkler_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/prop_textures/deep_ceiling_sprinkler/deep_sprinkler_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.4"/>
+    </material>
+    <material name="BIS_mat_door_tower" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP">
+        <bump_normal_texture file="units/payday2/props/gen_prop_door_metal/gen_prop_door_metal_nm"/>
+        <diffuse_texture file="units/payday2/equipment/gen_interactable_door_reinforced_lab/gen_prop_door_metal_lab_df"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:VERTEX_COLOR" name="BIS_mat_trai_road_markings" version="2">
+        <opacity_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_stripes_01/trai_ext_stripes_01_mask"/>
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_stripes_01/trai_ext_stripes_01_df"/>
+    </material>
+</materials>

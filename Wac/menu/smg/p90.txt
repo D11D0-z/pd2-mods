@@ -1,0 +1,93 @@
+{
+	"menu_id" : "wac_menu_smg_p90",
+	"parent_menu_id" : "wac_menu_smg",
+	"title" : "bm_w_p90",
+	"items" : [
+		{
+			"title" : "bm_wp_p90_b_long",
+			"id" : "text_bm_wp_p90_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_p90longb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_p90longb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_p90longb",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_p90_b_civilian",
+			"id" : "text_bm_wp_p90_b_civilian",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_p90civb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_p90civb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_p90_b_long"
+			],
+			"value" : "replace_p90civb",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_p90ninjab",
+			"title" : "wac_replace_uniquesupp_title",
+			"callback" : "callback_toggle_replace_p90ninjab",
+			"value" : "replace_p90ninjab",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_model70_iron_sight",
+			"id" : "text_bm_wp_model70_iron_sight",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ironsightsp90",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ironsightsp90",
+			"items" : [
+				"wac_default_multi",
+				"bm_w_ksg",
+				"bm_wp_upg_o_mbus_rear"
+			],
+			"value" : "replace_ironsightsp90",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_p90_m_strap",
+			"id" : "text_bm_wp_p90_m_strap",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_p90strap",
+			"title" : "",
+			"callback" : "callback_toggle_replace_p90strap",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g18c_m_mag_17rnd"
+			],
+			"value" : "replace_p90strap",
+			"default_value" : 1
+		}
+	]
+}

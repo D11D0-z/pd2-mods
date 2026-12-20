@@ -1,0 +1,47 @@
+<materials version="3">
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" name="mat_chainlink" version="2">
+        <diffuse_texture file="units/world/props/shared_textures/fence_tile_df"/>
+        <bump_normal_texture file="units/world/props/shared_textures/fence_tile_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.25"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_ind_ext_01b" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_01a_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_01a_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_ind_ext_garagedoor01" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_garagedoor01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_garagedoor01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_ind_ext_level_0" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_0_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_0_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_trai_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_nm"/>
+        <material_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_trai_metal_beam" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.40500001923647"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_trai_metal_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_floor/trai_int_metal_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_floor/trai_int_metal_floor_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_trai_metal_panels_tint" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_trai_windows" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_windows_02_df"/>
+    </material>
+    <material name="con_backdrop" render_template="generic:DIFFUSE_TEXTURE:RL_BACKDROP" version="2">
+        <diffuse_texture file="units/world/props/container_backdrop/con_backdrop_df"/>
+    </material>
+</materials>

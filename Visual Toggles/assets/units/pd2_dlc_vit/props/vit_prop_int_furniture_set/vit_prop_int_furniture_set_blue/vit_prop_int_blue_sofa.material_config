@@ -1,0 +1,19 @@
+<materials version="3">
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE" name="mat_int_chair_alpha" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_int_furniture_set/vit_prop_int_sofa_alpha_gold_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_int_furniture_set/vit_prop_int_sofa_alpha_gold_nm" mip="1"/>
+        <opacity_texture file="units/pd2_dlc_vit/props/vit_prop_int_furniture_set/vit_prop_int_sofa_alpha_gold_op" mip="1"/>
+        <variable type="scalar" name="alpha_ref" value="0.46500002208631"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_int_sofa_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_int_furniture_set/vit_prop_int_furniture_set_blue/vit_prop_int_blue_sofa_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_int_furniture_set/vit_prop_int_furniture_set_blue/vit_prop_int_blue_sofa_nm" mip="5"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_int_furniture_set/vit_prop_int_furniture_set_blue/vit_prop_int_blue_sofa_gsma" mip="5"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_sofa_blue" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_int_furniture_set/vit_prop_int_furniture_set_blue/vit_prop_int_blue_sofa_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_int_furniture_set/vit_prop_int_furniture_set_blue/vit_prop_int_blue_sofa_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_int_furniture_set/vit_prop_int_furniture_set_blue/vit_prop_int_blue_sofa_gsma" mip="1"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

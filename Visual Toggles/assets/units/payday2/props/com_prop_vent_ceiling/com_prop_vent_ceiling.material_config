@@ -1,0 +1,10 @@
+<materials version="3">
+    <material name="mat_vent_cover" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_vent_ceiling/com_prop_vent_ceiling_cover_df"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_vent_ceiling/com_prop_vent_ceiling_cover_nm"/>
+    </material>
+    <material name="mat_airduct" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_vent_ceiling/com_prop_vent_ceiling_df"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_vent_ceiling/com_prop_vent_ceiling_nm"/>
+    </material>
+</materials>

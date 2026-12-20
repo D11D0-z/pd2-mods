@@ -1,0 +1,31 @@
+<materials version="3">
+    <material name="mat_lever" version="2" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_auc/equipment/auc_interactable_vault_lever/auc_interactable_vault_lever_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/equipment/auc_interactable_vault_lever/auc_interactable_vault_lever_nm"/>
+        <material_texture file="units/pd2_dlc_auc/equipment/auc_interactable_vault_lever/auc_interactable_vault_lever_gsma"/>
+    </material>
+    <material name="mat_off" version="2" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE">
+        <diffuse_texture file="units/pd2_dlc_auc/equipment/auc_interactable_vault_lever/auc_interactable_vault_lever_lights_df"/>
+        <variable name="intensity" type="scalar" value="streetlight"/>
+    </material>
+    <material name="mat_on" version="2" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE">
+        <diffuse_texture file="units/pd2_dlc_auc/equipment/auc_interactable_vault_lever/auc_interactable_vault_lever_lights_df"/>
+        <variable name="intensity" type="scalar" value="streetlight"/>
+    </material>
+    <material name="mat_fail" version="2" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM">
+        <diffuse_texture file="units/pd2_dlc_auc/equipment/auc_interactable_vault_lever/auc_interactable_vault_lever_lights_df"/>
+        <variable name="intensity" type="scalar" value="streetlight"/>
+        <variable name="uv0_speed" type="vector3" value="-4.3330001831055 2.3748725652695e-07 0"/>
+    </material>
+    <material name="mat_text" version="2" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE">
+        <diffuse_texture file="units/pd2_dlc_auc/equipment/auc_interactable_vault_lever/auc_interactable_vault_lever_text_df"/>
+        <variable name="intensity" type="scalar" value="streetlight"/>
+    </material>
+    <material name="mat_outline" version="2" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" unique="true">
+        <diffuse_texture file="units/white_df"/>
+        <variable name="contour_color" type="vector3" value="1.0 0.5 0"/>
+        <variable name="contour_opacity" type="scalar" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+        <variable name="contour_distance" type="scalar" value="0"/>
+    </material>
+</materials>

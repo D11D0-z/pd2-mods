@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_tea_set" version="2">
+        <diffuse_texture file="units/pd2_dlc_aru/props/aru_prop_tea_set/aru_prop_tea_set_df"/>
+        <bump_normal_texture file="units/pd2_dlc_aru/props/aru_prop_tea_set/aru_prop_tea_set_nm"/>
+        <material_texture file="units/pd2_dlc_aru/props/aru_prop_tea_set/aru_prop_tea_set_gsma"/>
+    </material>
+</materials>

@@ -1,0 +1,25 @@
+<materials version="3">
+	<material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_corrugated_metal_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_df"/>
+        <variable type="vector3" name="blend_control" value="0.20000000298023 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_gsma"/>
+    </material>
+	<material name="mat_wwh_int_floor" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_floor_01_b_df" />
+	</material>
+	<material name="mat_wwh_int_roof" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_metal_roof_01_b_df" />
+	</material>
+	<material name="mat_wwh_int_wall_01" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_warehouse_wall_01_b_df" />
+	</material>
+	<material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_building_trims_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_gsma"/>
+    </material>
+</materials>

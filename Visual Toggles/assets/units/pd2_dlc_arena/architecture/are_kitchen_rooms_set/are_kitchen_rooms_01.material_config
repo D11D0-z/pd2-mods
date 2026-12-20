@@ -1,0 +1,26 @@
+<materials version="3">
+    <material name="mat_kitchen_floor" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_floor_kitchen_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_floor_kitchen_nm"/>
+    </material>
+	<material name="mat_kitchen_floor_blue" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_kitchen_rooms_set/are_floor_kitchen_blue_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_floor_kitchen_nm"/>
+    </material>
+    <material name="mat_kitchen_wall" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_wall_kitchen_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_wall_kitchen_nm"/>
+    </material>
+	<material name="mat_kitchen_wall_v2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_wall_kitchen_v2_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_wall_kitchen_nm"/>
+    </material>
+	<material name="mat_kitchen_wall_v3" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_wall_kitchen_v3_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_wall_kitchen_nm"/>
+    </material>
+	<material name="mat_kitchen_wall_v4" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_wall_kitchen_v4_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_wall_kitchen_nm"/>
+    </material>
+</materials>

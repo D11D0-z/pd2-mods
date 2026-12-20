@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:INSTANCED:NORMALMAP" name="mat_white_marble_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_01/sah_white_marble_01_df"  mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_01/sah_white_marble_01_gsma" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_01/sah_white_marble_01_nm" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:INSTANCED:NORMALMAP" name="mat_broken_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_red/props/red_prop_pillar_dest/red_prop_pillar_dest_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_red/props/red_prop_pillar_dest/red_prop_pillar_dest_nm" mip="1"/>
+    </material>
+    <material render_template="shadow_caster_only:INSTANCED" name="shadow_caster" version="2"/>
+</materials>

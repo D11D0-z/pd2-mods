@@ -1,0 +1,24 @@
+{
+	"menu_id" : "wac_menu_winchesterm1873",
+	"parent_menu_id" : "wac_menu_sr",
+	"title" : "bm_w_winchester1874",
+	"items" : [
+		{
+			"title" : "bm_wp_winchester_b_long",
+			"id" : "text_bm_wp_winchester_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_winm1873longb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_winm1873longb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_winm1873longb",
+			"default_value" : 1
+		}
+	]
+}

@@ -1,0 +1,44 @@
+<materials version="3">
+    <material name="mat_steel" render_template="generic:DIFFUSE_TEXTURE:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_df"/>
+    </material>
+    <material name="mat_chainlink" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture file="units/world/props/shared_textures/fence_tile_df"/>
+        <bump_normal_texture file="units/world/props/shared_textures/fence_tile_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.06"/>
+    </material>
+    <material name="mat_chainlink_shadow" render_template="shadow_caster_only:ALPHA_MASKED:EXTERNAL_ALPHA_REF" version="2">
+        <diffuse_texture file="units/world/props/shared_textures/fence_tile_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.408"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only:SKINNED_1WEIGHT" version="2"/>
+    <material name="mtr_padlock" render_template="generic:DIFFUSE_TEXTURE:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture file="units/payday2/equipment/gen_interactable_padlock/gen_interactable_padlock_df"/>
+    </material>
+    <material name="hud_brackets" render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/gui/gui_brackets_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="scalar" name="falloff_exp" value="2"/>
+    </material>
+    <material name="mtr_lockpick" render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/gui/lockpick_indicator_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="scalar" name="falloff_exp" value="2"/>
+    </material>
+    <material name="mtr_saw" render_template="effect:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/gui/sawblade_indicator_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="scalar" name="falloff_exp" value="2"/>
+        <variable type="vector3" name="uv0_speed" value="3 0 0"/>
+    </material>
+    <material name="cloth" render_template="generic:DIFFUSE_TEXTURE:DOUBLE_SIDED:NORMALMAP:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_cloth_df"/>
+        <bump_normal_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_cloth_nm"/>
+    </material>
+    <material name="mat_contour" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" unique="true" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="0 1 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+</materials>

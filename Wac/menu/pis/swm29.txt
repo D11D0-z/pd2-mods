@@ -1,0 +1,64 @@
+{
+	"menu_id" : "wac_menu_pis_swm29",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_chinchilla",
+	"items" : [
+		{
+			"title" : "bm_wp_chinchilla_b_satan",
+			"id" : "text_bm_wp_chinchilla_b_satan",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_swm29_devilb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_swm29_devilb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_swm29_devilb",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_chinchilla_g_black",
+			"id" : "text_bm_wp_chinchilla_g_black",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_swm29_blackgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_swm29_blackgrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_chinchilla_g_death",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_swm29_blackgrip",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_chinchilla_g_death",
+			"id" : "text_bm_wp_chinchilla_g_death",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_swm29_ripgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_swm29_ripgrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_chinchilla_g_black",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_swm29_ripgrip",
+			"default_value" : 1
+		}
+	]
+}

@@ -1,0 +1,22 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_disc" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_dragon_wall_ornament/pent_prop_disc_wall_ornament_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_dragon_wall_ornament/pent_prop_disc_wall_ornament_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.79900003795046"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_dragon" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_dragon_wall_ornament/pent_prop_dragon_wall_ornament_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_dragon_wall_ornament/pent_prop_dragon_wall_ornament_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.80300003814045"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_disc_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_dragon_wall_ornament/pent_prop_disc_wall_ornament_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_dragon_wall_ornament/pent_prop_disc_wall_ornament_nm" mip="4"/>
+        <variable type="scalar" name="glossiness_control" value="0.80100003804546"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_dragon_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_dragon_wall_ornament/pent_prop_dragon_wall_ornament_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_dragon_wall_ornament/pent_prop_dragon_wall_ornament_nm" mip="4"/>
+        <variable type="scalar" name="glossiness_control" value="0.78900003747549"/>
+    </material>
+</materials>

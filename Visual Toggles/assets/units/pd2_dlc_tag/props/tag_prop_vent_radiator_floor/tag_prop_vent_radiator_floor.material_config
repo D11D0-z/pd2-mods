@@ -1,0 +1,8 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="mat_radiator" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_c_int_floor_a_df"/>
+        <variable type="scalar" name="glossiness_control" value="0.76500003633555"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_c_int_floor_a_nm"/>
+        <variable type="vector3" name="tint_color" value="0.51292264461517 0.62806856632233 0.88976377248764"/>
+    </material>
+</materials>

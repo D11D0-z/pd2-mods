@@ -1,0 +1,108 @@
+{
+	"menu_id" : "wac_menu_lmg_rpk",
+	"parent_menu_id" : "wac_menu_lmg",
+	"title" : "bm_w_rpk",
+	"items" : [
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_rpkpbs1",
+			"title" : "wac_replace_uniquesupp_title",
+			"callback" : "callback_toggle_replace_rpkpbs1",
+			"value" : "replace_rpkpbs1",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "wac_replace_stndfg_title",
+			"id" : "text_wac_replace_stndfg_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_rpkforegrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_rpkforegrip",	
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_rpk_fg_standard"
+			],
+			"value" : "replace_rpkforegrip",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_g18c_m_mag_17rnd",
+			"id" : "text_bm_wp_g18c_m_mag_17rnd",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_rpkdrum",
+			"title" : "",
+			"callback" : "callback_toggle_replace_rpkdrum",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_ak_m_quad",
+				"bm_w_rpk",
+				"bm_w_akm",
+				"bm_w_ak74",
+				"bm_w_akm_gold"
+			],
+			"value" : "replace_rpkdrum",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_upg_m4_s_mk46",
+			"id" : "text_bm_wp_upg_m4_s_mk46",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_rpkstock1",
+			"title" : "",
+			"callback" : "callback_toggle_replace_rpkstock1",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_ak_s_skfoldable",
+				"bm_wp_ak_s_folding",
+				"bm_wp_ak_s_psl",
+				"bm_wp_galil_s_plastic",
+				"bm_wp_m4_s_standard",
+				"bm_wp_upg_ak_s_solidstock"
+			],
+			"value" : "replace_rpkstock1",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_ak_s_solidstock",
+			"id" : "text_bm_wp_upg_ak_s_solidstock",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_rpkstock2",
+			"title" : "",
+			"callback" : "callback_toggle_replace_rpkstock2",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_ak_s_skfoldable",
+				"bm_wp_ak_s_folding",
+				"bm_wp_ak_s_psl",
+				"bm_wp_galil_s_plastic",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_rpkstock2",
+			"default_value" : 1
+		}
+	]
+}

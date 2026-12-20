@@ -1,0 +1,6 @@
+<mod name="No Screen Shake Deluxe" color="Color(1,1,1)" >
+	<AssetUpdates id="48876" version="1.0.4" provider="modworkshop" install_directory="mods/" version_is_number="false" />
+	<Localization directory="l10n" default="en.json">
+		<loc file="en.json" language="english" />
+	</Localization>
+</mod>

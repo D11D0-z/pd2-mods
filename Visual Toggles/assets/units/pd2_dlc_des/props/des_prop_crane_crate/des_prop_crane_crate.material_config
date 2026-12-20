@@ -1,0 +1,45 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_crane_crate" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/props/des_prop_crane_crate/des_prop_crane_crate_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/props/des_prop_crane_crate/des_prop_crane_crate_nm"/>
+        <material_texture file="units/pd2_dlc_des/props/des_prop_crane_crate/des_prop_crane_crate_gsma"/>
+    </material>
+    <material version="2" render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" name="mat_decal" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_des/props/des_prop_crane_crate/des_prop_crane_crate_decals_op"/>
+        <variable type="scalar" name="intensity" value="streetlight"/>
+    </material>
+    <material render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="mat_crowbar" version="2">
+        <diffuse_texture file="units/gui/crowbar_indicator_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="scalar" name="falloff_exp" value="1"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_contour" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="0 1 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+    <material render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="hud_brackets" version="2">
+        <diffuse_texture file="units/gui/gui_brackets_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="scalar" name="falloff_exp" value="1"/>
+    </material>
+    <material unique="true" render_template="generic:CONTOUR:DIFFUSE_TEXTURE" name="mat_screw" version="2">
+        <diffuse_texture file="units/pd2_dlc_cro/ind_ext_drydock_gate/textures/gate_df"/>
+        <variable type="vector3" name="contour_color" value="1 1 1"/>
+        <variable type="scalar" name="contour_opacity" value="0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="lxy_prop_overhead_crane" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/props/des_prop_crane/des_prop_crane_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/props/des_prop_crane/des_prop_crane_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_hay" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/props/pta_prop_barn_haybale_square/pta_prop_barn_haybale_square_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/props/pta_prop_barn_haybale_square/pta_prop_barn_haybale_square_nm"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" name="mat_hay_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/props/pta_prop_barn_haybale_square/pta_prop_barn_haybale_common_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/props/pta_prop_barn_haybale_square/pta_prop_barn_haybale_common_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.021000001579523"/>
+    </material>
+</materials>

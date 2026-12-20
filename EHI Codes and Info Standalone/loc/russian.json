@@ -1,0 +1,34 @@
+{
+    "ehi_cai_level_restart_required" : "Для вступления параметров в силу требуется перезапуск ограбления",
+
+    "ehi_cai_language" : "Язык",
+    "ehi_cai_language_desc" : "Изменяет язык мода. Чтобы изменение применилось, необходимо перезапустить игру.",
+    "ehi_cai_language_1" : "Автоопределние",
+
+    "ehi_cai_preview" : "Предварительный просмотр (Необходим рестарт миссии)\nКрасный угол указывает на место появления первого трекера",
+
+    "ehi_cai_x_offset" : "Смещение по горизонтали (Левее - правее)",
+    "ehi_cai_y_offset" : "Смещение по вертикали (Выше - ниже)",
+
+    "ehi_cai_text_scale" : "Размер текста",
+    "ehi_cai_text_scale_desc" : "Изменяет размер шрифта.\nМожет быть полезно при установленных кастомных шрифтах... и не только.",
+
+    "ehi_cai_scale" : "Размер значков",
+    "ehi_cai_scale_desc" : "Изменяет размер трекеров. Чем больше число, тем крупнее размер трекера",
+
+    "ehi_cai_tracker_alignment" : "Выравнивание трекера",
+    "ehi_cai_tracker_alignment_desc" : "Определяет выравнивание трекера",
+    "ehi_cai_tracker_alignment_1" : "Вертикально; Top to bottom",
+    "ehi_cai_tracker_alignment_2" : "Вертикально; Bottom to Top",
+    "ehi_cai_tracker_alignment_3" : "Горизонтально; Left to Right",
+    "ehi_cai_tracker_alignment_4" : "Горизонтально; Right to Left",					   
+
+    "ehi_cai_show_tracker_bg" : "Показывать рамку трекера",
+    "ehi_cai_show_tracker_bg_desc" : "Показывать фон трекера\nКогда выключено - скрывать фон и анимации",
+    
+    "ehi_cai_show_tracker_corners" : "Показать углы трекера",
+    "ehi_cai_show_tracker_corners_desc" : "показывать белые углы в трекере",
+
+    "ehi_cai_show_waypoints" : "Показывать маркеры",
+    "ehi_cai_show_waypoints_desc" : "Показывать макреры в игре"
+}

@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_glow_ceiling" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_int/sah_int_ceiling_cell/sah_int_ceiling_cell_df" mip="1"/>
+        <self_illumination_texture file="units/pd2_dlc_sah/architecture/sah_int/sah_int_ceiling_cell/sah_int_ceiling_cell_il" mip="1"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="0.14600000693463"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:VERTEX_COLOR" name="mat_cell_side" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_int/sah_int_ceiling_cell/sah_int_ceiling_cell_df" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/architecture/sah_int/sah_int_ceiling_cell/sah_int_ceiling_cell_gsma" mip="1"/>
+    </material>
+</materials>

@@ -1,0 +1,7 @@
+<materials version="3" group="crowbar_outline">
+    <material name="mtr_crowbar" render_template="generic:CONTOUR:DIFFUSE_TEXTURE:VERTEX_COLOR" unique="true" version="2">
+        <diffuse_texture file="units/weapons/texture/third_person_df"/>
+        <variable value="1 1 1" type="vector3" name="contour_color"/>
+        <variable value="0" type="scalar" name="contour_opacity"/>
+    </material>
+</materials>

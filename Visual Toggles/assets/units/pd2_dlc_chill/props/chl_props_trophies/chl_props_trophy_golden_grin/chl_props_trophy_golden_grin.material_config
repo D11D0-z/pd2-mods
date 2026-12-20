@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_golden_grin" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_props_trophies/chl_props_trophy_golden_grin/chl_props_trophy_golden_grin_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_props_trophies/chl_props_trophy_golden_grin/chl_props_trophy_golden_grin_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_props_trophies/chl_props_trophy_golden_grin/chl_props_trophy_golden_grin_gsma"/>
+    </material>
+</materials>

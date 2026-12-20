@@ -1,0 +1,7 @@
+<materials version="3">
+    <material name="lambert1" render_template="generic" version="2" />
+    <material name="mat_bnk_branch_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/architecture/bnk_branch/bnk_branch_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/bnk_branch/bnk_branch_01_nm"/>
+    </material>
+</materials>

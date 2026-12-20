@@ -1,0 +1,18 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_ckyscraper_11" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_11/pent_ext_bdrop_skyscraper_11_df"/>
+        <self_illumination_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_11/pent_ext_bdrop_skyscraper_11_il"/>
+        <variable type="scalar" name="il_bloom" value="0.89600004255772"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SIMPLE_TINT" name="mat_roofs" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_partisunydistrict_df"/>
+        <variable type="vector3" name="tint_color" value="1 1 1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_glow_windows_01" version="2">
+        <self_illumination_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_11/pent_ext_bdrop_glow_windows_01_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_11/pent_ext_bdrop_glow_windows_01_il"/>
+        <variable type="scalar" name="il_bloom" value="2.0210000959923"/>
+    </material>
+</materials>

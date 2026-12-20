@@ -1,0 +1,14 @@
+<materials version="3">
+  <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_marble_beige_flat" version="2">
+        <diffuse_texture file="units/pd2_dlc_brb/architecture/tiling_textures/marble_beige_flat/brb_marble_beige_flat_df"/>
+        <bump_normal_texture file="units/pd2_dlc_brb/architecture/tiling_textures/marble_beige_flat/brb_marble_beige_flat_nm"/>
+        <material_texture file="units/pd2_dlc_brb/architecture/tiling_textures/marble_beige_flat/brb_marble_beige_flat_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_limestone_bricks" version="2">
+        <diffuse_texture file="units/pd2_dlc_brb/architecture/tiling_textures/limestone_bricks_int/brb_limestone_bricks_int_df"/>
+        <material_texture file="units/pd2_dlc_brb/architecture/tiling_textures/limestone_bricks_int/brb_limestone_bricks_int_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_brb/architecture/tiling_textures/limestone_bricks_int/brb_limestone_bricks_int_nm"/>
+    </material>
+</materials>
+
+

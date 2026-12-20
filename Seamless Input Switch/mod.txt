@@ -1,0 +1,72 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-seamless-input-switch", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-seamless-input-switch.json" } } ],
+    "name": "Seamless Input Switch",
+    "description": "Switch freely between keyboard/mouse and gamepad in online and offline mode without restarting your game.",
+    "author": "",
+    "version": "1.1.1",
+    "priority": 100,
+    "blt_version": 2,
+    "vr_disabled": true,
+    "hooks": [
+        {
+            "hook_id": "core/lib/managers/controller/corecontrollermanager",
+            "script_path": "lua/hooks/corecontrollermanager.lua"
+        },
+        {
+            "hook_id": "lib/managers/rumblemanager",
+            "script_path": "lua/hooks/rumblemanager.lua"
+        },
+        {
+            "hook_id": "lib/managers/menu/menuinput",
+            "script_path": "lua/hooks/menuinput.lua"
+        },
+        {
+            "hook_id": "lib/managers/menu/menuscenegui",
+            "script_path": "lua/hooks/menuscenegui.lua"
+        },
+        {
+            "hook_id": "lib/managers/menu/menuscenemanager",
+            "script_path": "lua/hooks/menuscenemanager.lua"
+        },
+        {
+            "hook_id": "lib/managers/menu/missionbriefinggui",
+            "script_path": "lua/hooks/missionbriefinggui.lua"
+        },
+        {
+            "hook_id": "lib/managers/menu/playerinventorygui",
+            "script_path": "lua/hooks/playerinventorygui.lua"
+        },
+        {
+            "hook_id": "lib/managers/menu/renderers/menunodemultiprofileswitchgui",
+            "script_path": "lua/hooks/menunodemultiprofileswitchgui.lua"
+        },
+        {
+            "hook_id": "lib/managers/crimenetmanager",
+            "script_path": "lua/hooks/crimenetmanager.lua"
+        },
+        {
+            "hook_id": "lib/managers/localizationmanager",
+            "script_path": "lua/hooks/localizationmanager.lua"
+        },
+        {
+            "hook_id": "lib/managers/menumanager",
+            "script_path": "lua/hooks/menumanager.lua"
+        },
+        {
+            "hook_id": "lib/units/cameras/fpcameraplayerbase",
+            "script_path": "lua/hooks/fpcameraplayerbase.lua"
+        },
+        {
+            "hook_id": "lib/units/beings/player/states/playerstandard",
+            "script_path": "lua/hooks/playerstandard.lua"
+        },
+        {
+            "hook_id": "lib/managers/usermanager",
+            "script_path": "lua/hooks/usermanager.lua"
+        },
+        {
+            "hook_id": "lib/states/ingameaccesscamera",
+            "script_path": "lua/hooks/ingameaccesscamera.lua"
+        }
+    ]
+}

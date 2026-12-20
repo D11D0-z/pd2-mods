@@ -1,0 +1,26 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_bex_prop_street_light" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_nm"/>
+        <material_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GSMA_TEXTURE:NORMALMAP" name="mat_bex_prop_street_light_opacity" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.071000003372319"/>
+        <material_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_gsma"/>
+    </material>
+
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_bex_prop_street_light_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_df" mip="1" />
+        <bump_normal_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_nm" mip="1" />
+        <material_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_gsma" mip="1" />
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GSMA_TEXTURE:NORMALMAP" name="mat_bex_prop_street_light_opacity_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_df" mip="1" />
+        <bump_normal_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_nm" mip="1" />
+        <variable type="scalar" name="alpha_ref" value="0.071000003372319"/>
+        <material_texture file="units/pd2_dlc_bex/props/bex_prop_street_light/bex_prop_street_light_gsma" mip="1" />
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

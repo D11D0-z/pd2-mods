@@ -1,0 +1,11 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-faster-equipment-deploy-speed", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-faster-equipment-deploy-speed.json" } } ],
+	"name": "Faster Equipment Deploy Speed",
+	"description": "",
+	"author": "",
+	"version": "1.0.0",
+	"blt_version": 2,
+	"hooks": [
+		{"hook_id":"lib/tweak_data/equipmentstweakdata", "script_path":"equipmentstweakdata.lua"}
+	],
+}

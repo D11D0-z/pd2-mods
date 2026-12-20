@@ -1,0 +1,13 @@
+<materials version="3">
+    <material decal_material="flesh" render_template="decal:DIFFUSE_TEXTURE" name="mtr_ashes" version="2">
+        <diffuse_texture file="units/pd2_dlc_uno/props/uno_prop_bauldwins_shadow/mtr_shadow_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_hand" version="2">
+        <diffuse_texture file="units/pd2_dlc_uno/props/uno_prop_bauldwins_shadow/material_bauldwin_df"/>
+        <bump_normal_texture file="units/pd2_dlc_uno/props/uno_prop_bauldwins_shadow/material_bauldwin_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_ring" version="2">
+        <diffuse_texture file="units/pd2_dlc_uno/props/uno_prop_dentist/material_assets_df"/>
+        <bump_normal_texture file="units/pd2_dlc_uno/props/uno_prop_dentist/material_assets_nm"/>
+    </material>
+</materials>

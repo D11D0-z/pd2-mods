@@ -1,0 +1,32 @@
+<materials version="3" group="auc_interactable_ihardpad">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="mat_ihardpad" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/equipment/auc_interactable_ihardpad/auc_interactable_ihardpad_df"/>
+        <self_illumination_texture file="units/pd2_dlc_auc/equipment/auc_interactable_ihardpad/auc_interactable_ihardpad_il"/>
+        <variable type="scalar" name="il_multiplier" value="candle"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/equipment/auc_interactable_ihardpad/auc_interactable_ihardpad_nm"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_messages" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/equipment/auc_interactable_ihardpad/auc_interactable_ihardpad_messages_il"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_glow" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/equipment/auc_interactable_ihardpad/auc_interactable_ihardpad_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM" name="mat_messages_scrolling" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/equipment/auc_interactable_ihardpad/auc_interactable_ihardpad_messages_il"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="vector3" name="uv0_speed" value="-0.5 0 0"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM" name="mat_green_blink" version="2">
+        <diffuse_texture file="units/payday2/equipment/gen_equipment_jammer/glow_il"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="vector3" name="uv0_speed" value="1 0.25 0"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" version="2" name="mat_contour">
+        <diffuse_texture file="units/gui/gui_color_use_df"/>
+        <variable type="vector3" name="contour_color" value="1.0 0.5 0.0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+</materials>

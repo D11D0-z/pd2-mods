@@ -1,0 +1,81 @@
+<materials version="3">
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_diamond_plate" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.091000004322268"/>
+        <variable type="vector3" name="blend_control" value="0.44999998807907 1 0"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_mask"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="mat_metal_trim_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_01/deep_int_metal_trim_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_01/deep_int_metal_trim_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.025"/>
+        <variable type="vector3" name="tint_color" value="1 1 1"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="mat_metal_trim_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_nm"/>
+        <variable type="vector3" name="blend_control" value="0.47499999403954 1 0"/>
+        <variable type="scalar" name="glossiness_control" value="0.048000002279878"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask"/>
+        <variable type="vector3" name="tint_color" value="0.70588237047195 0.70588237047195 0.70588237047195"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT:SKINNED_1WEIGHT" name="mat_metal_trim_02_skinned" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_nm"/>
+        <variable type="vector3" name="blend_control" value="0.47499999403954 1 0"/>
+        <variable type="scalar" name="glossiness_control" value="0.048000002279878"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask"/>
+        <variable type="vector3" name="tint_color" value="0.70588237047195 0.70588237047195 0.70588237047195"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP:SIMPLE_TINT" name="mat_metal_painted" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_nm"/>
+        <variable type="vector3" name="blend_control" value="0.42500001192093 1 0"/>
+        <variable type="scalar" name="glossiness_control" value="0.03"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask"/>
+        <variable type="vector3" name="tint_color" value="0.7843137383461 0.7843137383461 0.7843137383461"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_deep_metal_railling_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_railling_trim/deep_metal_railling_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_railling_trim/deep_metal_railling_trim_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.1"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_metal_pipeline" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_pipeline_metal/trai_ext_pipeline_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_pipeline_metal/trai_ext_pipeline_metal_nm"/>
+        <variable type="vector3" name="blend_control" value="0.42500001192093 1 0"/>
+        <variable type="scalar" name="glossiness_control" value="0.01"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:OPACITY_TEXTURE_G" name="mat_weld_decal_01_opaque" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_weld_decal_01/deep_weld_decal_01_df"/>
+        <opacity_texture file="units/pd2_dlc_deep/architecture/textures/deep_weld_decal_01/deep_weld_decal_01_op"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_weld_decal_01/deep_weld_decal_01_nm"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_dirt_leaking_decal" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_dirt_leaking_decal_01/deep_dirt_leaking_decal_01_df"/>
+        <opacity_texture file="units/pd2_dlc_deep/architecture/textures/deep_dirt_leaking_decal_01/deep_dirt_leaking_decal_01_mask"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE" name="mat_dirt_decal" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_dirt_corner_decal_01/deep_dirt_corner_decal_01_df"/>
+        <opacity_texture file="units/pd2_dlc_deep/architecture/textures/deep_dirt_corner_decal_01/deep_dirt_corner_decal_01_op"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_dirt_corner_decal_01/deep_dirt_corner_decal_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mtr_hose" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/props/deep_prop_oil_pump_tower/hose_texure_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:DIFFUSE_UVANIM:SKINNED_1WEIGHT" name="mtr_hose_skinned" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/props/deep_prop_oil_pump_tower/hose_texure_df"/>
+        <variable type="vector3" name="uv_speed" value="0 -0.15000000596046 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:DIFFUSE_UVANIM" name="mtr_hose_animated" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/props/deep_prop_oil_pump_tower/hose_texure_df"/>
+        <variable type="vector3" name="uv_speed" value="-0.5 -0.15000000596046 0"/>
+    </material>
+</materials>

@@ -1,0 +1,32 @@
+<materials version="3">
+    <material name="mat_car" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/lxa_vehicle_car_crossover_wrecked_df"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/lxa_vehicle_car_crossover_wrecked_nm"/>
+    </material>
+    <material name="mat_car_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/lxa_vehicle_car_crossover_wrecked_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/lxa_vehicle_car_crossover_wrecked_nm" mip="4" />
+    </material>
+    <material name="mat_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE" version="2">
+        <variable value="2 0 1" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/lxa_vehicle_car_glass_wrecked_op"/>
+        <diffuse_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/lxa_vehicle_car_glass_wrecked_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+        <variable value="1746 10000 0" type="vector3" name="opacity_fade"/>
+    </material>
+    <material name="mat_light" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/str_vehicle_car_crossover_lights_df"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/str_vehicle_car_crossover_lights_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/str_vehicle_car_crossover_lights_il"/>
+        <variable value="sun" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mat_parts" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/lxa_vehicle_car_parts_wrecked_df"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/lxa_vehicle_car_parts_wrecked_nm"/>
+    </material>
+    <material name="mat_parts_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/lxa_vehicle_car_parts_wrecked_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/river/vehicles/lxa_vehicle_car_crossover_wrecked/lxa_vehicle_car_parts_wrecked_nm" mip="4"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

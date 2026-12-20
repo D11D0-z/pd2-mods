@@ -1,0 +1,228 @@
+{
+    "menu_id" : "ehi_cai_menu",
+    "parent_menu_id" : "blt_options",
+    "title" : "ehi_cai_mod_title",
+    "description" : "ehi_cai_mod_desc",
+    "back_callback" : "ehi_cai_save",
+    "focus_changed_callback" : "ehi_cai_changed_focus",
+    "items" : [
+        {
+            "type": "multiple_choice",
+            "id": "ehi_cai_mod_language_choice",
+            "title": "ehi_cai_language",
+            "description": "ehi_cai_language_desc",
+            "items": [
+                "ehi_cai_language_1",
+                "ehi_cai_language_2",
+                "ehi_cai_language_3",
+                "ehi_cai_language_4",
+                "ehi_cai_language_5",
+                "ehi_cai_language_6",
+                "ehi_cai_language_7",
+                "ehi_cai_language_8",
+                "ehi_cai_language_9",
+                "ehi_cai_language_10",
+                "ehi_cai_language_11"
+            ],
+            "value": "mod_language",
+            "default_value": 1
+        },
+        {
+            "type" : "divider",
+            "size" : 15
+        },
+        {
+            "type": "toggle",
+            "id": "ehi_cai_show_trackers_choice",
+            "title": "ehi_cai_show_trackers",
+            "value": "show_trackers",
+            "default_value": true,
+            "params": {
+                "call_tracker_function": {
+                    "f": "UpdateTrackerState"
+                }
+            },
+            "children_f": {
+                "ehi_cai_tracker_vertical_w_anim_choice": "ehi_cai_tracker_vertical_w_anim_choice_1"
+            }
+        },
+        {
+            "type": "slider",
+            "id": "ehi_cai_x_offset",
+            "title": "ehi_cai_x_offset",
+            "value": "x_offset",
+            "default_value": 0,
+            "max": 1920,
+            "min": -1920,
+            "step": 1,
+            "parent" : "ehi_cai_show_trackers_choice",
+            "params": {
+                "call_tracker_function": {
+                    "f": "UpdateXOffset"
+                }
+            }
+        },
+        {
+            "type": "slider",
+            "id": "ehi_cai_y_offset",
+            "title": "ehi_cai_y_offset",
+            "value": "y_offset",
+            "default_value": 150,
+            "max": 1080,
+            "min": -1080,
+            "step": 1,
+            "parent" : "ehi_cai_show_trackers_choice",
+            "params": {
+                "call_tracker_function": {
+                    "f": "UpdateYOffset"
+                }
+            }
+        },
+        {
+            "type": "slider",
+            "id": "ehi_cai_text_scale",
+            "title": "ehi_cai_text_scale",
+            "description": "ehi_cai_text_scale_desc",
+            "value": "text_scale",
+            "default_value": 1,
+            "max": 2,
+            "min": 0.5,
+            "step": 0.01,
+            "display_precision": 2,
+            "parent" : "ehi_cai_show_trackers_choice",
+            "params": {
+                "call_tracker_function": {
+                    "f": "UpdateTextScale"
+                }
+            }
+        },
+        {
+            "type": "slider",
+            "id": "ehi_cai_scale",
+            "title": "ehi_cai_scale",
+            "description": "ehi_cai_scale_desc",
+            "value": "scale",
+            "default_value": 1,
+            "max": 2,
+            "min": 0.5,
+            "step": 0.01,
+            "display_precision": 2,
+            "parent" : "ehi_cai_show_trackers_choice",
+            "params": {
+                "call_tracker_function": {
+                    "f": "UpdateScale"
+                }
+            }
+        },
+        {
+            "type": "multiple_choice",
+            "id": "ehi_cai_tracker_alignment_choice",
+            "title": "ehi_cai_tracker_alignment",
+            "description": "ehi_cai_tracker_alignment_desc",
+            "items": [
+                "ehi_cai_tracker_alignment_1",
+                "ehi_cai_tracker_alignment_2",
+                "ehi_cai_tracker_alignment_3",
+                "ehi_cai_tracker_alignment_4"
+            ],
+            "value": "tracker_alignment",
+            "default_value": 1,
+            "parent" : "ehi_cai_show_trackers_choice",
+            "params": {
+                "call_tracker_function": {
+                    "f": "UpdateTrackerAlignment"
+                }
+            },
+            "child_compare" : {
+                "ehi_cai_tracker_vertical_w_anim_choice": {
+                    "comparator": "<=",
+                    "value": 2
+                }
+            }
+        },
+        {
+            "type": "multiple_choice",
+            "id": "ehi_cai_tracker_vertical_w_anim_choice",
+            "title": "ehi_cai_tracker_vertical_w_anim",
+            "description": "ehi_cai_tracker_vertical_w_anim_desc",
+            "items": [
+                "ehi_cai_tracker_vertical_w_anim_1",
+                "ehi_cai_tracker_vertical_w_anim_2"
+            ],
+            "value": "tracker_vertical_w_anim",
+            "default_value": 1,
+            "params": {
+                "call_tracker_function": {
+                    "f": "UpdateTrackerVerticalAnim"
+                }
+            },
+            "parents_compare": {
+                "ehi_cai_show_trackers_choice" : {
+                    "value": true
+                },
+                "ehi_cai_tracker_alignment_choice" : {
+                    "comparator": "<=",
+                    "value": 2
+                }
+            }
+        },
+        {
+            "type": "toggle",
+            "id": "ehi_cai_show_tracker_bg_choice",
+            "title": "ehi_cai_show_tracker_bg",
+            "description": "ehi_cai_show_tracker_bg_desc",
+            "value": "show_tracker_bg",
+            "default_value": true,
+            "parent" : "ehi_cai_show_trackers_choice",
+            "params": {
+                "call_tracker_function": {
+                    "f": "UpdateBGVisibility"
+                }
+            }
+        },
+        {
+            "type": "toggle",
+            "id": "ehi_cai_show_tracker_corners_choice",
+            "title": "ehi_cai_show_tracker_corners",
+            "description": "ehi_cai_show_tracker_corners_desc",
+            "value": "show_tracker_corners",
+            "default_value": true,
+            "parents" : [ "ehi_cai_show_trackers_choice", "ehi_cai_show_tracker_bg_choice" ],
+            "params": {
+                "call_tracker_function": {
+                    "f": "UpdateCornerVisibility"
+                }
+            }
+        },
+        {
+            "type": "multiple_choice",
+            "id": "ehi_cai_show_icon_position_choice",
+            "title": "ehi_cai_show_icon_position",
+            "description": "ehi_cai_show_icon_position_desc",
+            "items": [
+                "ehi_cai_show_icon_position_1",
+                "ehi_cai_show_icon_position_2"
+            ],
+            "value": "show_icon_position",
+            "default_value": 2,
+            "parent" : "ehi_cai_show_trackers_choice",
+            "params": {
+                "call_tracker_function": {
+                    "f": "UpdateIconsPosition"
+                }
+            }
+        },
+        {
+            "type" : "divider",
+            "size" : 15
+        },
+        {
+            "type": "toggle",
+            "id": "ehi_cai_show_waypoints_choice",
+            "title": "ehi_cai_show_waypoints",
+            "description": "ehi_cai_show_waypoints_desc",
+            "value": "show_waypoints",
+            "default_value": true
+        }
+    ]
+}

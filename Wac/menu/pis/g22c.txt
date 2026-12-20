@@ -1,0 +1,86 @@
+{
+	"menu_id" : "wac_menu_pis_g22c",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_g22c",
+	"items" : [
+		{
+			"title" : "bm_wp_g18c_co_comp_2",
+			"id" : "text_bm_wp_g18c_co_comp_2",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_glockcomp2",
+			"title" : "",
+			"callback" : "callback_toggle_replace_glockcomp2",
+			"items" : [
+				"wac_default_multi",
+				"wac_nomodel_multi"
+				"bm_wp_upg_pis_ns_flash",
+				"bm_wp_upg_ns_meatgrinder",
+				"bm_wp_upg_ns_ipsccomp",
+				"bm_wp_upg_shot_ns_king",
+				"bm_wp_ns_duck",
+				"bm_wp_upg_ns_shot_shark",
+				"bm_wp_upg_ass_ns_jprifles",
+				"bm_wp_upg_ns_ass_smg_tank",
+				"bm_wp_upg_ns_ass_smg_firepig",
+				"bm_wp_ns_battle",
+				"bm_wp_upg_ass_ns_linear",
+				"bm_wp_upg_ns_ass_smg_stubby",
+				"bm_wp_upg_ns_ass_smg_v6",
+				"bm_wp_upg_ass_ns_surefire",
+				"bm_w_scar",
+				"bm_w_l85a2",
+				"bm_w_vhs",
+				"bm_wp_cobray_ns_barrelext",
+				"bm_wp_polymer_barrel_precision",
+				"bm_w_vityaz",
+				"bm_wp_shak12_ns_muzzle",
+				"bm_w_tecci",
+				"bm_wp_tecci_ns_special",
+				"bm_w_hajk"
+				"bm_w_contraband",
+				"bm_wp_hk51b_ns_jcomp",
+				"bm_wp_kacchainsaw_muzzle",
+				"bm_wp_upg_ak_ns_jmac",
+				"bm_wp_ak_upg_ns_zenitco"
+			],
+			"value" : "replace_glockcomp2",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_glockextmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_glockextmag",
+			"value" : "replace_glockextmag",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_g22c_b_long",
+			"id" : "text_bm_wp_g22c_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g22clong",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g22clong",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_pis_usp_b_tactical"
+			],
+			"value" : "replace_g22clong",
+			"default_value" : 1
+		}
+	]
+}

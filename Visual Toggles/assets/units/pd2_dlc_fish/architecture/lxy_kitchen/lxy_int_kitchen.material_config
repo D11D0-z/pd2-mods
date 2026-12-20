@@ -1,0 +1,19 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_lxy_int_floor_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_fish/architecture/lxy_kitchen/lxy_floor_kitchen_df"/>
+        <bump_normal_texture file="units/pd2_dlc_fish/architecture/lxy_kitchen/lxy_floor_kitchen_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_lxy_int_wall_steel" version="2">
+        <diffuse_texture file="units/pd2_dlc_fish/architecture/lxy_kitchen/lyx_int_wall_kitchen_df"/>
+        <bump_normal_texture file="units/pd2_dlc_fish/architecture/lxy_kitchen/lyx_int_wall_kitchen_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_lxy_int_roof_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_int_hallway_set/are_int_hallway_false_ceiling_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_int_hallway_set/are_int_hallway_false_ceiling_nm"/>
+    </material>
+    <material render_template="generic" name="blinn1" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_lxy_int_door_kitchen" version="2">
+        <diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_wall_machine_door_df"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_wall_machine_door_nm"/>
+    </material>
+</materials>

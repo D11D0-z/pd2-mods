@@ -1,0 +1,118 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:SIMPLE_TINT" name="mat_chca_emissive" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_emissive_df"/>
+        <self_illumination_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_emissive_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="0.47900002275128"/>
+        <variable type="vector3" name="tint_color" value="0.74803149700165 0.56322377920151 0"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_chca_mull" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_mullplan/ch_int_mullplan_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_copper_pillar" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_coppertrim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_coppertrim_nm"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_coppertrim_gsma"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2" name="mat_glass_courtyard">
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.59999996423721"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_small_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_dark_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_int_ceiling_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_trims/vit_int_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_trims/vit_int_trims_nm"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_trims/vit_int_trims_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.17322832345963 0.16371776163578 0.15352785587311"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_int_lounge_roof_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_lounge_roof_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/architecture/ext/chas_teashop_facade/chas_teashop_facade_trims_01_nm"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/ext/chas_teashop_facade/chas_teashop_facade_trims_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_int_ornate_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_ornate_trim_sheet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_ornate_trim_sheet_nm"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_ornate_trim_sheet_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_int_ornate_wallpaper1" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_wallpaper_01/sah_wallpaper_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_wallpaper_01/sah_wallpaper_01_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_wallpaper_01/sah_wallpaper_01_gsma" mip="1"/>
+        <variable type="vector3" name="tint_color" value="0.098039217293262 0.098039217293262 0.098039217293262"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_int_red_mahogany" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_red_mahogany_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_red_mahogany_nm"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_red_mahogany_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_int_shingles" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_shingles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_shingles_nm"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_shingles_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE" name="mat_int_wall_fixture" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_gold_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_wall_fixture_nm"/>
+        <opacity_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_wall_fixture_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.75"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="mat_lights_glow" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_light_df"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="scalar" name="falloff_exp" value="0.5"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_lounge_roof_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/architecture/ext/ext_textures/fex_roof_tiles/fex_roof_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_fex/architecture/ext/ext_textures/fex_roof_tiles/fex_roof_tiles_nm"/>
+        <material_texture file="units/pd2_dlc_fex/architecture/ext/ext_textures/fex_roof_tiles/fex_roof_tiles_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_painted_wood_red" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_painted_wood_red/chca_painted_wood_red_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_painted_wood_red/chca_painted_wood_red_nm"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_painted_wood_red/chca_painted_wood_red_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" name="mat_panel_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_wall_panel_wood_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_wall_panel_wood_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_steel" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_metallics_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.98431378602982 0.99215692281723 1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wall_plaster_white" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.22745098173618 0.20000000298023 0.16470588743687"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:SIMPLE_TINT" name="mat_chca_emissive_white" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_emissive_df"/>
+        <self_illumination_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_emissive_il"/>
+        <variable type="scalar" name="il_multiplier" value="megatron"/>
+        <variable type="scalar" name="il_bloom" value="2.1250001009321"/>
+        <variable type="vector3" name="tint_color" value="1 1 1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_chca_neonlight" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/props/bor_prop_neonlight/bor_prop_neonlight_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/props/bor_prop_neonlight/bor_prop_neonlight_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_born/props/bor_prop_neonlight/bor_prop_neonlight_il"/>
+        <variable type="scalar" name="il_multiplier" value="searchlight"/>
+        <variable type="scalar" name="il_bloom" value="3.41100025177"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_chca_neonlight_v2" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_neon_sign_bar/chl_prop_neon_sign_bar_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_neon_sign_bar/chl_prop_neon_sign_bar_nm" mip="4"/>
+        <self_illumination_texture file="units/pd2_dlc_chill/props/chl_prop_neon_sign_bar/chl_prop_neon_sign_bar_il"/>
+        <variable type="scalar" name="il_multiplier" value="monitor"/>
+        <variable type="scalar" name="il_bloom" value="3.41"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DOUBLE_SIDED:VIEW_ANGLE_FALLOFF_OP" name="mat_glow_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_xmn/props/xmn_decorative_lights/xmn_glow_emissive_df"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="scalar" name="falloff_exp" value="2"/>
+    </material>
+</materials>

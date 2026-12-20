@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP"  name="mat_tea_drawer" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_large_tea_drawer/chas_prop_chinese_large_tea_drawer_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_large_tea_drawer/chas_prop_chinese_large_tea_drawer_nm"mip="1"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_large_tea_drawer/chas_prop_chinese_large_tea_drawer_gsma"mip="2"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_tea_drawer_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_large_tea_drawer/chas_prop_chinese_large_tea_drawer_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_large_tea_drawer/chas_prop_chinese_large_tea_drawer_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_large_tea_drawer/chas_prop_chinese_large_tea_drawer_gsma"/>
+    </material>
+</materials>

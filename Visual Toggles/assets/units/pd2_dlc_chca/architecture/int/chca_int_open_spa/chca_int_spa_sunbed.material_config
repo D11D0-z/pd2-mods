@@ -1,0 +1,17 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_big_marble_tile_smokey_black" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_big_marble_tiles_smokey_black_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_big_marble_tiles_smokey_black_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_big_marble_tiles_smokey_black_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_spa_sunbed_mosaic" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/chca_int_open_spa/chca_int_sunbed_mosaic_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/chca_int_open_spa/chca_int_sunbed_mosaic_nm"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/chca_int_open_spa/chca_int_sunbed_mosaic_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_pillow" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/chca_int_open_spa/chca_int_spa_pillow_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/chca_int_open_spa/chca_int_spa_pillow_nm"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

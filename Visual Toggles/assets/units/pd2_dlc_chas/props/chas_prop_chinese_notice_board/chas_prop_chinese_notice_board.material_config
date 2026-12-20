@@ -1,0 +1,20 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_notice_board" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_notice_board/chas_prop_chinese_notice_board_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_notice_board/chas_prop_chinese_notice_board_nm"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_notice_board/chas_prop_chinese_notice_board_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_notice_board_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_notice_board/chas_prop_chinese_notice_board_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_notice_board/chas_prop_chinese_notice_board_nm" mip="4"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_notice_board_papers" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_notice_board/chas_prop_chinese_notice_board_papers_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_notice_board/chas_prop_chinese_notice_board_papers_nm"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_notice_board/chas_prop_chinese_notice_board_papers_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_notice_board_papers_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_notice_board/chas_prop_chinese_notice_board_papers_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_notice_board/chas_prop_chinese_notice_board_papers_nm" mip="4"/>
+    </material>
+</materials>

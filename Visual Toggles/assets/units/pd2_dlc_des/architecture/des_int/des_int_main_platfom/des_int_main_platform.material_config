@@ -1,0 +1,41 @@
+<materials version="3">
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP" name="mat_main_platform_glass" version="2">
+        <variable type="vector3" name="fresnel_settings" value="0 0 1"/>
+        <opacity_texture file="units/pd2_dlc2/architecture/gov_c_ext/gov_c_ext_window_glass_op"/>
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_glass_df"/>
+        <reflection_texture file="units/pd2_dlc_dah/environments/cubemaps/cubemap_metal" type="cubemap"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_ext/gov_c_ext_window_glass_nm"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" name="mat_main_platform_glass_broken" version="2">
+        <opacity_texture file="units/glass/window_glass/cracked_glass_op"/>
+        <diffuse_texture file="units/glass/window_glass/cracked_glass_df"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="3536 5784 0"/>
+        <reflection_texture file="environments/cubemaps/cubemap_diamond_01" type="cubemap"/>
+        <variable type="vector3" name="fresnel_settings" value="0 1 1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_diamond_plate" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/diamond_plate/des_diamond_plate_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/tiling_textures/diamond_plate/des_diamond_plate_nm"/>
+        <material_texture file="units/pd2_dlc_des/tiling_textures/diamond_plate/des_diamond_plate_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_metal_trimsheet_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/mat_metal_trim_sheet_01/des_metal_trim_sheet_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/tiling_textures/mat_metal_trim_sheet_01/des_metal_trim_sheet_01_nm"/>
+        <material_texture file="units/pd2_dlc_des/tiling_textures/mat_metal_trim_sheet_01/des_metal_trim_sheet_01_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:RL_ENVIRONMENT" name="mat_yellow_beams" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_tunnel_railings/bry_mountain_tunnel_platform_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_stairs_nm"/>
+        <opacity_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_stairs_alpha_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_metal_trim_sheet_clean" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/des_trimsheet_1/des_trimsheet_1_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/tiling_textures/des_trimsheet_1/des_trimsheet_1_nm"/>
+        <material_texture file="units/pd2_dlc_des/tiling_textures/des_trimsheet_1/des_trimsheet_1_gsma"/>
+    </material>
+    <material name="mat_painted_metal" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" decal_material="metal">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/tunnel_02/des_tunnel_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/tiling_textures/tunnel_02/des_tunnel_02_nm"/>
+        <material_texture file="units/pd2_dlc_des/tiling_textures/tunnel_02/des_tunnel_02_gsma"/>
+    </material>
+</materials>

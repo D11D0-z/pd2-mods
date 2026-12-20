@@ -1,0 +1,5 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:INSTANCED" decal_material="wood" version="2" name="whiteboard_01">
+        <diffuse_texture file="units/world/props/office/whiteboard/whiteboard_01_df"/>
+    </material>
+</materials>

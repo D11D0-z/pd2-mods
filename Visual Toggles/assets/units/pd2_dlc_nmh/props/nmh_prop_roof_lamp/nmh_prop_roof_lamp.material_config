@@ -1,0 +1,15 @@
+<materials version="3" group="roof_lamp">
+    <material render_template="generic:DIFFUSE_TEXTURE:SKINNED_1WEIGHT" name="roof_lamp" version="2">
+        <diffuse_texture file="units/pd2_dlc_nmh/props/nmh_prop_roof_lamp/nmh_prop_lamp_office_df_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SKINNED_1WEIGHT" name="lamp_light" version="2">
+        <diffuse_texture file="units/world/props/office/roof_lamp/projector_lens_il"/>
+        <self_illumination_texture file="units/world/props/office/roof_lamp/projector_lens_il"/>
+        <variable type="scalar" name="il_multiplier" value="reddot"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DOUBLE_SIDED:VIEW_ANGLE_FALLOFF_OP" name="mat_lamp_glow" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_long_lamp/gen_prop_long_lamp_glow_v3_df"/>
+        <variable type="scalar" name="intensity" value="flashlight"/>
+        <variable type="scalar" name="falloff_exp" value="1.5"/>
+    </material>
+</materials>

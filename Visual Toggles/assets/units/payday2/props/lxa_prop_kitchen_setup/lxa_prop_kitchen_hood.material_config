@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="lxa_prop_kitchen_hood" version="2">
+        <diffuse_texture file="units/payday2/props/lxa_prop_kitchen_setup/lxa_prop_kitchen_hood_df"/>
+        <bump_normal_texture file="units/payday2/props/lxa_prop_kitchen_setup/lxa_prop_kitchen_hood_nm"/>
+        <material_texture file="units/payday2/props/lxa_prop_kitchen_setup/lxa_prop_kitchen_setup_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="lxa_prop_kitchen_chimney" version="2">
+        <diffuse_texture file="units/payday2/props/lxa_prop_kitchen_setup/lxa_prop_kitchen_setup_df"/>
+        <bump_normal_texture file="units/payday2/props/lxa_prop_kitchen_setup/lxa_prop_kitchen_setup_nm"/>
+        <material_texture file="units/payday2/props/lxa_prop_kitchen_setup/lxa_prop_kitchen_setup_gsma"/>
+    </material>
+</materials>

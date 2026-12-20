@@ -1,0 +1,187 @@
+{
+	"menu_id" : "wac_menu_smg_m1928a1",
+	"parent_menu_id" : "wac_menu_smg",
+	"title" : "bm_w_m1928",
+	"items" : [
+		{
+			"title" : "bm_wp_m1928_b_long",
+			"id" : "text_bm_wp_m1928_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1928a1longb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1928a1longb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_m1928_b_short"
+			],
+			"value" : "replace_m1928a1longb",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_m1928flashhider",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_m1928flashhider",
+			"value" : "replace_m1928flashhider",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "wac_replace_stndfg_title",
+			"id" : "text_wac_replace_stndfg_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1928a1fg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1928a1fg",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m1928_fg_discrete"
+			],
+			"value" : "replace_m1928a1fg",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_m1928_fg_discrete",
+			"id" : "text_bm_wp_m1928_fg_discrete",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1928a1blackfg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1928a1blackfg",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_m1928a1blackfg",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_1911_g_standard",
+			"id" : "text_bm_wp_1911_g_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1928a1grip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1928a1grip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m1928_g_discrete"
+			],
+			"value" : "replace_m1928a1grip",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_m1928_g_discrete",
+			"id" : "text_bm_wp_m1928_g_discrete",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1928a1blackgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1928a1blackgrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_m1928a1blackgrip",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_m4_s_standard",
+			"id" : "text_bm_wp_m4_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1928a1st",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1928a1st",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m1928_s_nostock",
+				"bm_wp_m1928_s_discrete"
+			],
+			"value" : "replace_m1928a1st",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_m1928_s_nostock",
+			"id" : "text_bm_wp_m1928_s_nostock",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1928a1slingst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1928a1slingst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_m1928a1slingst",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_m1928_s_discrete",
+			"id" : "text_bm_wp_m1928_s_discrete",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1928a1blackst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1928a1blackst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_m1928a1blackst",
+			"default_value" : 1
+		},
+		{
+			"title" : "wac_replace_akimbost_title",
+			"id" : "text_wac_replace_akimbost_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1928a1x_st",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1928a1x_st",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard",
+				"bm_wp_m1928_s_discrete"
+			],
+			"value" : "replace_m1928a1x_st",
+			"default_value" : 1
+		}
+	]
+}

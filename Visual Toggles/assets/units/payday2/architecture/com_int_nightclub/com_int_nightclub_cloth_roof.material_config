@@ -1,0 +1,9 @@
+<materials version="3">
+    <material name="mtr_cloth" render_template="generic:DIFFUSE_TEXTURE:DOUBLE_SIDED:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/com_int_nightclub/com_int_nightclub_cloth_df"/>
+        <bump_normal_texture file="units/payday2/architecture/com_int_nightclub/com_int_nightclub_cloth_nm"/>
+    </material>
+    <material name="mtr_ironbars" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_df"/>
+    </material>
+</materials>

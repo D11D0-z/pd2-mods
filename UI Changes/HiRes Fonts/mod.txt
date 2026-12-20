@@ -1,0 +1,7 @@
+{
+	"name" : "HiRes Fonts",
+	"description" : "",
+	"author" : "",
+	"version" : "1.0",
+	"blt_version" : 2
+}

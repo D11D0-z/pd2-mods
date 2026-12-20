@@ -1,0 +1,103 @@
+<materials version="3">
+    <material name="mat_are_lobby_wall_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_wall_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_wall_02_nm"/>
+    </material>
+    <material name="mat_are_wall_corridor_01_trim" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_wall_corridor_trim_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_wall_corridor_trim_01_nm"/>
+    </material>
+    <material name="mat_are_wall_corridor_03" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_wall_corridor_03_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_wall_corridor_02_nm"/>
+    </material>
+    <material name="mat_atrium_floor_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_floor_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_floor_01_nm"/>
+    </material>
+    <material name="mat_atrium_lower_ceiling" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_ceiling_corridor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_ceiling_corridor_01_nm"/>
+    </material>
+    <material name="mat_atrium_lower_trim" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_wall_corridor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_wall_corridor_01_nm"/>
+    </material>
+    <material name="mat_atrium_lower_walls" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_wall_corridor_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_wall_corridor_02_nm"/>
+    </material>
+    <material name="mat_atrium_metal" render_template="generic" version="2"/>
+    <material name="mat_atrium_outside_walls" render_template="generic" version="2"/>
+    <material name="mat_atrium_pillars" render_template="generic" version="2"/>
+    <material name="mat_metal" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_popcornstand_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_popcornstand_metal_nm"/>
+    </material>
+    <material name="mat_atrium_bricks" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are_ext_arena/are_ext_arena_brick_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are_ext_arena/are_ext_arena_brick_nm"/>
+    </material>
+    <material name="mat_atrium_lower_floor" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_floor_02_df"/>
+    </material>
+    <material name="mat_atrium_outside_floor" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_atrium_outside_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_atrium_outside_floor_nm"/>
+    </material>
+    <material name="mat_atrium_overhang" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_ext_arena/are_ext_arena_pillars_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_ext_arena/are_ext_arena_pillars_nm"/>
+    </material>
+    <material name="mat_boards_main" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are_ext_arena/are_ext_arena_sign_board_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are_ext_arena/are_ext_arena_sign_board_01_nm"/>
+    </material>
+    <material name="mat_tv" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are_ext_arena/are_ext_arena_big_tv_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are_ext_arena/are_ext_arena_big_tv_nm"/>
+    </material>
+    <material name="are_atrium_pebbles" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_atrium_pebbles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_atrium_pebbles_nm"/>
+    </material>
+    <material name="mat_curtains" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/props/are_prop_backstage_curtains/are_prop_backstage_curtains_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/props/are_prop_backstage_curtains/are_prop_backstage_curtains_nm"/>
+        <reflection_texture file="environments/cubemaps/cubemap_steel" type="cubemap"/>
+        <variable value="1 0 2" type="vector3" name="environment_settings"/>
+    </material>
+    <material name="mat_coffeeshop_ceiling" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_ceiling_corridor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_ceiling_corridor_01_nm"/>
+    </material>
+    <material name="mat_are_details_ceiling_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_details_ceiling_03_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_details_ceiling_03_nm"/>
+    </material>
+    <material name="mat_canopy" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/are_ext_arena/are_ext_arena_canopy_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are_ext_arena/are_ext_arena_canopy_nm"/>
+    </material>
+    <material name="mat_misc" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_ext_exterior_rooftop/are_ext_exterior_rooftop_prop_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_ext_exterior_rooftop/are_ext_exterior_rooftop_prop_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material name="mat_are_lobby_floor_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_floor_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_floor_01_nm"/>
+    </material>
+    <material name="mat_are_lobby_wall_02_nocubemap" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_wall_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_wall_02_nm"/>
+    </material>
+	<material name="mat_are_floor_corridor_02_v2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_floor_02_v2_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_floor_01_nm"/>
+    </material>
+    <material name="mat_are_lobby_metal_trim_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_metal_trim_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_metal_trim_01_nm"/>
+    </material>
+</materials>

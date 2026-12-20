@@ -1,0 +1,57 @@
+<materials version="3">
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+	<material name="mat_docks_ground_v2" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc1/props/ind_prop_mill_ground/ind_prop_mill_ground_b_wet_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc1/props/ind_prop_mill_ground/ind_prop_mill_ground_a_wet_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc1/props/ind_prop_mill_ground/ind_prop_mill_ground_mask_df"/>
+		<bump_normal_texture file="units/pd2_dlc1/props/ind_prop_mill_ground/ind_prop_mill_ground_b_nm"/>
+		<normal_layer0_texture file="units/pd2_dlc1/props/ind_prop_mill_ground/ind_prop_mill_ground_a_nm"/>
+	</material>
+
+    <material name="mat_str_01_grass" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/payday2/architecture/str/str_ext_grass_df"/>
+        <bump_normal_texture file="units/payday2/architecture/str/str_ext_grass_nm"/>
+    </material>
+	<material name="mat_hwy_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" version="2">
+		<diffuse_texture file="units/pd2_dlc_dark/architecture/drk_bridge_pillars_01/drk_bridge_pillars_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc_dark/architecture/drk_bridge_pillars_01/drk_bridge_pillars_01_nm"/>
+	</material>
+	<!-- -->
+    <material name="mat_str_road_b" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/str_ext_road_b/str_ext_road_b_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/str_ext_road_b/str_ext_road_b_nm"/>
+    </material>
+    <material name="mat_str_road_b_addon" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/str_ext_road_b/str_ext_road_b_addon_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/str_ext_road_b/str_ext_road_b_addon_nm"/>
+    </material>
+<!-- 
+	<material name="mat_docks_ground_v2_peta_dirt" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc1/props/ind_prop_mill_ground/ind_prop_mill_ground_a_wet_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc_dark/architecture/drk_trainyard/pta_terrain_muddy_ground_drk_var_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc1/props/ind_prop_mill_ground/ind_prop_mill_ground_mask_df"/>
+		<bump_normal_texture file="units/pd2_dlc1/props/ind_prop_mill_ground/ind_prop_mill_ground_a_nm"/>
+		<normal_layer0_texture file="units/pd2_dlc_dark/architecture/drk_trainyard/pta_terrain_muddy_ground_drk_var_nm"/>
+	</material>
+ -->
+	<!-- units/pd2_dlc_dark/architecture/drk_trainyard/pta_terrain_muddy_ground_drk_var_df -->
+
+	<material name="mat_embedded_rails" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_shoutout_raid/architecture/ind_shoutoutraid_docks/ind_embedded_rails_df"/>
+		<bump_normal_texture file="units/pd2_dlc_shoutout_raid/architecture/ind_shoutoutraid_docks/ind_embedded_rails_nm"/>
+	</material>
+	<material name="mat_embedded_rails_alpha" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_shoutout_raid/architecture/ind_shoutoutraid_docks/ind_embedded_rails_df"/>
+		<bump_normal_texture file="units/pd2_dlc_shoutout_raid/architecture/ind_shoutoutraid_docks/ind_embedded_rails_nm"/>
+		<variable value="0.090000003576279" type="scalar" name="alpha_ref"/>
+	</material>
+
+
+	<material name="mat_ind_ground_kosugi" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_plates_b_wet_df"/>
+		<diffuse_layer0_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_plates_a_wet_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc1/props/ind_prop_mill_ground/ind_prop_mill_ground_mask_df"/>
+		<bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_plates_b_nm"/>
+		<normal_layer0_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_plates_a_nm"/>
+	</material>
+</materials>

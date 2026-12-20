@@ -1,0 +1,22 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pent_prop_chinese_horse_statue" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_nm"/>
+        <material_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pent_prop_chinese_horse_statue_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_nm"/>
+        <material_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pent_prop_chinese_horse_statue_gold" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_gold_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_gold_nm"/>
+        <material_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_gold_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pent_prop_chinese_horse_statue_gold_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_gold_df"/>
+        <material_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_chinese_horse_statue/pent_prop_chinese_horse_statue_nm"/>
+    </material>
+</materials>

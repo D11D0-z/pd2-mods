@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_store_shelves" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_store_shelves/chas_prop_chinese_store_shelves_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_store_shelves/chas_prop_chinese_store_shelves_nm"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_store_shelves/chas_prop_chinese_store_shelves_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_store_shelves_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_store_shelves/chas_prop_chinese_store_shelves_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_store_shelves/chas_prop_chinese_store_shelves_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_store_shelves/chas_prop_chinese_store_shelves_gsma"/>
+    </material>
+</materials>

@@ -1,0 +1,8 @@
+<materials version="3" group="gen_interactable_prop_ipad">
+    <material name="iphone" render_template="generic:CONTOUR:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/world/props/iphone/iphone_df"/>
+        <variable value="1.0 0.5 0.0" type="vector3" name="contour_color"/>
+        <variable value="1" type="scalar" name="contour_opacity"/>
+        <bump_normal_texture file="units/dev_tools/tangent_test/blank_nm"/>
+    </material>
+</materials>

@@ -1,0 +1,12 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-bigbankboxpatternhelper", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-bigbankboxpatternhelper.json" } } ],
+	"name" : "Big Bank Box Pattern Helper",
+	"description" : "Marks Big Bank deposit slots that can contain baggable loot according to the deposit pattern sequence variables.",
+	"author" : "",
+	"version" : "1.0.0",
+	"blt_version" : 2,
+	"priority" : 0,
+	"persist_scripts" : [
+		{ "global" : "BigBankDepositPatternHighlighter", "script_path" : "core.lua" }
+	]
+}

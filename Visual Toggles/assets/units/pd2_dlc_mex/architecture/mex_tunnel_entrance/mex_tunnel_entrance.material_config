@@ -1,0 +1,81 @@
+<materials version="3">
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+	
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_plywood" version="2">
+        <diffuse_texture file="units/pd2_dlc_flat/props/flat_prop_plywood_fence/flt_prop_plywood_fence_df"/>
+        <bump_normal_texture file="units/pd2_dlc_flat/props/flat_prop_plywood_fence/flt_prop_plywood_fence_nm" mip="1"/>
+    </material>
+	<material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:OPACITY_TEXTURE" name="mat_grass" version="2">
+        <variable type="scalar" name="alpha_ref" value="0.5"/>
+        <diffuse_texture file="units/pd2_dlc_mex/nature/mex_grass_desert/mex_grass_desert_df"/>
+        <opacity_texture file="units/pd2_dlc_mex/nature/mex_grass_desert/mex_grass_desert_op"/>
+    </material>
+	
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_tunnel_ceiling_beams" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_trims_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_trims_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_cinder" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_nm" mip="1"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/ind/ind_ext_01_cinderblock_a_df"/>
+        <variable type="vector3" name="blend_control" value="0.35999998450279 0.40000000596046 0"/>
+        <normal_layer0_texture file="units/payday2/architecture/ind/ind_ext_01_cinderblock_a_nm"/>
+        <material_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_gsma" mip="2"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_gsma"/>
+    </material>
+    <material render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" name="mat_mull_fade" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/effects/gray_df"/>
+        <variable type="scalar" name="intensity" value="searchlight"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_shed_roof" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_metal_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_metal_roof_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_corrugated_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_shed_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_shed_df"/>
+        <variable type="vector3" name="blend_control" value="0.68999999761581 0.30000001192093 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_corrugated_shed_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_tunnel_ground_a" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_nm" mip="1"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/architecture/int_textures/mex_int_concrete_floor_df" mip="1"/>
+        <variable type="vector3" name="blend_control" value="0.41999998688698 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/architecture/int_textures/mex_int_concrete_floor_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_gsma" mip="2"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/architecture/int_textures/mex_int_concrete_floor_gsma" mip="2"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_corrugated_metal_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_df"/>
+        <variable type="vector3" name="blend_control" value="0.20000000298023 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ground_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_nm" mip="1"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_df" mip="1"/>
+        <variable type="vector3" name="blend_control" value="0.20000000298023 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_gsma" mip="2"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_df" mip="1"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rock_sand_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_nm" mip="1"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_rock_tileable_df"/>
+        <variable type="vector3" name="blend_control" value="0.20000000298023 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_rock_tileable_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_gsma" mip="2"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_rock_tileable_gsma" mip="2"/>
+    </material>
+</materials>

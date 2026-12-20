@@ -1,0 +1,3 @@
+SlotMask = {}
+
+function SlotMask(...) end

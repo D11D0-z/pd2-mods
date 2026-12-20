@@ -1,0 +1,13 @@
+<materials version="3">
+
+	<material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+	
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_warehouse_cable_01" version="2">
+        <diffuse_texture file="units/pd2_dlc1/props/ind_ext_prop_details/ind_ext_prop_details_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc1/props/ind_ext_prop_details/ind_ext_prop_details_nm" mip="4"/>
+    </material>
+    <material render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" version="2" name="mat_warehouse_cable_01_shadow">
+        <diffuse_texture file="units/pd2_dlc1/props/ind_ext_prop_details/ind_ext_level_props_shadow_df" mip="4"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+    </material>
+</materials>

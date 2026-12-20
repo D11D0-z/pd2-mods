@@ -1,0 +1,13 @@
+<materials version="3">
+    <material render_template="generic" name="mat_blast_door_big" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_flat_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_big/des_int_blast_door_big_flat_df"/>
+        <material_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_big/des_int_blast_door_big_flat_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_big/des_int_blast_door_big_flat_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_frame_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_big/des_int_blast_door_big_df"/>
+        <material_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_big/des_int_blast_door_big_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_des/architecture/des_int/des_int_blast_door_big/des_int_blast_door_big_nm"/>
+    </material>
+</materials>

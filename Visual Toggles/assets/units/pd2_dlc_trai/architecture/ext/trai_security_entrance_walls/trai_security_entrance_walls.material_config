@@ -1,0 +1,27 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_ext_concrete_walls" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_walls/trai_int_cast_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_walls/trai_int_cast_concrete_nm"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" name="mat_chainlink" version="2">
+        <diffuse_texture file="units/world/props/shared_textures/fence_tile_df"/>
+        <bump_normal_texture file="units/world/props/shared_textures/fence_tile_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.25"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF" name="mat_razorwire" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_texture_razorwire_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.461"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_steel" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_df"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:OPACITY_FADE" name="mat_trai_dirt_trim" version="2">
+        <opacity_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_dirt_skirt_mask"/>
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_dirt_skirt_df"/>
+        <variable type="vector3" name="opacity_fade" value="10 2286 0"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE" name="mat_trai_leaks" version="2">
+        <opacity_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_decals_leaking_mask"/>
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_decals_leaking_df"/>
+    </material>
+</materials>

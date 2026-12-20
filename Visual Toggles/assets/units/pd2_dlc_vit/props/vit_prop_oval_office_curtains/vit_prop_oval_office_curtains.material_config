@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="M_curtains_lod1" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_curtains/vit_prop_oval_office_curtains_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_curtains/vit_prop_oval_office_curtains_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_curtains/vit_prop_oval_office_curtains_gsma" mip="4"/>
+    </material>
+</materials>

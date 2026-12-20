@@ -1,0 +1,14 @@
+<materials version="3">
+    <material name="mat_lights_fancy" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_store_lights/com_prop_store_lights_fancy_df"/>
+    </material>
+    <material name="mat_lights_fancy_il" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <self_illumination_texture file="units/payday2/props/com_prop_store_lights/com_prop_store_lights_fancy_il"/>
+        <variable value="sun" type="scalar" name="il_multiplier"/>
+        <diffuse_texture file="units/payday2/props/com_prop_store_lights/com_prop_store_lights_fancy_df"/>
+    </material>
+    <material version="2" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_flare">
+        <diffuse_texture file="units/payday2/props/com_prop_store_lights/com_prop_store_lights_fancy_flare_df"/>
+        <variable value="sun" type="scalar" name="intensity"/>
+    </material>
+</materials>

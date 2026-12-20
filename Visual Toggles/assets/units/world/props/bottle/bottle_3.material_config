@@ -1,0 +1,5 @@
+<materials version="3">
+    <material version="2" decal_material="glass_breakable" name="bottle_3" render_template="generic:DIFFUSE_TEXTURE:INSTANCED">
+        <diffuse_texture file="units/world/props/bottle/bottle_3_df"/>
+    </material>
+</materials>

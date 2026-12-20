@@ -1,0 +1,5 @@
+<materials version="3">
+    <material name="mat_motel_key" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc1/props/res_prop_motel_key_board/res_prop_motel_key_df"/>
+    </material>
+</materials>

@@ -1,0 +1,13 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-additonal-loot-gives-xp", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-additonal-loot-gives-xp.json" } } ],
+	"name": "Additional Loot Give XP",
+	"description": "Get xp for additional loot",
+	"author": "",
+	"contact": "",
+	"version": "1.10",
+	"blt_version": 2,
+	"image": "icon.png",
+	"hooks": [
+		{ "hook_id": "lib/managers/lootmanager", "script_path": "Hooks/lootmanager.lua" },
+	]
+}

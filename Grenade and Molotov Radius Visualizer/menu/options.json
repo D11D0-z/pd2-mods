@@ -1,0 +1,151 @@
+{
+	"menu_id" : "molvis_menu",
+	"parent_menu_id" : "blt_options",
+	"title" : "menu_molvis_menu_title",
+	"description" : "menu_molvis_menu_desc",
+	"items" : [
+		{
+			"type" : "multiple_choice",
+			"id" : "molvis_set_molotov_shape_draw_mode",
+			"title" : "menu_molvis_set_molotov_shape_draw_mode_title",
+			"description" : "menu_molvis_set_molotov_shape_draw_mode_desc",
+			"callback" : "callback_molvis_set_molotov_shape_draw_mode",
+			"items" : [
+				"menu_molvis_shape_1",
+				"menu_molvis_shape_2",
+				"menu_molvis_shape_3"
+			],
+			"value" : "molotov_shape_draw_mode"
+		},
+		{
+			"type" : "button",
+			"id" : "molvis_colorpicker_set_molotov_color",
+			"title" : "menu_molvis_colorpicker_set_molotov_color_title",
+			"description" : "menu_molvis_colorpicker_set_molotov_color_desc",
+			"callback" : "callback_molvis_colorpicker_set_molotov_color"
+		},
+		{
+			"type" : "slider",
+			"id" : "molvis_set_molotov_color_alpha",
+			"title" : "menu_molvis_set_molotov_color_alpha_title",
+			"description" : "menu_molvis_set_molotov_color_alpha_desc",
+			"callback" : "callback_molvis_set_molotov_color_alpha",
+			"value" : "molotov_color_alpha",
+			"default_value" : 0.5,
+			"min" : 0,
+			"max" : 1,
+			"step" : 0.1
+		},
+		{
+			"type" : "divider",
+			"id" : "molvis_div_1",
+			"size" : 32
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "molvis_set_grenade_shape_draw_mode",
+			"title" : "menu_molvis_set_grenade_shape_draw_mode_title",
+			"description" : "menu_molvis_set_grenade_shape_draw_mode_desc",
+			"callback" : "callback_molvis_set_grenade_shape_draw_mode",
+			"items" : [
+				"menu_molvis_shape_1",
+				"menu_molvis_shape_2",
+				"menu_molvis_shape_3"
+			],
+			"value" : "grenade_shape_draw_mode"
+		},
+		{
+			"type" : "button",
+			"id" : "molvis_colorpicker_set_grenade_color",
+			"title" : "menu_molvis_colorpicker_set_grenade_color_title",
+			"description" : "menu_molvis_colorpicker_set_grenade_color_desc",
+			"callback" : "callback_molvis_colorpicker_set_grenade_color"
+		},
+		{
+			"type" : "slider",
+			"id" : "molvis_set_grenade_color_alpha",
+			"title" : "menu_molvis_set_grenade_color_alpha_title",
+			"description" : "menu_molvis_set_grenade_color_alpha_desc",
+			"callback" : "callback_molvis_set_grenade_color_alpha",
+			"value" : "grenade_color_alpha",
+			"default_value" : 0.5,
+			"min" : 0,
+			"max" : 1,
+			"step" : 0.1
+		},
+		{
+			"type" : "divider",
+			"id" : "molvis_div_2",
+			"size" : 32
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "molvis_set_smokein_shape_draw_mode",
+			"title" : "menu_molvis_set_smokein_shape_draw_mode_title",
+			"description" : "menu_molvis_set_smokein_shape_draw_mode_desc",
+			"callback" : "callback_molvis_set_smokein_shape_draw_mode",
+			"items" : [
+				"menu_molvis_shape_1",
+				"menu_molvis_shape_2",
+				"menu_molvis_shape_3"
+			],
+			"value" : "smokein_shape_draw_mode"
+		},
+		{
+			"type" : "button",
+			"id" : "molvis_colorpicker_set_smokein_color",
+			"title" : "menu_molvis_colorpicker_set_smokein_color_title",
+			"description" : "menu_molvis_colorpicker_set_smokein_color_desc",
+			"callback" : "callback_molvis_colorpicker_set_smokein_color"
+		},
+		{
+			"type" : "slider",
+			"id" : "molvis_set_smokein_color_alpha",
+			"title" : "menu_molvis_set_smokein_color_alpha_title",
+			"description" : "menu_molvis_set_smokein_color_alpha_desc",
+			"callback" : "callback_molvis_set_smokein_color_alpha",
+			"value" : "smokein_color_alpha",
+			"default_value" : 0.5,
+			"min" : 0,
+			"max" : 1,
+			"step" : 0.1
+		},
+		{
+			"type" : "divider",
+			"id" : "molvis_div_3",
+			"size" : 16
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "molvis_set_smokeout_shape_draw_mode",
+			"title" : "menu_molvis_set_smokeout_shape_draw_mode_title",
+			"description" : "menu_molvis_set_smokeout_shape_draw_mode_desc",
+			"callback" : "callback_molvis_set_smokeout_shape_draw_mode",
+			"items" : [
+				"menu_molvis_shape_1",
+				"menu_molvis_shape_2",
+				"menu_molvis_shape_3"
+			],
+			"value" : "smokeout_shape_draw_mode"
+		},
+		{
+			"type" : "button",
+			"id" : "molvis_colorpicker_set_smokeout_color",
+			"title" : "menu_molvis_colorpicker_set_smokeout_color_title",
+			"description" : "menu_molvis_colorpicker_set_smokeout_color_desc",
+			"callback" : "callback_molvis_colorpicker_set_smokeout_color"
+		},
+		{
+			"type" : "slider",
+			"id" : "molvis_set_smokeout_color_alpha",
+			"title" : "menu_molvis_set_smokeout_color_alpha_title",
+			"description" : "menu_molvis_set_smokeout_color_alpha_desc",
+			"callback" : "callback_molvis_set_smokeout_color_alpha",
+			"value" : "smokeout_color_alpha",
+			"default_value" : 0.5,
+			"min" : 0,
+			"max" : 1,
+			"step" : 0.1
+		}
+	]
+}

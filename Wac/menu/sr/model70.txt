@@ -1,0 +1,24 @@
+{
+	"menu_id" : "wac_menu_sr_model70",
+	"parent_menu_id" : "wac_menu_sr",
+	"title" : "bm_w_model70",
+	"items" : [
+		{
+			"title" : "bm_wp_model70_ns_suppressor",
+			"id" : "text_bm_wp_model70_ns_suppressor",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_model70_supp",
+			"title" : "",
+			"callback" : "callback_toggle_replace_model70_supp",
+			"items" : [
+				"wac_default_multi",
+				"wac_nomodel_multi"
+			],
+			"value" : "replace_model70_supp",
+			"default_value" : 1
+		}
+	]
+}

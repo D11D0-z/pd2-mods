@@ -1,0 +1,25 @@
+<materials version="3">
+    <material name="bridge" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cro/vehicles/veh_cargo_ship/cargo_ship_bridge_front_color_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cro/vehicles/veh_cargo_ship/cargo_ship_bridge_front_normal_nm"/>
+    </material>
+    <material name="floor" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cro/vehicles/veh_cargo_ship/cargo_ship_floor_diffuse_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cro/vehicles/veh_cargo_ship/cargo_ship_floor_normal_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material name="shell" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cro/vehicles/veh_cargo_ship/cargo_ship_base_diffuse_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cro/vehicles/veh_cargo_ship/cargo_ship_base_normal_nm"/>
+    </material>
+    <material name="parts_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cro/vehicles/veh_cargo_ship/cargo_ship_parts_color_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cro/vehicles/veh_cargo_ship/cargo_ship_parts_normal_nm"/>
+    </material>
+    <material name="moretta01" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_cro/vehicles/veh_cargo_ship/ind_dock_moretta_name_df"/>
+    </material>
+    <material name="mat_mull" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/shadow_mullplan/shadow_mullplan_df"/>
+    </material>
+</materials>

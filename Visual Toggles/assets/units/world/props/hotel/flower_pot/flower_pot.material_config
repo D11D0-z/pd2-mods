@@ -1,0 +1,8 @@
+<materials version="3">
+    <material name="flower_pot" render_template="generic:DIFFUSE_TEXTURE:INSTANCED:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/world/props/hotel/flower_pot/palm_df"/>
+    </material>
+    <material name="leafs" render_template="generic:DIFFUSE_TEXTURE:INSTANCED:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/world/props/hotel/flower_pot/palm_df"/>
+    </material>
+</materials>

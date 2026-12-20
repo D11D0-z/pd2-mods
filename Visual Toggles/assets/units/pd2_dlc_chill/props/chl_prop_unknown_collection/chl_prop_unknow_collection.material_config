@@ -1,0 +1,23 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mtr_device_rings" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_device_rings_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_device_rings_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_device_rings_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_box_des" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/props/des_prop_unknown/des_prop_unknown_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/props/des_prop_unknown/des_prop_unknown_02_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_box_cas" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_unknown/textures/loot_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_unknown/textures/loot_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_velvet" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_velvet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_device/chl_prop_velvet_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_box_tag" version="2">
+        <diffuse_texture file="units/pd2_dlc_tag/props/tag_prop_unknown/tag_prop_unknown_df"/>
+        <bump_normal_texture file="units/pd2_dlc_tag/props/tag_prop_unknown/tag_prop_unknown_nm"/>
+    </material>
+</materials>

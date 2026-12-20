@@ -1,0 +1,76 @@
+<materials version="3">
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="cas">
+        <diffuse_texture file="units/payday2/architecture/lcm_b/lcm_b_ext_01a_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:DOUBLE_SIDED" name="mat_cas_wall_01">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_wall_01_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_wallcornergolden_01">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_wallcornergolden_01_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_carpet_01">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_carpet_01_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_marble1_01">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_marble_01_df"/>
+    </material>
+    <material name="mat_cas_il" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_wall_01_df"/>
+        <self_illumination_texture file="units/payday2/architecture/cas/cas_il_01_il"/>
+        <variable value="sun" type="scalar" name="il_multiplier"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_pokertable_a">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_pokertable_a_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_rake_a">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_rake_a_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_cas_prop_crapstable_a">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_crapstable_a_df"/>
+        <bump_normal_texture file="units/payday2/architecture/cas/cas_prop_crapstable_a_nm"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_roulettetable_a">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_roulettetable_a_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_roulette_a">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_roulette_a_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_blackjacktable_a">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_blackjacktable_a_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_barstool_a">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_barstool_a_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" name="mat_cas_prop_atm_a">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_atm_a_df"/>
+        <self_illumination_texture file="units/payday2/architecture/cas/cas_prop_atm_a_il"/>
+        <variable value="sun" type="scalar" name="il_multiplier"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="mat_cas_prop_slotmachine_a">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_slotmachine_a_df"/>
+        <bump_normal_texture file="units/payday2/architecture/cas/cas_prop_slotmachine_a_nm"/>
+        <self_illumination_texture file="units/payday2/architecture/cas/cas_prop_slotmachine_a_il"/>
+        <variable value="dimlight" type="scalar" name="il_multiplier"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_cas_prop_casinotoken">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_casinotoken_df"/>
+        <bump_normal_texture file="units/payday2/architecture/cas/cas_prop_casinotoken_nm"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_playingcard">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_playingcard_df"/>
+    </material>
+
+
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_stackofcash_a">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_stackofcash_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_dice">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_dice_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_creditcard">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_creditcard_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_cas_prop_coin">
+        <diffuse_texture file="units/payday2/architecture/cas/cas_prop_coin_df"/>
+    </material>
+</materials>

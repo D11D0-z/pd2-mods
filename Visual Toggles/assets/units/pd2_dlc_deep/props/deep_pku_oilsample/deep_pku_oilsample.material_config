@@ -1,0 +1,26 @@
+<materials version="3">
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_deep_pku_oilsample" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/props/deep_pku_oilsample/deep_pku_oilsample_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:NORMALMAP_UV1" name="mat_oilsample" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/props/deep_pku_oilsample/oilsample_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/props/deep_pku_oilsample/oilsample_nm"/>
+        <material_texture file="units/pd2_dlc_deep/props/deep_pku_oilsample/oilsample_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mtr_oilsample_decals" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/props/deep_pku_oilsample/oilsample_decals_df"/>
+        <opacity_texture file="units/pd2_dlc_deep/props/deep_pku_oilsample/oilsample_decals_df"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_outline" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="1.0 0.5 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+        <variable type="scalar" name="contour_distance" value="300"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="deep_int_well_sample_pipe" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/props/deep_int_well_sample_pipe/deep_int_well_sample_pipe_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/props/deep_int_well_sample_pipe/deep_int_well_sample_pipe_nm"/>
+        <material_texture file="units/pd2_dlc_deep/props/deep_int_well_sample_pipe/deep_int_well_sample_pipe_gsma"/>
+    </material>
+</materials>

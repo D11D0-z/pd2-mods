@@ -1,0 +1,82 @@
+<materials version="3">
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_wwh_house_wood_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_df"/>
+        <bump_normal_texture file="units/pd2_dlc_wwh/architecture/ext/wwh_ext_houses/wwh_ext_wood_wall_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_wwh/architecture/ext/wwh_ext_houses/wwh_ext_wood_wall_df"/>
+        <variable type="vector3" name="blend_control" value="0.25 0.69999998807907 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_wwh/architecture/ext/wwh_ext_houses/wwh_ext_wood_wall_nm"/>
+        <material_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_wwh/architecture/ext/wwh_ext_houses/wwh_ext_wood_wall_extra_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR:WORLD_UP_BLEND" name="mat_ext_roof" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_nm"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_warehouse_wall_01_b_df"/>
+        <variable type="vector3" name="blend_control" value="0.25999999046326 0.69999998807907 0"/>
+        <normal_layer0_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_warehouse_wall_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_gsma"/>
+        <diffuse_layer2_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_warehouse_wall_01_b_df"/>
+        <variable type="scalar" name="world_up_blend_bias" value="0.20000000298023"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_building_trims_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_corrugated_metal_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_df"/>
+        <variable type="vector3" name="blend_control" value="0.20000000298023 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_corrugated_metal_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_02_df"/>
+        <variable type="vector3" name="blend_control" value="0.20000000298023 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_02_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_gsma"/>
+    </material>
+    <material name="mat_brick_wall_01_snowy" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_brick_wall_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_brick_wall_01_df"/>
+        <variable value="0.25 0.69999998807907 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_brick_wall_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_brick_wall_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_brick_wall_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_brick_wall_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_brick_wall_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_brick_wall_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_stone_wall_01_snowy" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_df"/>
+        <bump_normal_texture file="units/pd2_dlc_wwh/architecture/ext/wwh_ext_houses/wwh_ext_stone_wall_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_wwh/architecture/ext/wwh_ext_houses/wwh_ext_stone_wall_df"/>
+        <variable type="vector3" name="blend_control" value="0.25 0.69999998807907 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_wwh/architecture/ext/wwh_ext_houses/wwh_ext_stone_wall_nm"/>
+        <material_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_wwh/architecture/ext/wwh_ext_houses/wwh_ext_stone_wall_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_cinderblock_wall_01_snowy" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_01_cinderblock_a_nm"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/ind/ind_ext_01_cinderblock_a_df"/>
+        <variable type="vector3" name="blend_control" value="0.25 0.69999998807907 0"/>
+        <normal_layer0_texture file="units/payday2/architecture/ind/ind_ext_01_cinderblock_a_nm"/>
+        <material_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_wwh/architecture/ext/wwh_ext_houses/wwh_ext_stone_wall_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_wwh_snow" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/terrain/mad_ice_water/mad_snow_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_sand_nm"/>
+        <material_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_sand_wet_gsma"/>
+    </material>	
+	<material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

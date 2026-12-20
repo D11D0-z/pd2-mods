@@ -1,0 +1,8 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_aru_prop_cosy_teapot" version="2">
+        <diffuse_texture file="units/pd2_dlc_aru/props/aru_prop_teapot_cosy/aru_prop_teapot_cosy_df"/>
+        <material_texture file="units/pd2_dlc_aru/props/aru_prop_teapot_cosy/aru_prop_teapot_cosy_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_aru/props/aru_prop_teapot_cosy/aru_prop_teapot_cosy_nm" mip="1"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

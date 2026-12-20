@@ -1,0 +1,8 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:VERTEX_COLOR" name="mat_skyscraper_14" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_09/pent_ext_bdrop_skyscraper_09_df"/>
+        <self_illumination_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_09/pent_ext_bdrop_skyscraper_09_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="2.6240001246333"/>
+    </material>
+</materials>

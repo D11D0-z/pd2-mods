@@ -1,0 +1,107 @@
+<materials version="3">
+    <material render_template="shadow_caster_only" version="2" name="shadow_caster"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" name="mat_ceiling" version="2">
+        <diffuse_texture file="units/payday2/architecture/are/are_ceiling_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_ceiling_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ceiling_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_nm"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_clean_wood_pillar" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_nm"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plastic_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plastic_floor_01_nm"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/int/int_textures/chas_polished_concrete_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.46456694602966 0.44999232888222 0.41719937324524"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_floor_hardwood" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_parquet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_parquet_nm"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_parquet_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_chas_panel" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_wood_panel_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_wood_panel_nm"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_wood_panel_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_marble_green" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_green_marble_03/sah_green_marble_03_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_green_marble_01/sah_green_marble_01_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_green_marble_01/sah_green_marble_01_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_chas_pillar_green" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_pillar_green_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_pillar_green_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_pillar_green_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wall_red" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_nm"/>
+        <variable type="vector3" name="tint_color" value="0.25196850299835 0.054346151649952 0.054346151649952"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wall_white" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_nm"/>
+        <variable type="vector3" name="tint_color" value="0.20873863995075 0.26184967160225 0.31496065855026"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_floorboards" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_nm"/>
+        <variable type="vector3" name="tint_color" value="0.090721026062965 0.10236221551895 0.088713929057121"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_white_plaster" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/int/chas_int_warehouse_building/chas_warehouse_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_nm"/>
+        <variable type="vector3" name="tint_color" value="0.6535432934761 0.65098041296005 0.62791419029236"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wall_lower" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/int/chas_int_warehouse_building/chas_warehouse_wall_v3_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_wall_03_nm"/>
+        <variable type="vector3" name="tint_color" value="0.6535432934761 0.65098041296005 0.62791419029236"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_paint_bluemetal" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_nm"/>
+        <variable type="vector3" name="tint_color" value="0.12558284401894 0.26654317975044 0.6535432934761"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="pedestal" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_nm"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_roofslate_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_roofslate_02/sah_roofslate_02_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_roofslate_02/sah_roofslate_02_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_roofslate_02/sah_roofslate_02_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wallpaper_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_wallpaper_01/sah_wallpaper_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_wallpaper_01/sah_wallpaper_01_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_wallpaper_01/sah_wallpaper_01_gsma" mip="1"/>
+        <variable type="vector3" name="tint_color" value="0.055118083953857 0.015346604399383 0.015346604399383"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_wallpaper_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_wallpaper_01/sah_wallpaper_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_wallpaper_01/sah_wallpaper_01_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_wallpaper_01/sah_wallpaper_01_gsma" mip="1"/>
+        <variable type="vector3" name="tint_color" value="0.055118083953857 0.015346604399383 0.015346604399383"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_painted_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_painted_concrete_walls_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_painted_concrete_walls_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.5"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_painted_concrete_walls_gsma"/>
+    </material>
+</materials>

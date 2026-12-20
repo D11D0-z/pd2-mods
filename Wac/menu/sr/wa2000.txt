@@ -1,0 +1,104 @@
+{
+	"menu_id" : "wac_menu_sr_wa2000",
+	"parent_menu_id" : "wac_menu_sr",
+	"title" : "bm_w_wa2000",
+	"items" : [
+		{
+			"title" : "bm_wp_wa2000_b_long",
+			"id" : "text_bm_wp_wa2000_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_wa2000longb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_wa2000longb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_wa2000_b_suppressed"
+			],
+			"value" : "replace_wa2000longb",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_wa2000_b_suppressed",
+			"id" : "text_bm_wp_wa2000_b_suppressed",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_wa2000suppb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_wa2000suppb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_wa2000_b_long"
+			],
+			"value" : "replace_wa2000suppb",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_wa2000_g_light",
+			"id" : "text_bm_wp_wa2000_g_light",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_wa2000lightgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_wa2000lightgrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_wa2000_g_stealth",
+				"bm_wp_wa2000_g_walnut",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_wa2000lightgrip",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_wa2000_g_stealth",
+			"id" : "text_bm_wp_wa2000_g_stealth",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_wa2000stealthgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_wa2000stealthgrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_wa2000_g_light",
+				"bm_wp_wa2000_g_walnut",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_wa2000stealthgrip",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_wa2000_g_walnut",
+			"id" : "text_bm_wp_wa2000_g_walnut",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_wa2000walnutgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_wa2000walnutgrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_wa2000_g_light",
+				"bm_wp_wa2000_g_stealth",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_wa2000walnutgrip",
+			"default_value" : 1
+		}
+	]
+}

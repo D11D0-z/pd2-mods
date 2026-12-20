@@ -1,0 +1,6 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:INSTANCED:NORMALMAP" name="mat_pipe_end" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/ch_prop_ceiling_pipe_end/chl_prop_ceiling_pipe_end_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/ch_prop_ceiling_pipe_end/chl_prop_ceiling_pipe_end_nm"/>
+    </material>
+</materials>

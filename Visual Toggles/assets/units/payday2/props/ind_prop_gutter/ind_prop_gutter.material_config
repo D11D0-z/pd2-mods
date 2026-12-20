@@ -1,0 +1,6 @@
+<materials version="3">
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_ind_prop_gutter">
+        <diffuse_texture file="units/payday2/props/ind_prop_gutter/ind_prop_gutter_df"/>
+    </material>
+</materials>

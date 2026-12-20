@@ -1,0 +1,16 @@
+<materials version="3">
+	<material name="mat_il" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:INSTANCED" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/props/ind_prop_cardealership_spotlight_ceiling/ind_prop_cardealership_spotlight_ceiling_glow_df" />
+        <variable value="dimlight" type="scalar" name="intensity"/>
+	</material>
+	<material name="mat_il_lod" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:INSTANCED" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/props/ind_prop_cardealership_spotlight_ceiling/ind_prop_cardealership_spotlight_ceiling_glow_df" mip="4" />
+        <variable value="dimlight" type="scalar" name="intensity"/>
+	</material>
+	<material name="mat_lamp" render_template="generic:DIFFUSE_TEXTURE:INSTANCED" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/props/ind_prop_cardealership_spotlight_ceiling/ind_prop_cardealership_spotlight_ceiling_df" />
+	</material>
+	<material name="mat_lamp_lod" render_template="generic:DIFFUSE_TEXTURE:INSTANCED" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/props/ind_prop_cardealership_spotlight_ceiling/ind_prop_cardealership_spotlight_ceiling_df" mip="3" />
+	</material>
+</materials>

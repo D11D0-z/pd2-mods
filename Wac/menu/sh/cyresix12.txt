@@ -1,0 +1,32 @@
+{
+	"menu_id" : "wac_menu_sh_cyresix12",
+	"parent_menu_id" : "wac_menu_sh",
+	"title" : "bm_w_rota",
+	"items" : [
+		{
+			"title" : "bm_wp_rota_b_standard",
+			"id" : "text_bm_wp_rota_b_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_cyresix12shortb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_cyresix12shortb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_cyresix12shortb",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_cyresix12suppb",
+			"title" : "wac_replace_uniquesupp_title",
+			"callback" : "callback_toggle_replace_cyresix12suppb",
+			"value" : "replace_cyresix12suppb",
+			"default_value" : false
+		}
+	]
+}

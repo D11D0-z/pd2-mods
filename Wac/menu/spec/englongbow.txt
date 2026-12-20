@@ -1,0 +1,24 @@
+{
+	"menu_id" : "wac_menu_spec_englongbow",
+	"parent_menu_id" : "wac_menu_spec",
+	"title" : "bm_w_long",
+	"items" : [
+		{
+			"title" : "bm_wp_bow_long_explosion",
+			"id" : "text_bm_wp_bow_long_explosion",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_longbowexplosive",
+			"title" : "",
+			"callback" : "callback_toggle_replace_longbowexplosive",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g18c_m_mag_17rnd"
+			],
+			"value" : "replace_longbowexplosive",
+			"default_value" : 1
+		}
+	]
+}

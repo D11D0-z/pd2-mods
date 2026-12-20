@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_penthouse_chinese_art_dragon_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_penthouse_chinese_art_dragon_wall/pent_prop_penthouse_chinese_art_dragon_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_penthouse_chinese_art_dragon_wall/pent_prop_penthouse_chinese_art_dragon_wall_nm"/>
+        <material_texture file="units/pd2_dlc_pent/props/pent_prop_penthouse_chinese_art_dragon_wall/pent_prop_penthouse_chinese_art_dragon_wall_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_penthouse_chinese_art_dragon_wall_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_penthouse_chinese_art_dragon_wall/pent_prop_penthouse_chinese_art_dragon_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_penthouse_chinese_art_dragon_wall/pent_prop_penthouse_chinese_art_dragon_wall_nm"/>
+        <material_texture file="units/pd2_dlc_pent/props/pent_prop_penthouse_chinese_art_dragon_wall/pent_prop_penthouse_chinese_art_dragon_wall_gsma"/>
+    </material>
+</materials>

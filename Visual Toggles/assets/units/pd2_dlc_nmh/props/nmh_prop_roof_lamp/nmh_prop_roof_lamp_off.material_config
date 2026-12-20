@@ -1,0 +1,13 @@
+<materials version="3" group="roof_lamp">	
+	<material render_template="generic:DIFFUSE_TEXTURE:SKINNED_1WEIGHT" name="roof_lamp" version="2">
+        <diffuse_texture file="units/pd2_dlc_nmh/props/nmh_prop_roof_lamp/nmh_prop_lamp_office_df_df"/>
+    </material>  
+	<material name="lamp_light" render_template="generic:DIFFUSE_TEXTURE:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture file="units/world/props/office/roof_lamp/roof_lamp_df"/>
+    </material>
+	<material name="mat_lamp_glow" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DOUBLE_SIDED:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_long_lamp/gen_prop_long_lamp_glow_df"/>
+        <variable value="dimlight" type="scalar" name="intensity"/>
+        <variable value="1.5" type="scalar" name="falloff_exp"/>
+    </material> 
+</materials>

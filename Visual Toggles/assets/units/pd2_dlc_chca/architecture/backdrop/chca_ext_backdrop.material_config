@@ -1,0 +1,135 @@
+<materials version="3">
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:OPACITY_TEXTURE" name="mat_far_backdrop" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/backdrop/chca_ext_backdrop_far_backdrop_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.73900003510062"/>
+        <opacity_texture file="units/pd2_dlc_chca/architecture/backdrop/chca_ext_backdrop_far_backdrop_op"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_golden_gate" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_wall_01_df"/>
+        <material_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_wall_01_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_sand/architecture/ext/ext_textures/ext_concrete_wall_01_nm"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_skyline" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/backdrop/sand_ext_backdrop_skyline_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.49100002332125"/>
+        <self_illumination_texture file="units/pd2_dlc_sand/architecture/backdrop/sand_ext_backdrop_skyline_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="4.8120002285577"/>
+    </material>
+    <material render_template="water" name="mat_water" version="2">
+        <diffuse_texture file="units/world/water/water_foam_df"/>
+        <variable type="vector3" name="water_settings_c" value="0.10830000042915 5.4512996673584 0"/>
+        <variable type="vector3" name="water_settings_b" value="0 0 0.27399998903275"/>
+        <bump_normal_texture file="units/world/water/water_2_nm"/>
+        <variable type="vector3" name="water_settings_d" value="74 172 0.40900000929832"/>
+        <variable type="vector3" name="water_color_shallow" value="0 0.56692910194397 0.55358964204788"/>
+        <variable type="vector3" name="water_settings" value="1.9500000476837 1.1000000238419 0"/>
+        <reflection_texture file="units/pd2_dlc_chca/cubemaps/chca_cubemap_exterior" type="cubemap"/>
+        <variable type="vector3" name="water_color_deep" value="0.25993517041206 0.27840051054955 0.36220473051071"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:VERTEX_COLOR" name="mat_bridge_wire" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/backdrop/sand_ext_backdrop_bridge_wiring_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.26500001258682"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_buildings" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/backdrop/sand_ext_backdrop_atlas_df"/>
+        <variable type="scalar" name="il_bloom" value="9.999000474927"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <self_illumination_texture file="units/pd2_dlc_sand/architecture/backdrop/sand_ext_backdrop_atlas_il"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ground_city" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/ext/chas_ext_road/chas_ext_road_patched_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/architecture/ext/chas_ext_road/chas_ext_road_patched_nm"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/ext/chas_ext_road/chas_ext_road_patched_gsma"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_TINT" name="mat_glow" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dag_fog_plane/dah_fog_plane_df"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="vector3" name="tint_diffuse0_color" value="0.25196850299835 0.16303844749928 0.11363286525011"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_TINT" name="mat_glow_round" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dag_fog_plane/dah_round_lights_df"/>
+        <variable type="scalar" name="intensity" value="megatron"/>
+        <variable type="vector3" name="tint_diffuse0_color" value="0.33858269453049 0.20846071839333 0.10754980146885"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_TINT" name="mat_glow_round_red" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dag_fog_plane/dah_round_lights_df"/>
+        <variable type="scalar" name="intensity" value="inside of borg queen"/>
+        <variable type="vector3" name="tint_diffuse0_color" value="0.33858269453049 0 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_101parkavenue_01_1" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_101parkavenue_01_1_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_101parkavenue_01_1_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_101parkavenue_01_1_gsma"/>
+        <self_illumination_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_101parkavenue_01_1_il"/>
+        <variable type="scalar" name="il_multiplier" value="megatron"/>
+        <variable type="scalar" name="il_bloom" value="9.999000474927"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" name="mat_giallognolo" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_giallognolo_df"/>
+        <self_illumination_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_giallognolo_il"/>
+        <variable type="scalar" name="il_multiplier" value="megatron"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_besh" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_besh_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_besh_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_besh_gsma"/>
+        <self_illumination_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_besh_il"/>
+        <variable type="scalar" name="il_multiplier" value="megatron"/>
+        <variable type="scalar" name="il_bloom" value="9.999000474927"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="lambert7" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/backdrop/sand_cylinder_building_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_besh_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_besh_gsma"/>
+        <self_illumination_texture file="units/pd2_dlc_sand/architecture/backdrop/sand_cylinder_building_il"/>
+        <variable type="scalar" name="il_multiplier" value="megatron"/>
+        <variable type="scalar" name="il_bloom" value="2.5480001210235"/>
+    </material>
+    <material decal_material="sheet_metal" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DOUBLE_SIDED:VIEW_ANGLE_FALLOFF_OP" name="light_cone" version="2">
+        <diffuse_texture file="units/payday2/props/ind_prop_light_cones/ind_prop_light_cones_docks_df"/>
+        <variable type="scalar" name="falloff_exp" value="37.500099161807"/>
+        <variable type="scalar" name="intensity" value="megatron"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_flare" version="2">
+        <diffuse_texture file="effects/payday2/textures/flares/flare01_df"/>
+        <variable type="scalar" name="intensity" value="inside of borg queen"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_building_advert_realestate" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_building_advert_realestate/dah_prop_building_advert_realestate_df"/>
+        <variable type="scalar" name="intensity" value="megatron"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_oakland_bridge" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/ext/backdrop/chas_ext_backdrop_oakland_bridge_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.4310000204714"/>
+        <self_illumination_texture file="units/pd2_dlc_chas/architecture/ext/backdrop/chas_ext_backdrop_oakland_bridge_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="9.999000474927"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM" name="mat_cars" version="2">
+        <diffuse_texture file="units/payday2/architecture/bri_ext_bridge/bri_ext_backdrop_cars_df"/>
+        <variable type="scalar" name="intensity" value="megatron"/>
+        <variable type="vector3" name="uv0_speed" value="0.050000000745058 0 0"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_far_backdrop_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/backdrop/chca_ext_backdrop_far_backdrop_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.58100002759602"/>
+        <self_illumination_texture file="units/pd2_dlc_chca/architecture/backdrop/chca_ext_backdrop_far_backdrop_il"/>
+        <variable type="scalar" name="il_multiplier" value="searchlight"/>
+        <variable type="scalar" name="il_bloom" value="2.0210000959923"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VEGETATION_BENDING" name="mat_waterlilly" version="2">
+        <diffuse_texture file="units/pd2_dlc_cro/ind_signal_buoy/textures/signal_buoy_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cro/ind_signal_buoy/textures/signal_buoy_nm"/>
+        <variable type="vector3" name="branch_settings" value="0 0.40000000596046 0"/>
+        <variable type="scalar" name="speed" value="1.7999999523163"/>
+        <variable type="vector3" name="detail_settings" value="0 0.30000001192093 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:SIMPLE_TINT" name="mat_chca_emissive" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_emissive_df"/>
+        <self_illumination_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_emissive_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="0.47900002275128"/>
+        <variable type="vector3" name="tint_color" value="0.74803149700165 0.56322377920151 0"/>
+    </material>
+</materials>

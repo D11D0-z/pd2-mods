@@ -1,0 +1,55 @@
+{
+    "ehi_cai_mod_title" : "EHI Codes and Info Standalone",
+    "ehi_cai_mod_desc" : "",
+
+    "ehi_cai_level_restart_required" : "A level restart is required for options to take effect",
+
+    "ehi_cai_language" : "Language",
+    "ehi_cai_language_desc" : "Changes mod language. To take effect, a level restart is required.",
+    "ehi_cai_language_1" : "Autodetect",
+
+    "ehi_cai_color_r" : "R",
+    "ehi_cai_color_g" : "G",
+    "ehi_cai_color_b" : "B",
+    "ehi_cai_color_y" : "Y",
+
+    "ehi_cai_preview" : "Preview (A map restart is required to take effect)\nRed corner indicates where the first tracker is going to appear",
+    "ehi_cai_preview_text" : "Preview",
+
+    "ehi_cai_x_offset" : "X offset",
+    "ehi_cai_y_offset" : "Y offset",
+
+    "ehi_cai_text_scale" : "Text Scale",
+    "ehi_cai_text_scale_desc" : "Sets text scale\nThis feature is useful for players with modded in-game fonts",
+
+    "ehi_cai_scale" : "Scale",
+    "ehi_cai_scale_desc" : "Sets scale of trackers\nThe higher number the bigger trackers are and vice versa",
+
+    "ehi_cai_tracker_alignment" : "Tracker Alignment",
+    "ehi_cai_tracker_alignment_desc" : "Defines how trackers should be aligned",
+    "ehi_cai_tracker_alignment_1" : "Vertical; Top to bottom",
+    "ehi_cai_tracker_alignment_2" : "Vertical; Bottom to Top",
+    "ehi_cai_tracker_alignment_3" : "Horizontal; Left to Right",
+    "ehi_cai_tracker_alignment_4" : "Horizontal; Right to Left",
+
+    "ehi_cai_tracker_vertical_w_anim" : "Panel Width Animation",
+    "ehi_cai_tracker_vertical_w_anim_desc" : "Sets panel animation direction when tracker's width changes",
+    "ehi_cai_tracker_vertical_w_anim_1" : "Left to Right",
+    "ehi_cai_tracker_vertical_w_anim_2" : "Right to Left",
+
+    "ehi_cai_show_tracker_bg" : "Show Tracker Background",
+    "ehi_cai_show_tracker_bg_desc" : "Shows tracker background\nWhen disabled, the background is hidden and animation is not visible",
+
+    "ehi_cai_show_tracker_corners" : "Show Tracker Corners",
+    "ehi_cai_show_tracker_corners_desc" : "Shows white corners in tracker",
+
+    "ehi_cai_show_icon_position" : "Icons Position",
+    "ehi_cai_show_icon_position_desc" : "Sets Icons Position in the Tracker",
+    "ehi_cai_show_icon_position_1" : "Left",
+    "ehi_cai_show_icon_position_2" : "Right",
+
+    "ehi_cai_show_trackers" : "Show Trackers",
+
+    "ehi_cai_show_waypoints" : "Show Waypoints",
+    "ehi_cai_show_waypoints_desc" : "Show waypoints in the game world"
+}

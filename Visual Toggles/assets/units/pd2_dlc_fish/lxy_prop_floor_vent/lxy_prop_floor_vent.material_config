@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_floor_vent" version="2">
+        <diffuse_texture file="units/pd2_dlc_fish/lxy_prop_floor_vent/lxy_prop_floor_vent_df"/>
+        <bump_normal_texture file="units/pd2_dlc_fish/lxy_prop_floor_vent/lxy_prop_floor_vent_nm"/>
+        <material_texture file="units/pd2_dlc_fish/lxy_prop_floor_vent/lxy_prop_floor_vent_gsma"/>
+    </material>
+</materials>

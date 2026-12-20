@@ -1,0 +1,16 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-dynamicsuspicionindicators", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-dynamicsuspicionindicators.json" } } ],
+	"name" : "Dynamic Suspicion Indicators",
+	"description" : "Dynamic suspicion indicators for stealth.",
+	"author" : "",
+	"contact": "",
+	"version" : "2.0.1",
+	"blt_version" : 2,
+	"priority" : 0,
+	"hooks" : [
+		{ "hook_id" : "lib/managers/menumanager", "script_path" : "menu.lua" }
+	],
+	"persist_scripts" : [
+		{ "global" : "DynamicSuspicionIndicators_Inited", "script_path" : "Core.lua" }
+	]
+}

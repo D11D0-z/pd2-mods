@@ -1,0 +1,48 @@
+<materials version="3">
+    <material render_template="generic" name="lambert1" version="2"/>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_grass_soil_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/tilling_textures/grass_lawn/vit_grass_lawn_blend_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/tilling_textures/grass_lawn/vit_grass_lawn_blend_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_vit/architecture/tilling_textures/grass_lawn/vit_grass_lawn_df"/>
+        <variable type="vector3" name="blend_control" value="0.12999999523163 0.30000001192093 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_vit/architecture/tilling_textures/grass_lawn/vit_grass_lawn_nm"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/tilling_textures/grass_lawn/vit_grass_lawn_blend_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_vit/architecture/tilling_textures/grass_lawn/vit_grass_lawn_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/textures/vit_env_concrete_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_grass" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_grass/sah_ext_lawn_grass_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_grass/sah_ext_lawn_grass_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_grass/sah_ext_lawn_grass_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ext_west_wing" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/vit_ext/vit_ext_west_wing/vit_ext_west_wing_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/vit_ext/vit_ext_west_wing/vit_ext_west_wing_nm"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/vit_ext/vit_ext_west_wing/vit_ext_west_wing_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_steel" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_df"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" name="mat_chainlink" version="2">
+        <diffuse_texture file="units/world/props/shared_textures/fence_tile_df"/>
+        <bump_normal_texture file="units/world/props/shared_textures/fence_tile_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.39400002360344"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_brushed_metal_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_limestone_ext_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/tilling_textures/limestone_ext_floor/vit_limestone_ext_floor_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/tilling_textures/limestone_ext_floor/vit_limestone_ext_floor_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/tilling_textures/limestone_ext_floor/vit_limestone_ext_floor_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_ext_asphalt" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_road_and_path_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_road_and_path_nm"/>
+        <variable type="vector3" name="tint_color" value="0.32675620913506 0.37245637178421 0.58267712593079"/>
+    </material>
+</materials>

@@ -1,0 +1,100 @@
+<materials version="3">
+	<material name="mat_temp" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_test_df" />
+		<bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_test_nm" />
+	</material>
+	<material name="mat_barn_planks_floor_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_floor_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_floor_01_nm" />
+	</material>
+	<material name="mat_barn_planks_floor_01_b" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_floor_01_b_df" />
+		<bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_floor_01_nm" />
+	</material>
+	<material name="mat_barn_pillar_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_pillar_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_pillar_01_nm" />
+	</material>
+	<material name="mat_barn_pillar_01_b" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_pillar_01_b_df" />
+		<bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_pillar_01_nm" />
+	</material>
+	<material name="mat_barn_planks_painted" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_painted_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_floor_01_nm" />
+	</material>
+	<material name="mat_warehouse_wood_wall" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_warehouse_wood_wall_df" />
+		<bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_warehouse_wood_wall_nm" />
+		<material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_warehouse_wood_wall_gsma" />
+	</material>
+	<material name="mat_corrugated_metal_roof" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_corrugated_metal_roof_df" />
+		<bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_corrugated_metal_roof_nm" />
+		<material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_corrugated_metal_roof_gsma" />
+	</material>
+	<material name="mat_ranc_currogated_metal" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roofing_metal_plates_df" />
+		<bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roofing_metal_plates_nm" />
+		<material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roofing_metal_plates_gsma" />
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+	<material name="mat_workshop_concrete" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_pent/architecture/ext/ext_textures/pent_concrete_wall_df" />
+		<bump_normal_texture file="units/pd2_dlc_pent/architecture/ext/ext_textures/pent_ext_watertank_plastic_nm" />
+		<material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_painted_metal_gsma" />
+	</material>
+	<material name="mat_white_wood" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_painted_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_floor_01_nm" />
+		<material_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_wood_planks_gsma" />
+	</material>
+	<material name="mat_stonewall" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_ext_stone_wall_irregular_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_ext_stone_wall_irregular_01_nm" />
+		<material_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_ext_stone_wall_irregular_01_gsma" />
+	</material>
+	<material name="mat_roof_tiles_barn" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_roof_tiles_barn_df" />
+		<bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_roof_tiles_barn_nm" />
+		<material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_roof_tiles_barn_gsma" />
+	</material>
+	<material name="mat_gov_d_int_wall_brick_a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_d_int_wall_brick_a_df" />
+		<bump_normal_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_d_int_wall_brick_a_nm" />
+	</material>
+	<material name="mat_glass_b1" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2">
+		<opacity_texture file="units/payday2/architecture/lux/lux_ext_glass_01_op" />
+		<diffuse_texture file="units/payday2/architecture/lux/lux_ext_glass_01_df" />
+		<reflection_texture global_texture="current_global_texture" type="cube" />
+		<variable name="fresnel_settings" type="vector3" value="0.78999996185303 0.56999999284744 0.81000000238419" />
+	</material>
+	<material name="mat_glass_b" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2">
+		<opacity_texture file="units/payday2/architecture/lux/lux_ext_glass_01_op" />
+		<diffuse_texture file="units/payday2/architecture/lux/lux_ext_glass_01_df" />
+		<reflection_texture global_texture="current_global_texture" type="cube" />
+		<variable name="fresnel_settings" type="vector3" value="0.78999996185303 0.56999999284744 0.81000000238419" />
+	</material>
+	<material name="mat_int_concrete_floor" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_int_garage_floor_df" />
+		<bump_normal_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_int_garage_floor_nm" />
+		<material_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_int_garage_floor_gsma" />
+	</material>
+	<material name="mat_fence" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+		<diffuse_texture file="units/world/props/shared_textures/fence_tile_df" />
+		<bump_normal_texture file="units/world/props/shared_textures/fence_tile_nm" />
+		<variable name="alpha_ref" type="scalar" value="0.20000000949949" />
+	</material>
+	<material name="mat_ranc_d_int_wall_brick_a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/ext_textures/ranc_d_int_wall_brick_a_df" />
+		<bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/ext_textures/ranc_d_int_wall_brick_a_nm" />
+	</material>
+	<material name="mat_black_roll_roof" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_black_roll_roof_df" />
+	</material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE" name="mat_road_02_decal" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/ext_textures/ranc_ext_dirt_road_02_df"/>
+        <opacity_texture file="units/pd2_dlc_ranc/architecture/ext/ext_textures/ranc_ext_dirt_road_02_decal_op"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/ext_textures/ranc_ext_dirt_road_02_nm"/>
+    </material>
+</materials>

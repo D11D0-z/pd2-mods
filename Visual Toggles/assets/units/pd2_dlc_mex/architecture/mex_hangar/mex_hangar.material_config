@@ -1,0 +1,95 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="concretefloor" version="2">
+        <diffuse_texture file="units/payday2/architecture/air_hangar_segment/air_conc01_a_df"/>
+        <bump_normal_texture file="units/payday2/architecture/air_hangar_segment/air_conc01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_air_beams01" version="2">
+        <diffuse_texture file="units/payday2/architecture/air_hangar_segment/air_beams01_b_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/air_hangar_segment/air_beams01_a_df"/>
+        <diffuse_layer1_texture file="units/payday2/architecture/air_hangar_segment/air_beams01_mask_df"/>
+        <bump_normal_texture file="units/payday2/architecture/air_hangar_segment/air_beams01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_air_conc01" version="2">
+        <diffuse_texture file="units/payday2/architecture/air_hangar_segment/air_conc01_b_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/air_hangar_segment/air_conc01_a_df"/>
+        <diffuse_layer1_texture file="units/payday2/architecture/air_hangar_segment/air_conc01_mask_df"/>
+        <bump_normal_texture file="units/payday2/architecture/air_hangar_segment/air_conc01_nm"/>
+        <variable type="vector3" name="environment_settings" value="1 0 2"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_air_corr01" version="2">
+        <diffuse_texture file="units/payday2/architecture/air_hangar_segment/air_corr02_b_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/air_hangar_segment/air_corr02_a_df"/>
+        <diffuse_layer1_texture file="units/payday2/architecture/air_hangar_segment/air_corr02_mask_df"/>
+        <bump_normal_texture file="units/payday2/architecture/air_hangar_segment/air_corr02_nm"/>
+        <variable type="vector3" name="environment_settings" value="1 0 2"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_air_grassdirt01" version="2">
+        <diffuse_texture file="units/payday2/architecture/air_hangar_segment/air_grassdirt01_b_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/air_hangar_segment/air_grassdirt01_a_df"/>
+        <diffuse_layer1_texture file="units/payday2/architecture/air_hangar_segment/air_grassdirt01_mask_df"/>
+        <bump_normal_texture file="units/payday2/architecture/air_hangar_segment/air_grassdirt01_a_nm"/>
+        <normal_layer0_texture file="units/payday2/architecture/air_hangar_segment/air_grassdirt01_b_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2" name="mat_air_hangar_doors">
+        <diffuse_texture file="units/payday2/architecture/air_hangar_segment/air_hangar_doors_df"/>
+        <bump_normal_texture file="units/payday2/architecture/air_hangar_segment/air_hangar_doors_nm"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_air_hangar_doors_glass" version="2">
+        <diffuse_texture file="units/payday2/architecture/air_hangar_segment/air_hangar_doors_df"/>
+        <bump_normal_texture file="units/payday2/architecture/air_hangar_segment/air_hangar_doors_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_air_corr02" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_df"/>
+        <variable type="vector3" name="blend_control" value="0.20000000298023 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_brick_wall_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_brick_wall_01_dirty_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_brick_wall_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_brick_wall_01_df"/>
+        <variable type="vector3" name="blend_control" value="0.12999999523163 0.20000000298023 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_brick_wall_01_nm"/>
+        <material_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_brick_wall_01_dirty_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_brick_wall_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_corrugated_metal_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_df"/>
+        <variable type="vector3" name="blend_control" value="0.20000000298023 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_rust_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_metal_corrugated_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_warehouse_trim_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_generic_dust_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_df"/>
+        <variable type="vector3" name="blend_control" value="0.66999995708466 0.20000000298023 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_nm"/>
+        <material_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_generic_dust_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_concrete_floor_soil_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_nm" mip="1"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/architecture/int_textures/mex_int_concrete_floor_df" mip="1"/>
+        <variable type="vector3" name="blend_control" value="0.79999995231628 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/architecture/int_textures/mex_int_concrete_floor_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_gsma" mip="2"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/architecture/int_textures/mex_int_concrete_floor_gsma" mip="2"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP:VEGETATION_BENDING" name="mat_plastic_sheets" version="2">
+        <diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_plastic_03_df"/>
+        <bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_plastic_03_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.035000000149012"/>
+        <variable type="scalar" name="speed" value="0.3"/>
+        <variable type="vector3" name="detail_settings" value="25.194000244141 0.38800001144409 0"/>
+        <variable type="vector3" name="branch_settings" value="0 0.050000000745058 0"/>
+    </material>
+</materials>

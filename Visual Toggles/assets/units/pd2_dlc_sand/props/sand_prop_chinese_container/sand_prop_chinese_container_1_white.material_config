@@ -1,0 +1,45 @@
+<materials version="3" group="gen_prop_container_murky">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mrt_container" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_container_a/gen_prop_container_a_df"/>
+        <bump_normal_texture file="units/payday2/props/gen_prop_container_a/gen_prop_container_a_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mrt_container_lod" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_container_a/gen_prop_container_a_df" mip="4"/>
+        <bump_normal_texture file="units/payday2/props/gen_prop_container_a/gen_prop_container_a_nm" mip="4"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mrt_container_skin" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_container_a/gen_prop_container_a_df"/>
+        <bump_normal_texture file="units/payday2/props/gen_prop_container_a/gen_prop_container_a_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mrt_container_skin_lod" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_container_a/gen_prop_container_a_df" mip="4"/>
+        <bump_normal_texture file="units/payday2/props/gen_prop_container_a/gen_prop_container_a_nm" mip="4"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+    <material render_template="shadow_caster_only" name="shadow_caster_skin" version="2"/>
+    <material render_template="decal:DIFFUSE_TEXTURE" version="2" name="mtr_murky_logo">
+        <diffuse_texture file="units/payday2/props/gen_prop_container_murky/murkywater_container_logos_df"/>
+    </material>
+    <material render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="hud_brackets" version="2">
+        <diffuse_texture file="units/gui/gui_brackets_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="scalar" name="falloff_exp" value="1"/>
+    </material>
+    <material render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="mtr_cutter" version="2">
+        <diffuse_texture file="units/gui/cutter_indicator_df"/>
+        <variable type="scalar" name="intensity" value="identity"/>
+        <variable type="scalar" name="falloff_exp" value="2"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_contour" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="0 1 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+    <material decal_material="plaster" render_template="decal:DIFFUSE_TEXTURE" name="mtr_numbers" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/props/sand_prop_chinese_container/numbers_white_dcd"/>
+    </material>
+    <material decal_material="plaster" render_template="decal:DIFFUSE_TEXTURE" name="mtr_logos" version="2">
+        <diffuse_texture file="units/pd2_dlc_sand/props/sand_prop_chinese_container/logos_white_dcd"/>
+    </material>
+</materials>

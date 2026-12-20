@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_electric_door" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_electric_door/sah_prop_electric_door_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_prop_electric_door/sah_prop_electric_door_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/props/sah_prop_electric_door/sah_prop_electric_door_gsma" mip="2"/>
+    </material>
+</materials>

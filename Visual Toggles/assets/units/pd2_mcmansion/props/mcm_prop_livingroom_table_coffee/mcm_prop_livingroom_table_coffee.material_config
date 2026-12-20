@@ -1,0 +1,10 @@
+<materials version="3">
+    <material name="mat_table_coffee" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_mcmansion/props/mcm_prop_livingroom_table_coffee/mcm_prop_livingroom_table_coffee_df"/>
+        <bump_normal_texture file="units/pd2_mcmansion/props/mcm_prop_livingroom_table_coffee/mcm_prop_livingroom_table_coffee_nm"/>
+    </material>
+    <material name="mat_table_coffee_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_mcmansion/props/mcm_prop_livingroom_table_coffee/mcm_prop_livingroom_table_coffee_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_mcmansion/props/mcm_prop_livingroom_table_coffee/mcm_prop_livingroom_table_coffee_nm" mip="4"/>
+    </material>
+</materials>

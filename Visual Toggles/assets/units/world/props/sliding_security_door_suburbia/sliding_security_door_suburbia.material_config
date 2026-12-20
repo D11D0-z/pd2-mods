@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="door" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE" version="2">
+        <diffuse_texture file="units/world/props/sliding_security_door_suburbia/sliding_security_door_suburbia_df"/>
+        <variable value="0.5110000371933" type="scalar" name="glossiness_control"/>
+    </material>
+</materials>

@@ -1,0 +1,13 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-big-bank-right-computer-waypoint", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-big-bank-right-computer-waypoint.json" } } ],
+	"name": "Big Bank Right Computer Waypoint",
+	"description": "In Big Bank, it shows a waypoint to the correct computer after hacking the server. Works offline, as host and as client.",
+	"author": "",
+	"contact": "",
+	"version": "1.2",
+	"blt_version": 2,
+	"hooks": [
+		{ "hook_id": "lib/managers/hudmanager", "script_path": "bbrcw.lua" },
+		{ "hook_id": "lib/managers/missionmanager", "script_path": "bbrcw.lua" }
+	]
+}

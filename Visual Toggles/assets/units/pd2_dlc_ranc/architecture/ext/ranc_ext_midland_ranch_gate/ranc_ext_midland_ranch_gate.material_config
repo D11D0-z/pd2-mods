@@ -1,0 +1,23 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_texas_ranch_gate" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_midland_ranch_gate/ranc_ext_midland_ranch_gate_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_midland_ranch_gate/ranc_ext_midland_ranch_gate_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_midland_ranch_gate/ranc_ext_midland_ranch_gate_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_texas_ranch_gate_brick" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_ext_stone_wall_irregular_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_ext_stone_wall_irregular_01_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_ext_stone_wall_irregular_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_texas_ranch_gate_brick_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_ext_stone_wall_irregular_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_ext_stone_wall_irregular_01_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_ext_stone_wall_irregular_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_texas_ranch_gate_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_midland_ranch_gate/ranc_ext_midland_ranch_gate_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_midland_ranch_gate/ranc_ext_midland_ranch_gate_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_midland_ranch_gate/ranc_ext_midland_ranch_gate_gsma"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="safetybox" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_2WEIGHTS" version="2">
+        <diffuse_texture file="units/world/props/bank/safety_box/safety_box_df"/>
+        <bump_normal_texture file="units/world/props/bank/safety_box/safety_box_nm"/>
+    </material>
+</materials>

@@ -1,0 +1,11 @@
+<materials version="3">
+    <material name="mat_glass" render_template="generic" version="2"/>
+    <material name="mat_store2_sign" render_template="generic:DIFFUSE_TEXTURE:GLOBAL_ENVIRONMENT_MAPPING" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_store2_sign_df"/>
+    </material>
+    <material name="mat_store2_sign_il" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_store2_sign_df"/>
+        <self_illumination_texture file="units/pd2_dlc_peta/architecture/pta_1/pta_city_store2/pta_store2_sign_df"/>
+        <variable value="none" type="scalar" name="il_multiplier"/>
+    </material>
+</materials>

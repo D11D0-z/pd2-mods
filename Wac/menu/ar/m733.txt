@@ -1,0 +1,152 @@
+{
+	"menu_id" : "wac_menu_ar_m733",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_amcar",
+	"items" : [
+		{
+			"title" : "wac_replace_stndfg_title",
+			"id" : "text_wac_replace_stndfg_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m733fg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m733fg",
+			"items" : [
+				"wac_default_multi",
+				"bm_w_m4"
+			],
+			"value" : "replace_m733fg",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "wac_replace_usestndgrip_title",
+			"id" : "text_wac_replace_usestndgrip_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m733grip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m733grip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_g_ergo",
+				"bm_wp_upg_m4_g_hgrip",
+				"bm_wp_upg_m4_g_mgrip",
+				"bm_w_tecci"
+			],
+			"value" : "replace_m733grip",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "wac_replace_usestnd_title",
+			"id" : "text_wac_replace_usestnd_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m733stock",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m733stock",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard",
+				"bm_wp_upg_m4_s_crane",
+				"bm_wp_m4_uupg_s_fold",
+				"bm_w_m16",
+				"bm_w_tecci",
+				"bm_w_contraband",
+				"bm_wp_tti_s_vltor"
+			],
+			"value" : "replace_m733stock",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_menu_lower_reciever",
+			"id" : "text_bm_menu_lower_reciever",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m733lower",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m733lower",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_ass_m4_lower_reciever_core"
+			],
+			"value" : "replace_m733lower",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_menu_upper_reciever",
+			"id" : "text_bm_menu_upper_reciever",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m733upper",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m733upper",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_upper_reciever_edge",
+				"bm_wp_upg_ass_m4_upper_reciever_ballos",
+				"bm_wp_upg_ass_m4_upper_reciever_core"
+			],
+			"value" : "replace_m733upper",
+			"default_value" : 1
+		},
+		{
+			"title" : "wac_replace_ar15bolt_title",
+			"id" : "text_wac_replace_ar15bolt_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m733bolt",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m733bolt",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_upper_reciever_edge",
+				"bm_wp_upg_ass_m4_upper_reciever_ballos",
+				"bm_wp_upg_ass_m4_upper_reciever_core"
+			],
+			"value" : "replace_m733bolt",
+			"default_value" : 1
+		},
+		{
+			"title" : "wac_replace_ar15handle_title",
+			"id" : "text_wac_replace_ar15handle_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m733handle",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m733handle",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_ass_m4_upper_reciever_ballos",
+				"bm_wp_upg_ass_m4_upper_reciever_core"
+			],
+			"value" : "replace_m733handle",
+			"default_value" : 1
+		}
+	]
+}

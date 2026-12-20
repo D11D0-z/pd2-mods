@@ -1,0 +1,25 @@
+<materials version="3">
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" decal_material="no_decal" name="mat_tree_pot">
+        <diffuse_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_concrete_ground_01_df"/>
+        <material_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_concrete_ground_01_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_concrete_ground_01_nm"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" decal_material="no_decal" name="mat_tree_pot_lod">
+        <diffuse_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_concrete_ground_01_df"/>
+        <material_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_concrete_ground_01_gsma" mip="3"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_concrete_ground_01_nm" mip="3"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_tree_soil" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_gravel/sah_gravel_df"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_gravel/sah_gravel_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_gravel/sah_gravel_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_tree_soil_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_gravel/sah_gravel_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_gravel/sah_gravel_nm"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_gravel/sah_gravel_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mullplan" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_mullplan/ch_int_mullplan_df"/>
+    </material>
+</materials>

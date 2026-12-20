@@ -1,0 +1,11 @@
+<materials version="3" group="air_prop_lounge_ceramiclamp">
+    <material name="mat_ceramiclamp" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_lounge_ceramiclamp/air_prop_lounge_ceramiclamp_df"/>
+    </material>
+    <material name="mat_ceramiclamp_light" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_lounge_ceramiclamp/air_prop_lounge_ceramiclamp_df"/>
+        <self_illumination_texture file="units/payday2/props/air_prop_lounge_ceramiclamp/air_prop_lounge_ceramiclamp_il"/>
+        <variable value="identity" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

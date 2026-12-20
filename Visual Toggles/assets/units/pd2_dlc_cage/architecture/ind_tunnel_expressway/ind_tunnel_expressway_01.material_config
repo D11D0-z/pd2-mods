@@ -1,0 +1,50 @@
+<materials version="3">
+	<material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+	<material name="mat_tunnel_tiles" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_expressway_df"/>
+		<bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_expressway_nm"/>
+	</material>
+	<material name="mat_tunnel_tiles_blend" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_expressway_grunge_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_expressway_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_expressway_mask_df"/>
+		<bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_expressway_nm"/>
+		<normal_layer0_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_expressway_nm"/>
+	</material>
+	<material name="mat_concrete_a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_concrete_a_df"/>
+		<bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_concrete_a_nm"/>
+	</material>
+	<material name="mat_concrete_b" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_concrete_b_df"/>
+		<bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_concrete_b_nm"/>
+	</material>
+	<material name="mat_concrete_broken" version="2" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_concrete_broken_df"/>
+		<bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_concrete_broken_nm"/>
+		<variable value="0.10600000619888" type="scalar" name="alpha_ref"/>
+	</material>
+	<material name="mat_door" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP">
+		<bump_normal_texture file="units/payday2/props/gen_prop_door_metal/gen_prop_door_metal_nm"/>
+		<diffuse_texture file="units/payday2/props/gen_prop_door_metal/gen_prop_door_metal_df"/>
+	</material>
+	<material name="mat_str_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/str/str_01_df"/>
+		<bump_normal_texture file="units/payday2/architecture/str/str_01_nm"/>
+	</material>
+	<material name="mat_metal_props" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_expressway_props_df"/>
+		<bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_tunnel_expressway/ind_tunnel_expressway_props_nm"/>
+	</material>
+	<material name="mat_motel_ground" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_ground_b_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_ground_a_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_pavement_mask_df"/>
+		<bump_normal_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_ground_b_nm"/>
+		<normal_layer0_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_ground_a_nm"/>
+	</material>
+	<material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_rebar">
+		<diffuse_texture file="units/pd2_dlc1/architecture/res_int_motel/res_int_motel_rebar_df"/>
+		<bump_normal_texture file="units/pd2_dlc1/architecture/res_int_motel/res_int_motel_rebar_nm"/>
+	</material>
+</materials>

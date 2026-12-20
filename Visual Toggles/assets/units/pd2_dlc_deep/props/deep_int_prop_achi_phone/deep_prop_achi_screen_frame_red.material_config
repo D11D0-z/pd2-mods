@@ -1,0 +1,10 @@
+<materials version="3" group="deep_achi_screen">
+    <material render_template="generic:DIFFUSE_TEXTURE:SIMPLE_TINT" name="mat_tv" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="tint_color" value="108 0 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_tv_hanging" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/props/are_prop_hallway_tv_hanging/are_prop_hallway_tv_hanging_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/props/are_prop_hallway_tv_hanging/are_prop_hallway_tv_hanging_nm"/>
+    </material>
+</materials>

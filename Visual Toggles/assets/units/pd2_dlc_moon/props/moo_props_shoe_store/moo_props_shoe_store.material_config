@@ -1,0 +1,24 @@
+<materials version="3">
+    <material name="mat_store" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/architecture/com_int_mall_store/com_int_mall_store_df"/>
+        <bump_normal_texture file="units/payday2/architecture/com_int_mall_store/com_int_mall_store_nm"/>
+    </material>
+    <material name="mat_store_light" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/payday2/architecture/com_int_mall_store/com_int_mall_store_lights_df"/>
+        <self_illumination_texture file="units/payday2/architecture/com_int_mall_store/com_int_mall_store_lights_il"/>
+        <variable value="reddot" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mat_shoe_store" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_store_shoe/com_prop_store_shoe_set_df"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_store_shoe/com_prop_store_shoe_set_nm"/>
+    </material>
+    <material name="mat_shoe_store_il" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_store_shoe/com_prop_store_shoe_set_df"/>
+        <variable value="match" type="scalar" name="il_multiplier"/>
+        <self_illumination_texture file="units/payday2/props/com_prop_store_shoe/com_prop_store_shoe_set_df"/>
+    </material>
+    <material version="2" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_addplan">
+        <diffuse_texture file="units/payday2/textures/glow_gradient_df"/>
+        <variable value="neonsign" type="scalar" name="intensity"/>
+    </material>
+</materials>

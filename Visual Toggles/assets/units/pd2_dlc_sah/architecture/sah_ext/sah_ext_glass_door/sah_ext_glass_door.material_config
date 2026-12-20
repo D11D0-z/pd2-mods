@@ -1,0 +1,23 @@
+<materials version="3">
+    <material name="mat_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" decal_material="glass_breakable" version="2">
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.59999996423721"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_small_op" mip="1"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_dark_df" mip="1"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_glass_door" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_glass_door/sah_ext_glass_door_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_glass_door/sah_ext_glass_door_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_glass_door/sah_ext_glass_door_gsma" mip="2"/>
+    </material>    
+	<material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" decal_material="glass_breakable" version="2" name="mat_glass_shattered">
+        <variable value="0 1 0.59999996423721" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/glass/glass_shattered_op" mip="1"/>
+        <diffuse_texture file="units/payday2/glass/glass_shattered_dark_df" mip="1"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+        <material render_template="generic:DIFFUSE_TEXTURE" name="gensec" version="2">
+        <diffuse_texture file="units/pd2_indiana/props/mus_prop_exhibit_display_set/mus_prop_exhibit_display_sign_df"/>
+    </material>
+	<material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

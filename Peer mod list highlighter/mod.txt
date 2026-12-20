@@ -1,0 +1,14 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-peer-mod-list-highlighter", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-peer-mod-list-highlighter.json" } } ],
+	"name" : "Peer mod list highlighter",
+	"description" : "Will highlight mods of your choosing in any peer's mod list or on Crime.net lobby screen. Go to lua/base.lua to add mods manualy",
+	"author" : "",
+	"contact" : "",
+	"version" : "3.7.31",
+	"hooks" : [
+		{ "hook_id" : "lib/managers/menumanagerpd2", "script_path" : "lua/menumanagerpd2.lua" },
+		{ "hook_id" : "lib/managers/menu/crimenetcontractgui", "script_path" : "lua/crimenetcontractgui.lua" },
+		{ "hook_id": "lib/managers/menumanager", "script_path": "menus/PMLHmenu.lua"},
+		{ "hook_id": "lib/managers/menumanagerdialogs", "script_path": "lua/menumanagerdialogs.lua"}
+	],
+}

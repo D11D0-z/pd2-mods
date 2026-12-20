@@ -1,0 +1,11 @@
+<materials version="3">
+    <material name="mat_computer" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_lab_computer/gen_prop_lab_computer_df"/>
+    </material>
+    <material name="mat_computer_screen" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_lab_computer/gen_prop_lab_computer_monitor_df"/>
+        <self_illumination_texture file="units/payday2/props/gen_prop_lab_computer/gen_prop_lab_computer_monitor_df"/>
+        <variable value="streetlight" type="scalar" name="il_multiplier"/>
+    </material>
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+</materials>

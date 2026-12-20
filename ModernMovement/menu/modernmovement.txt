@@ -1,0 +1,208 @@
+{
+  "menu_id": "modernmovement_menu",
+  "parent_menu_id": "blt_options",
+  "title": "pd3ms_title",
+  "description": "pd3ms_desc",
+  "back_callback": "modernmovement_save",
+  "items": [
+    {
+      "type": "button",
+      "id": "section_sliding",
+      "title": "pd3ms_section_sliding",
+      "description": "pd3ms_section_sliding_desc",
+      "callback": "modernmovement_cb_donothing"
+    },
+    {
+      "type": "multiple_choice",
+      "id": "slidestealth",
+      "title": "pd3ms_slidestealth",
+      "description": "pd3ms_slidestealth_desc",
+      "callback": "modernmovement_cb_slidestealth",
+      "items": [
+        "pd3ms_slidestealth_1",
+        "pd3ms_slidestealth_2",
+        "pd3ms_slidestealth_3"
+      ],
+      "value": "slidestealth",
+      "default_value": 2
+    },
+    {
+      "type": "multiple_choice",
+      "id": "slideloud",
+      "title": "pd3ms_slideloud",
+      "description": "pd3ms_slideloud_desc",
+      "callback": "modernmovement_cb_slideloud",
+      "items": [
+        "pd3ms_slideloud_1",
+        "pd3ms_slideloud_2",
+        "pd3ms_slideloud_3"
+      ],
+      "value": "slideloud",
+      "default_value": 3
+    },
+    {
+      "type": "multiple_choice",
+      "id": "slidebutton",
+      "title": "pd3ms_slidebutton",
+      "description": "pd3ms_slidebutton_desc",
+      "callback": "modernmovement_cb_slidebutton",
+      "items": [
+        "pd3ms_slidebutton_1",
+        "pd3ms_slidebutton_2",
+        "pd3ms_slidebutton_3"
+      ],
+      "value": "slidebutton",
+      "default_value": 1
+    },
+    {
+      "type": "toggle",
+      "id": "slidekeystand",
+      "title": "pd3ms_slidekeystand",
+      "description": "pd3ms_slidekeystand_desc",
+      "callback": "modernmovement_cb_slidekeystand",
+      "value": "slidekeystand",
+      "default_value": true
+    },
+    {
+      "type": "button",
+      "id": "section_crouch_sprint",
+      "title": "pd3ms_section_crouch_sprint",
+      "description": "pd3ms_section_crouch_sprint_desc",
+      "callback": "modernmovement_cb_donothing"
+    },
+    {
+      "type": "toggle",
+      "id": "crouchsprinting",
+      "title": "pd3ms_crouchsprinting",
+      "description": "pd3ms_crouchsprinting_desc",
+      "callback": "modernmovement_cb_crouchsprinting",
+      "value": "crouchsprinting",
+      "default_value": false
+    },
+    {
+      "type": "button",
+      "id": "section_input",
+      "title": "pd3ms_section_input",
+      "description": "pd3ms_section_input_desc",
+      "callback": "modernmovement_cb_donothing"
+    },
+    {
+      "type": "toggle",
+      "id": "nullmovement",
+      "title": "pd3ms_nullmovement",
+      "description": "pd3ms_nullmovement_desc",
+      "callback": "modernmovement_cb_nullmovement",
+      "value": "nullmovement",
+      "default_value": false
+    },
+    {
+      "type": "button",
+      "id": "section_airstrafe",
+      "title": "pd3ms_section_airstrafe",
+      "description": "pd3ms_section_airstrafe_desc",
+      "callback": "modernmovement_cb_donothing"
+    },
+    {
+      "type": "toggle",
+      "id": "airstrafe",
+      "title": "pd3ms_airstrafe",
+      "description": "pd3ms_airstrafe_desc",
+      "callback": "modernmovement_cb_airstrafe",
+      "value": "airstrafe",
+      "default_value": true
+    },
+    {
+      "type": "slider",
+      "id": "airaccel",
+      "title": "pd3ms_airaccel",
+      "description": "pd3ms_airaccel_desc",
+      "callback": "modernmovement_cb_airaccel",
+      "value": "airaccel",
+      "default_value": 10,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "type": "button",
+      "id": "section_mantling",
+      "title": "pd3ms_section_mantling",
+      "description": "pd3ms_section_mantling_desc",
+      "callback": "modernmovement_cb_donothing"
+    },
+    {
+      "type": "toggle",
+      "id": "vaulting",
+      "title": "pd3ms_vaulting",
+      "description": "pd3ms_vaulting_desc",
+      "callback": "modernmovement_cb_vaulting",
+      "value": "vaulting",
+      "default_value": true
+    },
+    {
+      "type": "toggle",
+      "id": "airvaulting",
+      "title": "pd3ms_airvaulting",
+      "description": "pd3ms_airvaulting_desc",
+      "callback": "modernmovement_cb_airvaulting",
+      "value": "airvaulting",
+      "default_value": false
+    },
+    {
+      "type": "button",
+      "id": "section_visual_audio",
+      "title": "pd3ms_section_visual_audio",
+      "description": "pd3ms_section_visual_audio_desc",
+      "callback": "modernmovement_cb_donothing"
+    },
+    {
+      "type": "slider",
+      "id": "slidewpnangle",
+      "title": "pd3ms_slidewpnangle",
+      "description": "pd3ms_slidewpnangle_desc",
+      "callback": "modernmovement_cb_slidewpnangle",
+      "value": "slidewpnangle",
+      "default_value": 15,
+      "min": 0,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "type": "slider",
+      "id": "slidescreeneffectalpha",
+      "title": "pd3ms_slidescreeneffectalpha",
+      "description": "pd3ms_slidescreeneffectalpha_desc",
+      "callback": "modernmovement_cb_slidescreeneffectalpha",
+      "value": "slidescreeneffectalpha",
+      "default_value": 0,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "type": "toggle",
+      "id": "mantlesound",
+      "title": "pd3ms_mantlesound",
+      "description": "pd3ms_mantlesound_desc",
+      "callback": "modernmovement_cb_mantlesound",
+      "value": "mantlesound",
+      "default_value": true
+    },
+    {
+      "type": "button",
+      "id": "section_debug",
+      "title": "pd3ms_section_debug",
+      "description": "pd3ms_section_debug_desc",
+      "callback": "modernmovement_cb_donothing"
+    },
+    {
+      "type": "toggle",
+      "id": "vaultdebug",
+      "title": "pd3ms_vaultdebug",
+      "description": "pd3ms_vaultdebug_desc",
+      "callback": "modernmovement_cb_vaultdebug",
+      "value": "vaultdebug",
+      "default_value": false
+    }
+  ]
+}

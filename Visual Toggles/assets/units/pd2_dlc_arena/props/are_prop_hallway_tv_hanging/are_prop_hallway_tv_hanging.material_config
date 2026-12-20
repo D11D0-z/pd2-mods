@@ -1,0 +1,14 @@
+<materials version="3">
+    <material name="mat_tv_hanging" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/props/are_prop_hallway_tv_hanging/are_prop_hallway_tv_hanging_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/props/are_prop_hallway_tv_hanging/are_prop_hallway_tv_hanging_nm"/>
+    </material>
+    <material name="mat_tv_hanging_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="2" file="units/pd2_dlc_arena/props/are_prop_hallway_tv_hanging/are_prop_hallway_tv_hanging_df"/>
+        <bump_normal_texture mip="2" file="units/pd2_dlc_arena/props/are_prop_hallway_tv_hanging/are_prop_hallway_tv_hanging_nm"/>
+    </material>
+    <material name="mtr_screens" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="2" file="units/pd2_dlc_arena/props/are_prop_hallway_tv_hanging/screens_df" />
+        <bump_normal_texture mip="2" file="units/pd2_dlc_arena/props/are_prop_hallway_tv_hanging/screens_nm"/>
+    </material>
+</materials>

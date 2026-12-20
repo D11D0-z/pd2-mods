@@ -1,0 +1,77 @@
+{
+	"menu_id" : "wac_menu_pis_usp",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_usp",
+	"items" : [
+		{
+			"title" : "bm_wp_usp_co_comp_2",
+			"id" : "text_bm_wp_usp_co_comp_2",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_uspcomp2",
+			"title" : "",
+			"callback" : "callback_toggle_replace_uspcomp2",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_pis_ns_flash",
+				"bm_wp_upg_ns_meatgrinder"
+			],
+			"value" : "replace_uspcomp2",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_uspextmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_uspextmag",
+			"value" : "replace_uspextmag",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_pis_usp_b_expert",
+			"id" : "text_bm_wp_pis_usp_b_expert",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_uspexpert",
+			"title" : "",
+			"callback" : "callback_toggle_replace_uspexpert",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_pis_usp_b_match",
+				"bm_wp_pis_usp_b_tactical"
+			],
+			"value" : "replace_uspexpert",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_pis_usp_b_match",
+			"id" : "text_bm_wp_pis_usp_b_match",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_uspmatch",
+			"title" : "",
+			"callback" : "callback_toggle_replace_uspmatch",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_pis_usp_b_expert",
+				"bm_wp_pis_usp_b_tactical"
+			],
+			"value" : "replace_uspmatch",
+			"default_value" : 1
+		}
+	]
+}

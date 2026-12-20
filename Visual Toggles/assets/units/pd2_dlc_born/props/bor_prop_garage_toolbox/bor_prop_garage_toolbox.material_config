@@ -1,0 +1,9 @@
+<materials version="3">
+    <material name="mtr_toolbox" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_hangar_toolbox/air_prop_hangar_toolbox_df"/>
+    </material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+	<material name="mtr_toolbox_no_nm" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/payday2/props/air_prop_hangar_toolbox/air_prop_hangar_toolbox_df" />
+    </material>
+</materials>

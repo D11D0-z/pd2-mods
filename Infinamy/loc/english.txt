@@ -1,0 +1,7 @@
+{
+	"infinamy_not_enough" : "You aren't beyond Infamy $level.",
+	"infinamy_reset_warning" : "Proceeding will set your Infamy level back to $level.\n\nThis is irreversible, you CAN NOT get your infamy back. You get to keep all your guns, mods, masks, patterns, materials and your reputation level.\n\nAre you sure you want to proceed?",
+
+	"infinamy_reset_button" : "Revert to Infamy $level",
+	"infinamy_reset_button_desc": "Revert your Infamy back to Infamy $level"
+}

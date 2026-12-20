@@ -1,0 +1,6 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_security_door_1" version="2">
+        <diffuse_texture file="units/pd2_dlc_nmh/architecture/textures/nmh_security_door_1_df"/>
+        <bump_normal_texture file="units/pd2_dlc_nmh/architecture/textures/nmh_security_door_1_nm"/>
+    </material>
+</materials>

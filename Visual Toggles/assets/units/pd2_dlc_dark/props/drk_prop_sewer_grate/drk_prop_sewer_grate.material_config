@@ -1,0 +1,33 @@
+<materials version="3">
+    <material name="mtr_grate" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_dark/props/drk_prop_sewer_grate/drk_sewer_grate_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dark/props/drk_prop_sewer_grate/drk_sewer_grate_nm"/>
+    </material>
+    <material name="mtr_grate_glowing" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" version="2">
+        <variable value="identity" type="scalar" name="il_multiplier"/>
+        <diffuse_texture file="units/pd2_dlc_dark/props/drk_prop_sewer_grate/drk_sewer_grate_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dark/props/drk_prop_sewer_grate/drk_sewer_grate_nm"/>
+        <self_illumination_texture file="units/payday2/props/ind_prop_sewer_grate/grate_il"/>
+    </material>
+    <material name="hud_brackets" render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/gui/gui_brackets_df"/>
+        <variable value="identity" type="scalar" name="intensity"/>
+        <variable value="1" type="scalar" name="falloff_exp"/>
+    </material>
+    <material name="hud_danger" render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/gui/thermite_indicator_df"/>
+        <variable value="identity" type="scalar" name="intensity"/>
+        <variable value="2" type="scalar" name="falloff_exp"/>
+    </material>
+    <material name="mat_contour" unique="true" version="2" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE">
+        <diffuse_texture file="units/white_df"/>
+        <variable value="0 1 0" type="vector3" name="contour_color"/>
+        <variable value="1" type="scalar" name="contour_opacity"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_bnk_int_wall_1">
+        <diffuse_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_df"/>
+        <bump_normal_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

@@ -1,0 +1,117 @@
+<materials version="3">
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+	<material name="mat_highway" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_pilar_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_pilar_01_nm"/>
+	</material>
+	<material name="mat_highway_mtn_base" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_terrain/lxa_veg_bg_terrain_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_terrain/lxa_hill_banking_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_terrain/lxa_hill_banking_mask"/>
+		<normal_layer0_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_terrain/lxa_hill_banking_nm"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_terrain/lxa_hill_sand_grass_nm"/>
+	</material>
+	<material name="mat_backdrop_trees" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/mansion/vegetation/lxa_veg_bg_trees/lxa_veg_bg_trees_df"/>
+		<variable value="0.40000000596046" type="scalar" name="alpha_ref"/>
+	</material>
+	<material name="mat_lxa_concrete_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_02_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_02_nm"/>
+	</material>
+	<material name="mat_lxa_concrete_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_01_nm"/>
+	</material>
+	<material name="mat_highway_steel_railings" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_steel_railings_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_steel_railings_nm"/>
+	</material>
+	<material name="mat_highway_railing_support" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_railing_support_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_railing_support_nm"/>
+	</material>
+	<material name="mat_highway_staircase_concrete" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_staircase_concrete_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_staircase_concrete_nm"/>
+	</material>
+	<material name="mat_lxa_hobo_bridge" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_hobo_bridge_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_hobo_bridge_nm"/>
+	</material>
+	<material name="mat_lxa_upper_highway_road" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_road_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_road_01_nm"/>
+	</material>
+	<material name="mat_lxa_tunnel_bricks" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_tunnel_bricks_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_tunnel_bricks_nm"/>
+	</material>
+	<material name="mat_lxa_inner_railings" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_inner_railings_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_inner_railings_nm"/>
+		<variable value="0.0040000001899898" type="scalar" name="alpha_ref"/>
+	</material>
+	<material name="mat_lxa_inner_railings_concrete" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_inner_railings_concrete_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_inner_railings_concrete_nm"/>
+	</material>
+	<material name="mat_highway_staircase_concrete_trim" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_staircase_concrete_trim_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_staircase_concrete_trim_nm"/>
+	</material>
+	<material name="mat_lxa_concrete_ground" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_dirt_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_mask_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_nm"/>
+		<normal_layer0_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_nm"/>
+	</material>
+	<material name="mat_lxa_concrete_ground_v2" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_dirt_v2_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_mask_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_nm"/>
+		<normal_layer0_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_nm"/>
+	</material>
+	<material name="mat_lxa_concrete_ground_decals_01" render_template="decal:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_decals_01_df"/>
+	</material>
+	<material name="mat_lxa_riverbed_decal" render_template="decal:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_riverbed_decal_df"/>
+	</material>
+	<material name="mat_lxa_riverbed_concrete_lines" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_riverbed_concrete_lines_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_riverbed_concrete_lines_nm"/>
+		<variable value="0.016000000759959" type="scalar" name="alpha_ref"/>
+	</material>
+	<material name="mat_lxa_concrete_fence_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_fence_01_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_fence_01_nm"/>
+	</material>
+	<material name="mat_lxa_road_highway_signs" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_sign_df"/>
+	</material>
+	<material name="mat_lxa_road_highway_signs_lod" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture mip="4" file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_highway_sign_df"/>
+	</material>
+	<material name="mat_lxa_road_highway_signs_metal" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_road_highway_signs_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_road_highway_signs_nm"/>
+	</material>
+	<material name="mat_lxa_road_highway_signs_metal_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture mip="4" file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_road_highway_signs_df"/>
+		<bump_normal_texture mip="4" file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_road_highway_signs_nm"/>
+	</material>
+	<material name="mat_lxa_soil_blend" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_soil_02_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_soil_01_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_ground_mask_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_soil_02_nm"/>
+		<normal_layer0_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_soil_01_nm"/>
+	</material>
+	<material name="mat_lxa_concrete_generic" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_generic_df"/>
+		<bump_normal_texture file="units/pd2_dlc_holly/river/architecture/lxa_highway/lxa_concrete_generic_nm"/>
+	</material>
+</materials>

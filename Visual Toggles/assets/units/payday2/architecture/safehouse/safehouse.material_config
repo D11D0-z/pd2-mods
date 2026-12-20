@@ -1,0 +1,155 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" version="2" name="mat_safehouse_ext_bodhi_sign_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_ext_bodhi_sign_01_df"/>
+        <self_illumination_texture file="units/payday2/architecture/safehouse/safehouse_ext_bodhi_sign_01_il"/>
+        <variable type="scalar" name="il_multiplier" value="streetlight"/>
+        <variable type="scalar" name="il_bloom" value="2"/>
+    </material>
+    <material render_template="shadow_caster_only" version="2" name="shadow_caster"/>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_safehouse_brickwall_01" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_brickwall_01b_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/safehouse/safehouse_brickwall_01a_df"/>
+        <diffuse_layer1_texture file="units/payday2/architecture/safehouse/safehouse_brickwall_01mask_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_brickwall_01a_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2" name="mat_safehouse_details_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_details_01b_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/safehouse/safehouse_details_01a_df"/>
+        <diffuse_layer1_texture file="units/payday2/architecture/safehouse/safehouse_details_01mask_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_details_01a_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_safehouse_plasterwall_01" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_plasterwall_01b_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/safehouse/safehouse_plasterwall_01a_df"/>
+        <diffuse_layer1_texture file="units/payday2/architecture/safehouse/safehouse_plasterwall_01mask_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_plasterwall_01a_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2" name="mat_safehouse_plasterwall_03">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_plasterwall_01b_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/safehouse/safehouse_plasterwall_03b_df"/>
+        <diffuse_layer1_texture file="units/payday2/architecture/safehouse/safehouse_plasterwall_03mask_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_plasterwall_01a_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2" name="mat_safehouse_garagedoor">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_garagedoor01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_garagedoor01_nm"/>
+    </material>
+    <material version="2" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:INSTANCED" name="mat_safehouse_glass_01" decal_material="glass_breakable">
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <opacity_texture file="units/payday2/architecture/safehouse/safehouse_glass_01_op"/>
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_glass_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" name="mat_safehouse_int_floor_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_safehouse_int_wall_01" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" name="mat_safehouse_int_ceiling_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_ceiling_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_ceiling_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_safehouse_int_floor_02" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_02_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" name="mat_safehouse_int_wall_02">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_02_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_safehouse_int_wall_03" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_03_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_03_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2" name="mat_safehouse_int_ceiling_02">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_ceiling_02b_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/safehouse/safehouse_int_ceiling_02a_df"/>
+        <diffuse_layer1_texture file="units/payday2/architecture/safehouse/safehouse_int_ceiling_02mask_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_ceiling_02a_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" name="mat_safehouse_int_wall_04">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_04_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_02_nm"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_godray_01" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_godrays_01_df"/>
+        <variable type="scalar" name="intensity" value="match"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" version="2" name="mat_safehouse_industrialwindows_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_industrialwindows_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_safehouse_industrialwindows_01_il" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_industrialwindows_01_df"/>
+        <self_illumination_texture file="units/payday2/architecture/safehouse/safehouse_industrialwindows_01_il"/>
+        <variable type="scalar" name="il_multiplier" value="dimlight"/>
+        <variable type="scalar" name="il_bloom" value="2"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" version="2" name="mat_safehouse_int_counter_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_counter_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" version="2" name="mat_safehouse_int_floor_03">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_03_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_safehouse_int_wall_05" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_05_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_05_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" name="mat_safehouse_ext_tarfloor_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_ext_tarfloor_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_ext_tarfloor_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" version="2" name="mat_safehouse_ext_bodhi_sign_01_listen">
+        <variable type="scalar" name="il_multiplier" value="streetlight"/>
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_ext_bodhi_sign_01_df"/>
+        <self_illumination_texture file="units/payday2/architecture/safehouse/safehouse_ext_bodhi_sign_01_il"/>
+        <variable type="scalar" name="il_bloom" value="2"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" version="2" name="mat_safehouse_ext_unemployed_sign_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_ext_unemployed_sign_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" version="2" name="mat_safehouse_ext_dirty_sign_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_ext_dirty_sign_01_df"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:VERTEX_COLOR" version="2" name="mat_safehouse_ceiling_cable_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_ceiling_cable_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_ceiling_cable_01_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.0050000003539026"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_safehouse_int_trapdoor_01" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_trapdoor_01_df"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:VERTEX_COLOR" version="2" name="mat_safehouse_int_trapdoor_01_alpha">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_trapdoor_01_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.11000000685453"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2" name="mat_safehouse_int_wall_06">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_06a_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_safehouse_int_wall_07" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_07a_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" name="mat_safehouse_int_ceiling_shootingrange">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_ceiling_shootingrange_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_ceiling_shootingrange_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2" name="mat_safehouse_int_floor_04">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_04b_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_04a_df"/>
+        <diffuse_layer1_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_04mask_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_04a_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2" name="mat_str_01">
+        <diffuse_texture file="units/payday2/architecture/str/str_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/str/str_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2" name="mat_safehouse_int_wall_shootingrange">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_shootingrange_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_shootingrange_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" name="mat_safehouse_int_details_01">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_details_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_details_01_nm"/>
+    </material>
+</materials>

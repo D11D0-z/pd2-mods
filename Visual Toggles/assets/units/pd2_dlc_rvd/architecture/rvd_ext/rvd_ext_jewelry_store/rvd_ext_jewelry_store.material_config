@@ -1,0 +1,82 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_jewelry_store" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_jewelry_store_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_jewelry_store_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_jewelry_store_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_ceiling_floor_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_ceiling_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_ceiling_floor_01_nm"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="mat_showcase_light" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_light_df"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="scalar" name="falloff_exp" value="0.5"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_wood_window" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_wall_window_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE" name="mat_ceiling_brown" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_ceiling_brown_floor_01_df"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_ceiling_brown_floor_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_brown_monter" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_trim_df"/>
+    </material>
+    <material version="2" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" name="mat_glass" src="GLOBAL">
+        <opacity_texture file="units/glass/window_glass/window_op_texture_01_op"/>
+        <diffuse_texture file="units/glass/window_glass/window_glass_green_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="fresnel_settings" value="2 0.6599999666214 0.6599999666214"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="3609 9548 0"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2" decal_material="glass_breakable" name="mat_glass_shattered" src="GLOBAL">
+        <variable type="vector3" name="fresnel_settings" value="2 0.5 0.15999999642372"/>
+        <opacity_texture file="units/world/architecture/glass/glass_shattered_generic_diamond_op"/>
+        <diffuse_texture file="units/world/architecture/glass/glass_shattered_generic_diamond_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" name="rvd_ext_rails" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_rails_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_rails_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.47900002275128"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_carpet_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_jewlerystore_carpet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_jewlerystore_carpet_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_jewlerystore_carpet_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_white_panel_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_white_panel_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_white_panel_wall_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_white_panel_wall_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="pasted__mat_mull" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_mullplan/ch_int_mullplan_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2" name="mat_wall_marble_brown">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_jewelry_store_tiles_brown_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_jewelry_store_tiles_brown_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_brown_marble_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_monter_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_tiles_nm"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOBAL_ENVIRONMENT_MAPPING:GSMA_TEXTURE:NORMALMAP" name="mat_metal_black" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_metal_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_metal_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_gold" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_metal_df"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" name="mat_glass_int" version="2">
+        <opacity_texture file="units/glass/window_glass/windows_op_texture_03_op"/>
+        <diffuse_texture file="units/glass/window_glass/window_glass_blue_df"/>
+        <reflection_texture file="units/pd2_dlc_rvd/environments/cubemaps/cubemap_rvd_stage2_int_jewlerystore" type="cubemap"/>
+        <variable type="vector3" name="fresnel_settings" value="2 0.77999997138977 0.72999995946884"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="5369 10000 0"/>
+    </material>
+</materials>

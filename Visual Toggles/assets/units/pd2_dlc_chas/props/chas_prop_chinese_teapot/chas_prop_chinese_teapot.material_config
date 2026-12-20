@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_teapot" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_teapot/chas_prop_chinese_teapot_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_teapot/chas_prop_chinese_teapot_nm"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_teapot/chas_prop_chinese_teapot_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_teapot_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_teapot/chas_prop_chinese_teapot_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_teapot/chas_prop_chinese_teapot_nm"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_teapot/chas_prop_chinese_teapot_gsma"/>
+    </material>
+</materials>

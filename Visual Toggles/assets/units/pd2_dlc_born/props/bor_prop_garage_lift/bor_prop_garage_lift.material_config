@@ -1,0 +1,49 @@
+<materials version="3">
+    <material name="mat_garage_lift" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/props/bor_prop_garage_lift/bor_prop_garage_lift_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/props/bor_prop_garage_lift/bor_prop_garage_lift_nm"/>
+        <material_texture file="units/pd2_dlc_born/props/bor_prop_garage_lift/bor_prop_garage_lift_gsma"/>
+    </material>
+    <material name="mat_garage_lift_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/props/bor_prop_garage_lift/bor_prop_garage_lift_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/props/bor_prop_garage_lift/bor_prop_garage_lift_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/props/bor_prop_garage_lift/bor_prop_garage_lift_gsma"/>
+    </material>
+    <material name="mat_garage_lift_platform" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/props/bor_prop_garage_lift/bor_prop_garage_platform_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/props/bor_prop_garage_lift/bor_prop_garage_platform_nm"/>
+        <variable value="0.12400000542402" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_fueltank" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/props/bor_prop_garage_bikepart_fueltank/bor_prop_garage_bikepart_fueltank_df" />
+        <bump_normal_texture file="units/pd2_dlc_born/props/bor_prop_garage_bikepart_fueltank/bor_prop_garage_bikepart_fueltank_nm" />
+    </material>
+    <!-- <material name="mat_fueltank_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/props/bor_prop_garage_bikepart_fueltank/bor_prop_garage_bikepart_fueltank_df" mip="4" />
+        <bump_normal_texture file="units/pd2_dlc_born/props/bor_prop_garage_bikepart_fueltank/bor_prop_garage_bikepart_fueltank_nm" mip="4" />
+    </material> -->
+    <material name="mat_pipe" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/props/bor_prop_garage_bikepart_exhaustpipe/bor_prop_garage_bikepart_exhaustpipe_df" />
+        <bump_normal_texture file="units/pd2_dlc_born/props/bor_prop_garage_bikepart_exhaustpipe/bor_prop_garage_bikepart_exhaustpipe_nm" />
+    </material>
+    <material name="mat_pipe_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/props/bor_prop_garage_bikepart_exhaustpipe/bor_prop_garage_bikepart_exhaustpipe_df" mip="4" />
+        <bump_normal_texture file="units/pd2_dlc_born/props/bor_prop_garage_bikepart_exhaustpipe/bor_prop_garage_bikepart_exhaustpipe_nm" mip="4" />
+    </material>
+    <material name="mtr_bike" render_template="generic:CONTOUR:DIFFUSE_TEXTURE:NORMALMAP" unique="true" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/vehicles/fps_vehicle_bike_1/fps_vehicle_bike_1_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/vehicles/fps_vehicle_bike_1/fps_vehicle_bike_1_nm"/>
+        <variable value="1 1 1" type="vector3" name="contour_color"/>
+        <variable value="0" type="scalar" name="contour_opacity"/>
+    </material>
+    <material name="mat_decal" version="2" render_template="decal:DIFFUSE_TEXTURE:OPACITY_TEXTURE">
+        <diffuse_texture file="units/pd2_dlc_born/vehicles/fps_vehicle_bike_1/fps_vehicle_bike_1_decal_df"/>
+        <opacity_texture file="units/pd2_dlc_born/vehicles/fps_vehicle_bike_1/fps_vehicle_bike_1_decal_op"/>
+    </material>
+    <material name="mat_bike_chrome" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/vehicles/fps_vehicle_bike_1/bike_1_parts_chrome_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/vehicles/fps_vehicle_bike_1/bike_1_parts_chrome_nm"/>
+        <material_texture file="units/pd2_dlc_born/vehicles/fps_vehicle_bike_1/bike_1_parts_chrome_gsma"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

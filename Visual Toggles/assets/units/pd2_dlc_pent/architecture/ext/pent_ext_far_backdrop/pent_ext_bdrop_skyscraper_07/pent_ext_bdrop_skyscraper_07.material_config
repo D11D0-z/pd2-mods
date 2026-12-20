@@ -1,0 +1,15 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:VERTEX_COLOR" name="mat_ckyscraper_07" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_07/pent_ext_bdrop_skyscraper_07_df"/>
+        <self_illumination_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_07/pent_ext_bdrop_skyscraper_07_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="1.9980000948999"/>
+        <material_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_skyscraper_07/pent_ext_bdrop_skyscraper_07_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM:VERTEX_COLOR" name="mat_glow_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_sf_port/pent_ext_bdrop_sf_port_df"/>
+        <self_illumination_texture file="units/pd2_dlc_pent/architecture/ext/pent_ext_far_backdrop/pent_ext_bdrop_sf_port/pent_ext_bdrop_sf_port_il"/>
+        <variable type="scalar" name="il_multiplier" value="megatron"/>
+        <variable type="scalar" name="il_bloom" value="4.6040002186783"/>
+    </material>
+</materials>

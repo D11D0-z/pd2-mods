@@ -1,0 +1,25 @@
+{
+	"menu_id" : "wac_menu_sh_taurus4510",
+	"parent_menu_id" : "wac_menu_sh",
+	"title" : "bm_w_judge",
+	"items" : [
+		{
+			"title" : "bm_wp_1911_g_standard",
+			"id" : "text_bm_wp_1911_g_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_judgegrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_judgegrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_w_raging_bull",
+				"bm_wp_rage_g_ergo"
+			],
+			"value" : "replace_judgegrip",
+			"default_value" : 1
+		}
+	]
+}

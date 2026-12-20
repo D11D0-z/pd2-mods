@@ -1,0 +1,102 @@
+<materials version="3">
+    <material version="2" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:RL_ENVIRONMENT" decal_material="concrete" name="mat_road_lines">
+        <diffuse_texture file="units/payday2/architecture/str/str_ext_marking_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/str/str_ext_marking_01_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.35600001690909"/>
+    </material>
+    <material render_template="landscape:BLEND_MASKS:MAT0:MAT0_BLEND_WORLD_MASK:MAT0_NM:MAT0_W_UV_A:MAT1:MAT1_BLEND_WORLD_MASK:MAT1_NM:MAT1_W_UV_A:MAT2:MAT2_BLEND_WORLD_MASK:MAT2_NM:MAT2_W_UV_A:MAT3:MAT3_BLEND_WORLD_MASK:MAT3_NM:MAT3_W_UV_A:OVERLAY_OVER_DETAIL:WORLD_MASK_A_WETNESS:WORLD_NM:WORLD_OVERLAY_MASK_TEXTURE:WORLD_OVERLAY_TEXTURE" name="mat_mex_terrain" version="2">
+        <world_overlay_mask_texture type="texture" global_texture="current_global_world_overlay_mask_texture"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_df" mip="1"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_df"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_nm" mip="1"/>
+        <world_overlay_texture type="texture" global_texture="current_global_world_overlay_texture"/>
+        <normal_layer1_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_nm" mip="1"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_dry_soil_df"/>
+        <normal_layer2_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_dry_soil_nm" mip="1"/>
+        <diffuse_layer3_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_df" mip="1"/>
+        <normal_layer3_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_nm" mip="1"/>
+        <variable type="vector3" name="detail_scale" value="200 200 0"/>
+        <variable type="scalar" name="specular_power" value="0.9040000429377"/>
+        <variable type="vector3" name="detail_fadeout" value="2201 10000 0"/>
+        <variable type="vector3" name="detail_fadeout" value="1 39902 0"/>
+        <variable type="vector3" name="mask_weight" value="1 1 0.5"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_terrain_arizona_nm"/>
+    </material>
+    <material render_template="landscape:BLEND_MASKS:MAT0:MAT0_BLEND_WORLD_MASK:MAT0_NM:MAT0_W_UV_A:MAT1:MAT1_BLEND_WORLD_MASK:MAT1_NM:MAT1_W_UV_A:MAT2:MAT2_BLEND_WORLD_MASK:MAT2_NM:MAT2_W_UV_A:MAT3:MAT3_BLEND_WORLD_MASK:MAT3_NM:MAT3_W_UV_A:OVERLAY_OVER_DETAIL:WORLD_MASK_A_WETNESS:WORLD_NM:WORLD_OVERLAY_MASK_TEXTURE:WORLD_OVERLAY_TEXTURE" name="mat_mex_terrain_mexico" version="2">
+        <world_overlay_mask_texture type="texture" global_texture="current_global_world_overlay_mask_texture"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_df" mip="1"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_df"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_nm" mip="1"/>
+        <world_overlay_texture type="texture" global_texture="current_global_world_overlay_texture"/>
+        <normal_layer1_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_nm" mip="1"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_dry_soil_df"/>
+        <normal_layer2_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_dry_soil_nm" mip="1"/>
+        <diffuse_layer3_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_df" mip="1"/>
+        <normal_layer3_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_dead_shrubs_nm" mip="1"/>
+        <variable type="vector3" name="detail_scale" value="200 200 0"/>
+        <variable type="scalar" name="specular_power" value="237.09521484375"/>
+        <variable type="vector3" name="detail_fadeout" value="1 39902 0"/>
+        <variable type="vector3" name="detail_fadeout" value="1 39902 0"/>
+        <variable type="vector3" name="mask_weight" value="1 1 0.5"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_terrain_mexico_nm"/>
+    </material>
+    <material render_template="landscape:BLEND_MASKS:MAT0:MAT0_BLEND_WORLD_MASK:MAT0_NM:MAT0_W_UV_A:MAT1:MAT1_BLEND_WORLD_MASK:MAT1_NM:MAT1_UV2:MAT2:MAT2_BLEND_WORLD_MASK:MAT2_NM:MAT2_W_UV_A:MAT3:MAT3_BLEND_WORLD_MASK:MAT3_NM:MAT3_W_UV_A:OVERLAY_OVER_DETAIL:WORLD_MASK_A_WETNESS:WORLD_NM:WORLD_OVERLAY_MASK_TEXTURE:WORLD_OVERLAY_TEXTURE" name="mat_runway" version="2">
+        <world_overlay_mask_texture type="texture" global_texture="current_global_world_overlay_mask_texture"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_df" mip="1"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_mex/architecture/int_textures/mex_int_concrete_floor_df"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_nm" mip="1"/>
+        <world_overlay_texture type="texture" global_texture="current_global_world_overlay_texture"/>
+        <normal_layer1_texture file="units/pd2_dlc_mex/architecture/int_textures/mex_int_concrete_floor_nm" mip="1"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_dry_soil_df"/>
+        <normal_layer2_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_dry_soil_nm" mip="1"/>
+        <diffuse_layer3_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_df" mip="1"/>
+        <normal_layer3_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_nm" mip="1"/>
+        <variable type="vector3" name="detail_scale" value="200 200 0"/>
+        <variable type="scalar" name="specular_power" value="237.09521484375"/>
+        <variable type="vector3" name="detail_fadeout" value="1 39902 0"/>
+        <variable type="vector3" name="detail_fadeout" value="1 39902 0"/>
+        <variable type="vector3" name="mask_weight" value="1 1 0.5"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_terrain_mexico_nm"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:GSMA_ALPHA_MASKING:GSMA_TEXTURE:NORMALMAP" name="mat_road_asphalt" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_asphalt_df" mip="1"/>
+        <material_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_asphalt_gsma" mip="2"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_asphalt_nm" mip="1"/>
+    </material>
+    <material version="2" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE:VERTEX_COLOR" name="mat_vegetation_01" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_chew/nature/chw_foliage/chw_veg_desert_bush_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chew/nature/chw_foliage/chw_veg_desert_bush_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.24800001177937"/>
+        <opacity_texture file="units/pd2_dlc_chew/nature/chw_foliage/chw_veg_desert_bush_op"/>
+    </material>
+    <material name="mat_vegetation_02" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:VERTEX_COLOR" version="2" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_chew/nature/chw_foliage/chw_veg_desert_bush_backdrop_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.035000000149012"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE" name="mat_road_patches" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_road_patch_01_df"/>
+        <opacity_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_road_patch_01_op" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_road_patch_01_nm" mip="1"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:SIMPLE_TINT" name="mex_road_sand_decal_small" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_df" mip="1"/>
+        <opacity_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_road_sand_decals_01_op" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_small_pebbles_nm" mip="1"/>
+        <variable type="vector3" name="tint_color" value="0.89763778448105 0.87299680709839 0.80611401796341"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:SIMPLE_TINT" name="mex_road_sand_decal_large" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_df" mip="1"/>
+        <opacity_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_road_sand_decals_01_op" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/terrain/mex_terrain_textures/mex_soil_large_pebbles_nm" mip="1"/>
+        <variable type="vector3" name="tint_color" value="0.89763778448105 0.88707739114761 0.83427518606186"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_concrete_slab_moss_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_df"/>
+        <variable type="vector3" name="blend_control" value="0.68000000715256 0.60000002384186 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_gsma"/>
+    </material>
+</materials>

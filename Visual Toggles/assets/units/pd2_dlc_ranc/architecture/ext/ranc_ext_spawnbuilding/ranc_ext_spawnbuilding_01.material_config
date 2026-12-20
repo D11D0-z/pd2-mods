@@ -1,0 +1,37 @@
+<materials version="3">
+   <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_barn_planks_floor_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_floor_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_corrugated_metal_roof" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_corrugated_metal_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_corrugated_metal_roof_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_corrugated_metal_roof_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_int_concrete_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_int_garage_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_int_garage_floor_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_int_garage_floor_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_currogated_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roofing_metal_plates_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roofing_metal_plates_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_roofing_metal_plates_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_ranc_d_int_wall_brick_a" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/ext_textures/ranc_d_int_wall_brick_a_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/ext_textures/ranc_d_int_wall_brick_a_nm"/>
+    </material>
+	
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_warehouse_wood_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_warehouse_wood_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_warehouse_wood_wall_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_warehouse_wood_wall_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_white_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_painted_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_barn_planks_floor_01_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_wood_planks_gsma"/>
+    </material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

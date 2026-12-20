@@ -1,0 +1,12 @@
+logs/
+saves/
+downloads/
+mental-breakdown-skins/
+_AgentBridge/
+BeardLib/
+base/
+*.log
+DLC/
+*.bak
+*.pre-opt.bak
+mental-breakdown/tmp/

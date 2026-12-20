@@ -1,0 +1,16 @@
+<materials version="3">
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" name="mat_chain" version="2">
+        <diffuse_texture file="units/world/props/playground/chain_df"/>
+        <bump_normal_texture file="units/world/props/playground/chain_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.075000003562309"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_railing" version="2">
+        <diffuse_texture file="units/pd2_dlc_bph/props/bph_prop_railing/bph_prop_railing_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bph/props/bph_prop_railing/bph_prop_railing_nm"/>
+        <material_texture file="units/pd2_dlc_bph/props/bph_prop_railing/bph_prop_railing_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mulplanes" version="2">
+        <diffuse_texture file="units/payday2/props/shadow_mullplan/shadow_mullplan_df"/>
+    </material>
+    <material render_template="shadow_caster_only" version="2" name="shadow_caster"/>
+</materials>

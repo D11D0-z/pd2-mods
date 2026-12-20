@@ -1,0 +1,17 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:VERTEX_COLOR" name="mat_bdrop_facade_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/ext/backdrop/corp_bdrop_near_house_04_df"/>
+        <material_texture file="units/pd2_dlc_corp/ext/backdrop/corp_bdrop_near_house_04_gsma"/>
+    </material>
+    <material render_template="generic:VERTEX_COLOR" name="blinn26" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_bdrop_bricks_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/ext/ext_textures/chas_teashop_bricks_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_bdrop_windows_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/ext/backdrop/corp_bdrop_near_house_windows_05_df"/>
+        <self_illumination_texture file="units/pd2_dlc_corp/ext/backdrop/corp_bdrop_near_house_windows_05_il"/>
+        <variable type="scalar" name="il_multiplier" value="desklight"/>
+        <variable type="scalar" name="il_bloom" value="1.2280000583269"/>
+        <material_texture file="units/pd2_dlc_corp/ext/backdrop/corp_bdrop_near_house_windows_05_gsma"/>
+    </material>
+</materials>

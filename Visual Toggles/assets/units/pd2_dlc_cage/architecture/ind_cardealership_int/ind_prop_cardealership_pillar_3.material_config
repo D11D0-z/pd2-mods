@@ -1,0 +1,11 @@
+<materials version="3">
+	<material name="mat_steel_panels" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_ceiling/ind_cardealership_ceiling_steel_df" />
+		<bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_ceiling/ind_cardealership_ceiling_steel_nm" />
+	</material>
+    <material name="mat_steel_panels_lod_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_ceiling/ind_cardealership_ceiling_steel_df" mip="5"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_ceiling/ind_cardealership_ceiling_steel_nm" mip="5"/>
+    </material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

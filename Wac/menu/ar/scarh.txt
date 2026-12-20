@@ -1,0 +1,92 @@
+{
+	"menu_id" : "wac_menu_ar_scarh",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_scar",
+	"items" : [
+		{
+			"title" : "bm_wp_scar_b_long",
+			"id" : "text_bm_wp_scar_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_scarhlongb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_scarhlongb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_scar_b_short"
+			],
+			"value" : "replace_scarhlongb",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_scarhflashhider",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_scarhflashhider",
+			"value" : "replace_scarhflashhider",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_scar_fg_railext",
+			"id" : "text_bm_wp_scar_fg_railext",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_scarsrxrail",
+			"title" : "",
+			"callback" : "callback_toggle_replace_scarsrxrail",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_noextrarail_title"
+			],
+			"value" : "replace_scarsrxrail",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_scar_s_sniper",
+			"id" : "text_bm_wp_scar_s_sniper",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_scarhsnipstock",
+			"title" : "",
+			"callback" : "callback_toggle_replace_scarhsnipstock",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard",
+				"bm_w_m4",
+				"bm_wp_upg_m4_s_crane",
+				"bm_wp_upg_m4_s_ubr",
+				"bm_wp_tti_s_vltor"
+			],
+			"value" : "replace_scarhsnipstock",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_scarhsingle",
+			"title" : "wac_replace_singlefire_title",
+			"description" : "wac_singlefiremode_desc",
+			"callback" : "callback_toggle_replace_scarhsingle",
+			"value" : "replace_scarhsingle",
+			"default_value" : false
+		}
+	]
+}

@@ -1,0 +1,13 @@
+<materials version="3">
+	<material version="2" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_485lexingtonavenue00_1" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_485lexingtonavenue00_1_df"/>
+        <self_illumination_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_485lexingtonavenue00_1_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="1.8630000884878"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_485lexingtonavenue00_1_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_485lexingtonavenue00_1_nm"/>
+    </material>
+	<material render_template="generic:DIFFUSE_TEXTURE" name="mat_partisunydistrict" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_backdrop/ext_textures/dah_ext_bdrop_partisunydistrict_df"/>
+    </material>
+</materials>

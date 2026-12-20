@@ -1,0 +1,17 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_3WEIGHTS" name="mtr_door_bits" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/props/pex_prop_door_mexican_police_station/door_mex_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/props/pex_prop_door_mexican_police_station/door_mex_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SKINNED_3WEIGHTS" name="mtr_glass" version="2">
+        <diffuse_texture file="units/payday2/glass/glass_clear_vehicle_df"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:DOUBLE_SIDED:NORMALMAP:OPACITY_FADE:SKINNED_3WEIGHTS" name="mtr_glass_cracked" version="2">
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.59999996423721"/>
+        <opacity_texture file="units/payday2/glass/glass_shattered_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_shattered_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+        <variable type="vector3" name="opacity_fade" value="10 4000 0"/>
+        <bump_normal_texture file="units/payday2/glass/glass_shattered_nm"/>
+    </material>
+</materials>

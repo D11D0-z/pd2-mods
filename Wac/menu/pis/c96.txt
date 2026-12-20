@@ -1,0 +1,65 @@
+{
+	"menu_id" : "wac_menu_pis_c96",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_c96",
+	"items" : [
+		{
+			"title" : "bm_wp_c96_b_long",
+			"id" : "text_bm_wp_c96_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_c96longb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_c96longb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_c96longb",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_c96_dl44",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_c96_dl44",
+			"value" : "replace_c96_dl44",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_c96extmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_c96extmag",
+			"value" : "replace_c96extmag",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_c96_s_solid",
+			"id" : "text_bm_wp_c96_s_solid",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_c96holster",
+			"title" : "",
+			"callback" : "callback_toggle_replace_c96holster",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_s_standard"
+			],
+			"value" : "replace_c96holster",
+			"default_value" : 1
+		}
+	]
+}

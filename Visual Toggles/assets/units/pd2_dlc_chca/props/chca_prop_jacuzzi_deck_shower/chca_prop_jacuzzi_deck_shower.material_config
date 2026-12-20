@@ -1,0 +1,17 @@
+<materials version="3">
+	<material name="mat_deck_lightwood" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_chca/architecture/ext/chca_ext_front_deck/chca_ext_teak_deck_df" />
+		<material_texture file="units/pd2_dlc_chca/architecture/ext/chca_ext_front_deck/chca_ext_teak_deck_gsma" />
+	</material>
+	<material name="mat_light_glow" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" version="2">
+		<diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_light_df" />
+		<variable name="intensity" type="scalar" value="sun" />
+		<variable name="falloff_exp" type="scalar" value="0.5" />
+	</material>
+	<material name="mat_wood_ceiling" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_hull_wooden_floor_df" />
+		<bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_hull_wooden_floor_nm" />
+		<material_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_hull_wooden_floor_gsma" />
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

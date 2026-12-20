@@ -1,0 +1,6 @@
+<materials version="3">
+    <material version="2" decal_material="metal" name="office_railings" render_template="generic:DIFFUSE_TEXTURE:INSTANCED">
+        <diffuse_texture file="units/world/architecture/bank/railing_df"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only:INSTANCED" version="2"/>
+</materials>

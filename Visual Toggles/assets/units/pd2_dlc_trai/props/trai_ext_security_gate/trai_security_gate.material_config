@@ -1,0 +1,20 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="mat_il" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_il"/>
+        <variable type="scalar" name="il_multiplier" value="identity"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE" name="mat_steel" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_df"/>
+        <variable type="scalar" name="glossiness_control" value="0.28900001372676"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_heliport_light" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_electric_box" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_street_electric_box_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_street_electric_box_nm"/>
+    </material>
+</materials>

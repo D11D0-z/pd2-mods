@@ -1,0 +1,8 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ext_roof_gargoyle" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_gargoyle/sah_prop_gargoyle_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_prop_gargoyle/sah_prop_gargoyle_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_rough_floor_tiles/sah_rough_floor_tile_gsma" mip="1"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

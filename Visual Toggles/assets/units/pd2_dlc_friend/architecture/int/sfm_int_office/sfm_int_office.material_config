@@ -1,0 +1,53 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_sfm_office_ceiling_001" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_bedroom_ceiling_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_bedroom_ceiling_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_bedroom_ceiling_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_sfm_office_wall_001" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_marble_white" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_white_marble_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rug" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_beige_rug_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_beige_rug_nm" mip="1"/>
+        <material_texture file="core/textures/default_texture_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="Baranda_mat_sfm_mainroon_dado_rail" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_mainroom_marble_dado_rail_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_mainroom_marble_dado_rail_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="Hab_bathtoom_mat_int_bedroom_ceiling1" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_bedroom_ceiling_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_bedroom_ceiling_nm"/>
+    </material>
+    <material render_template="generic:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR:VERTEX_COLOR_ALPHA" name="mat_sfm_bedroom_pillar1" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_pillar/sfm_prop_bedroom_pillar_whitemarble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_pillar/sfm_prop_bedroom_pillar_whitemarble_nm"/>
+        <material_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_pillar/sfm_prop_bedroom_pillar_whitemarble_gsma"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_curtains_gold" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_curtains/sfm_prop_bedroom_curtains_gold_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_curtains/sfm_prop_bedroom_curtains_gold_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_sfm_office_rug_001" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_beige_rug_thick_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_beige_rug_thick_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_beige_rug_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="sfm_int_shell" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_office_shell_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_office_shell_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_office_shell_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_smf_red_carpet" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/sfm_int_mainroom/sfm_mainroom_carpet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_carpet_01_nm"/>
+        <material_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_carpet_01_df"/>
+    </material>
+</materials>

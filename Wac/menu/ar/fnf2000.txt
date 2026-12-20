@@ -1,0 +1,87 @@
+{
+	"menu_id" : "wac_menu_ar_fnf2000",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_corgi",
+	"items" : [
+		{
+			"title" : "wac_replace_stndb_title",
+			"id" : "text_wac_replace_stndb_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_fnf2000longb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_fnf2000longb",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_corgi_b_short"
+			],
+			"value" : "replace_fnf2000longb",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_corgi_b_short",
+			"id" : "text_bm_wp_corgi_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_fnf2000stndb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_fnf2000stndb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_fnf2000stndb",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_fnf2000flashhider",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_fnf2000flashhider",
+			"value" : "replace_fnf2000flashhider",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_m4_s_standard",
+			"id" : "text_bm_wp_m4_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_fnf2000stndbody",
+			"title" : "",
+			"callback" : "callback_toggle_replace_fnf2000stndbody",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_corgi_body_strap"
+			],
+			"value" : "replace_fnf2000stndbody",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_corgi_body_strap",
+			"id" : "text_bm_wp_corgi_body_strap",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_fnf2000tanbody",
+			"title" : "",
+			"callback" : "callback_toggle_replace_fnf2000tanbody",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_fnf2000tanbody",
+			"default_value" : 1
+		}
+	]
+}

@@ -1,0 +1,18 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="corp_prop_auditorium_display_monitor" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/props/corp_prop_auditorium_display_monitor/corp_prop_auditorium_display_monitor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/props/corp_prop_auditorium_display_monitor/corp_prop_auditorium_display_monitor_nm"/>
+        <material_texture file="units/pd2_dlc_corp/props/corp_prop_auditorium_display_monitor/corp_prop_auditorium_display_monitor_gsma"/>
+        <self_illumination_texture file="units/pd2_dlc_corp/props/corp_prop_auditorium_display_monitor/corp_prop_auditorium_display_monitor_il"/>
+        <variable type="scalar" name="il_multiplier" value="desklight"/>
+        <variable type="scalar" name="il_bloom" value="0.33300001581665"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="corp_prop_auditorium_display_monitor_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/props/corp_prop_auditorium_display_monitor/corp_prop_auditorium_display_monitor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/props/corp_prop_auditorium_display_monitor/corp_prop_auditorium_display_monitor_nm"/>
+        <material_texture file="units/pd2_dlc_corp/props/corp_prop_auditorium_display_monitor/corp_prop_auditorium_display_monitor_gsma"/>
+        <self_illumination_texture file="units/pd2_dlc_corp/props/corp_prop_auditorium_display_monitor/corp_prop_auditorium_display_monitor_il"/>
+        <variable type="scalar" name="il_multiplier" value="desklight"/>
+        <variable type="scalar" name="il_bloom" value="0.33300001581665"/>
+    </material>
+</materials>

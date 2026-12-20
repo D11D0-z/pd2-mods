@@ -1,0 +1,14 @@
+<materials version="3">
+
+	<material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+	
+	<material name="mat_roof_metal_panel_01" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_roof_metal_panel_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_roof_metal_panel_01_nm" mip="1"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_roof_metal_panel_01_df" mip="1"/>
+        <variable type="vector3" name="blend_control" value="0.68999999761581 1 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_roof_metal_panel_01_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_roof_metal_panel_01_gsma" mip="2"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_roof_metal_panel_01_gsma" mip="2"/>
+    </material>
+</materials>

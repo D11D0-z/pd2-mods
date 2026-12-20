@@ -1,0 +1,16 @@
+{
+	"name" : "Heist Run Times",
+	"description" : "Records the time and XP of every contract you complete, including where the XP came from (objectives, loot, difficulty, skills, stealth bonus and so on) and the stealth bonus % the run had and earned. Your personal best shows on every heist in the Contract Broker, on the contract screen when you buy or take a contract, and in the planning lobby under Job Payout. Mod Options > Heist Run Times shows your fastest time on every contract, best times per difficulty, and every completed run. Every completed contract is also written to mods/saves/heist_run_times.csv (one row per run, opens in Excel).",
+	"author" : "",
+	"version" : "1.6",
+	"blt_version" : 2,
+	"hooks" : [
+		{ "hook_id" : "lib/states/missionendstate", "script_path" : "lua/record.lua" },
+		{ "hook_id" : "lib/managers/menumanager", "script_path" : "lua/menu.lua" },
+		{ "hook_id" : "lib/managers/menu/menucomponentmanager", "script_path" : "lua/contract.lua" },
+		{ "hook_id" : "lib/managers/menu/items/contractbrokerheistitem", "script_path" : "lua/broker.lua" },
+		{ "hook_id" : "lib/managers/menu/contractboxgui", "script_path" : "lua/lobby.lua" },
+		{ "hook_id" : "lib/managers/lootmanager", "script_path" : "lua/xp.lua" },
+		{ "hook_id" : "lib/managers/experiencemanager", "script_path" : "lua/xp.lua" }
+	]
+}

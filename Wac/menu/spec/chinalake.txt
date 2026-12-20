@@ -1,0 +1,24 @@
+{
+	"menu_id" : "wac_menu_spec_chinalake",
+	"parent_menu_id" : "wac_menu_spec",
+	"title" : "bm_w_china",
+	"items" : [
+		{
+			"title" : "bm_wp_china_stock_short",
+			"id" : "text_bm_wp_china_stock_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_chinasawoffst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_chinasawoffst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_chinasawoffst",
+			"default_value" : 1
+		}
+	]
+}

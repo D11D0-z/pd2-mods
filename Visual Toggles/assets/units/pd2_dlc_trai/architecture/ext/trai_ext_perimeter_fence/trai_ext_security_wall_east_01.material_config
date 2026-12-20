@@ -1,0 +1,49 @@
+<materials version="3">
+	<material name="mat_ext_concrete_walls" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_walls/trai_int_cast_concrete_df" />
+		<bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_walls/trai_int_cast_concrete_nm" />
+	</material>
+	<material name="mat_steel" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_prop_runway_fence_df" />
+	</material>
+	<material name="mat_razorwire" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF" version="2">
+		<diffuse_texture file="units/payday2/props/air_prop_runway_fence/air_texture_razorwire_df" />
+		<variable name="alpha_ref" type="scalar" value="0.461" />
+	</material>
+	<material name="mat_chainlink" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+		<diffuse_texture file="units/world/props/shared_textures/fence_tile_df" />
+		<bump_normal_texture file="units/world/props/shared_textures/fence_tile_nm" />
+		<variable name="alpha_ref" type="scalar" value="0.39400002360344" />
+	</material>
+	<material name="mat_il" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" version="2">
+		<diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_df" />
+		<bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_nm" />
+		<self_illumination_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_il" />
+		<variable name="il_multiplier" type="scalar" value="identity" />
+	</material>
+	<material name="mat_heliport_light" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_df" />
+		<bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_heliport_light_nm" />
+	</material>
+	<material name="mat_electric_box" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_street_electric_box_df" />
+		<bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/security_gate_details/trai_prop_street_electric_box_nm" />
+	</material>
+   <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_trai_metal_trim_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.40500001923647"/>
+    </material>
+	<material render_template="opacity:DIFFUSE_TEXTURE:OPACITY_FADE" name="mat_trai_dirt_trim" version="2">
+        <opacity_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_dirt_skirt_mask"/>
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_dirt_skirt_df"/>
+        <variable type="vector3" name="opacity_fade" value="10 2286 0"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_trai_leaks" version="2">
+        <opacity_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_decals_leaking_mask"/>
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_decals_leaking_df"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

@@ -1,0 +1,45 @@
+<materials version="3">
+    <material name="mat_floor_glossy" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/environment/cas_int/cas_corridors_employee/cas_int_corridor_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/environment/cas_int/cas_corridors_employee/cas_int_corridor_floor_01_nm"/>
+    </material>
+    <material name="mat_ceiling_lamps" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_ceiling_04_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_ceiling_04_nm"/>
+    </material>
+    <material name="mat_floor_bare" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_floor_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_floor_nm"/>
+    </material>
+    <material name="mat_floor_carpet" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/architecture/off_int_fbi/off_int_fbi_floor_carpet_df"/>
+        <bump_normal_texture file="units/payday2/architecture/off_int_fbi/off_int_fbi_floor_carpet_nm"/>
+    </material>
+    <material name="mat_floor_marble" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_floor_04_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_floor_04_nm"/>
+    </material>
+    <material name="mat_floor_rubber" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_c_int_floor_a_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_c_int_floor_a_nm"/>
+    </material>
+    <material name="mat_stairs_marble" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/environment/cas_int/cas_floor/cas_int_01_b_casino_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/environment/cas_int/cas_floor/cas_int_01_b_nm"/>
+    </material>
+    <material name="mat_wall_bare" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_wall_06a_df"/>
+    </material>
+    <material name="mat_wall_ceramic" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_floor_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_floor_02_nm"/>
+    </material>
+    <material name="mat_wall_marble" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_ext_wall_nm"/>
+    </material>
+    <material name="mat_wall_stucco" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_wall_07_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_wall_07_nm"/>
+    </material>
+</materials>

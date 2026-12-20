@@ -1,0 +1,83 @@
+{
+	"menu_id" : "wac_menu_spec_ove9000",
+	"parent_menu_id" : "wac_menu_spec",
+	"title" : "bm_w_saw",
+	"items" : [
+		{
+			"title" : "bm_wp_saw_body_silent",
+			"id" : "text_bm_wp_saw_body_silent",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ove9ksilentmotor",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ove9ksilentmotor",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_saw_body_speed",
+				"wac_replace_stndrec_title"
+			],
+			"value" : "replace_ove9ksilentmotor",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_saw_body_speed",
+			"id" : "text_bm_wp_saw_body_speed",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ove9kbainmotor",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ove9kbainmotor",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_saw_body_silent",
+				"wac_replace_stndrec_title"
+			],
+			"value" : "replace_ove9kbainmotor",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_saw_m_blade_durable",
+			"id" : "text_bm_wp_saw_m_blade_durable",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ovk9kdurableblade",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ovk9kdurableblade",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_saw_m_blade_sharp",
+				"bm_wp_g18c_m_mag_17rnd"
+			],
+			"value" : "replace_ovk9kdurableblade",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_saw_m_blade_sharp",
+			"id" : "text_bm_wp_saw_m_blade_sharp",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ovk9ksharpblade",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ovk9ksharpblade",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_saw_m_blade_durable",
+				"bm_wp_g18c_m_mag_17rnd"
+			],
+			"value" : "replace_ovk9ksharpblade",
+			"default_value" : 1
+		}
+	]
+}

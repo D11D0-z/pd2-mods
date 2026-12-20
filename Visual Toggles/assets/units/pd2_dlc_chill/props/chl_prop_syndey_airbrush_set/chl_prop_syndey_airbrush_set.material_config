@@ -1,0 +1,21 @@
+<materials version="3">
+    <material name="mat_compressor" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_syndey_airbrush_set/chl_prop_syndey_airbrush_set_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_syndey_airbrush_set/chl_prop_syndey_airbrush_set_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_syndey_airbrush_set/chl_prop_syndey_airbrush_set_gsma"/>
+    </material>
+    <material name="mat_compressor_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture  file="units/pd2_dlc_chill/props/chl_prop_syndey_airbrush_set/chl_prop_syndey_airbrush_set_df" mip="1" />
+        <bump_normal_texture  file="units/pd2_dlc_chill/props/chl_prop_syndey_airbrush_set/chl_prop_syndey_airbrush_set_nm" mip="1" />
+    </material>
+    <material name="mat_glass" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:OPACITY_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_syndey_airbrush_set/glass_clear_default_df"/>
+        <opacity_texture file="units/pd2_dlc_chill/props/chl_prop_syndey_airbrush_set/glass_clear_default_op"/>
+    </material>
+    <material name="mat_glass_lod" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:OPACITY_TEXTURE" version="2">
+        <diffuse_texture  file="units/pd2_dlc_chill/props/chl_prop_syndey_airbrush_set/glass_clear_default_df" mip="1" />
+        <opacity_texture  file="units/pd2_dlc_chill/props/chl_prop_syndey_airbrush_set/glass_clear_default_op" mip="1" />
+        <variable value="0" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

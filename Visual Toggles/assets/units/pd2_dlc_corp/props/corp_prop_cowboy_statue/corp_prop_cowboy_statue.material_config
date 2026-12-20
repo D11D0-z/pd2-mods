@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_corp_prop_cowboy_statue" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/props/corp_prop_cowboy_statue/corp_prop_cowboy_statue_df"/>
+        <material_texture file="units/pd2_dlc_corp/props/corp_prop_cowboy_statue/corp_prop_cowboy_statue_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/props/corp_prop_cowboy_statue/corp_prop_cowboy_statue_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_corp_prop_cowboy_statue_lod1" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/props/corp_prop_cowboy_statue/corp_prop_cowboy_statue_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/props/corp_prop_cowboy_statue/corp_prop_cowboy_statue_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_corp/props/corp_prop_cowboy_statue/corp_prop_cowboy_statue_gsma"/>
+    </material>
+</materials>

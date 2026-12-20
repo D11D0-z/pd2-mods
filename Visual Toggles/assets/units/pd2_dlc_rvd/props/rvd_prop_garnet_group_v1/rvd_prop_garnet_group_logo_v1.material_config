@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_garnet_group_text_logo" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_garnet_group_v1/rvd_prop_garnet_group_logo_v1_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/props/rvd_prop_garnet_group_v1/rvd_prop_garnet_group_logo_v1_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_garnet_group_v1/rvd_prop_garnet_group_logo_v1_gsma"/>
+    </material>
+</materials>

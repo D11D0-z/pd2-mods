@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2" name="mat_door_brass">
+        <diffuse_texture file="units/pd2_dlc1/architecture/hcm_f_ext/hcm_f_ext_door_double_a_df"/>
+        <bump_normal_texture file="units/pd2_dlc1/architecture/hcm_f_ext/hcm_f_ext_door_double_a_nm"/>
+    </material>
+    <material name="mat_door_glass" src="GLOBAL" version="2" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE">
+        <variable value="0 1 0.66999995708466" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/pd2_dlc1/architecture/hcm_f_ext/hcm_f_door_double_a_glass_op"/>
+        <diffuse_texture file="units/pd2_dlc1/architecture/hcm_f_ext/hcm_f_door_double_a_glass_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+    </material>
+</materials>

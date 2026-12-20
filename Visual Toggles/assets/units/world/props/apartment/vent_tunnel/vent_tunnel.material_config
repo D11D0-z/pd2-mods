@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="vent_tunnel" decal_material="metal_hollow" version="2" render_template="generic:DIFFUSE_TEXTURE:INSTANCED">
+        <diffuse_texture file="units/world/props/apartment/vent_tunnel/vent_tunnel_df"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only:INSTANCED" version="2"/>
+</materials>

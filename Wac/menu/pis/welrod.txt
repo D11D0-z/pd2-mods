@@ -1,0 +1,15 @@
+{
+	"menu_id" : "wac_menu_pis_welrod",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_welrod",
+	"items" : [
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_welrod_keep_barrel",
+			"title" : "wac_replace_uniquebarrel_title",
+			"callback" : "callback_toggle_replace_welrod_keep_barrel",
+			"value" : "replace_welrod_keep_barrel",
+			"default_value" : false
+		}
+	]
+}

@@ -1,0 +1,5 @@
+<materials version="3">
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_lcm_b_backdrop_01">
+        <diffuse_texture file="units/payday2/architecture/lcm_b/lcm_b_backdrop_01_df"/>
+    </material>
+</materials>

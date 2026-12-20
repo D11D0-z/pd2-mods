@@ -1,0 +1,7 @@
+<materials version="3">
+    <material name="mat_motel_aircon_out" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_aircon_out_df"/>
+        <bump_normal_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_aircon_out_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

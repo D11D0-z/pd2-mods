@@ -1,0 +1,17 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_lxy_wall_machine" version="2">
+        <diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_wall_machine_df"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_wall_machine_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_lxy_wall_machine_controlroom" version="2">
+        <diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_wall_machine_controlroom_df"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_wall_machine_controlroom_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_lxy_tanks" version="2">
+        <diffuse_texture file="units/pd2_dlc_shoutout_raid/props/gen_prop_container_a_vault_seq/gen_prop_container_vault_exhaust_df"/>
+    </material>
+    <material render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" name="mat_lxy_tank_text" version="2">
+        <diffuse_texture file="units/pd2_dlc_fish/architecture/lxy_server_racks_stand/lxy_server_racks_stand_exhaust_text_df"/>
+        <variable type="scalar" name="intensity" value="searchlight"/>
+    </material>
+</materials>

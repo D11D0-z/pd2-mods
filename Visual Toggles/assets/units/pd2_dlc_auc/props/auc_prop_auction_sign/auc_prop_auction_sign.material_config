@@ -1,0 +1,7 @@
+<materials version="3">
+    <material name="mat_auction" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_auction_sign/mat_auction_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/props/auc_prop_auction_sign/mat_auction_nm"/>
+        <material_texture file="units/pd2_dlc_auc/props/auc_prop_auction_sign/mat_auction_gsma"/>
+    </material>
+</materials>

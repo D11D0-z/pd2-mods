@@ -1,0 +1,41 @@
+<materials version="3" group="trai_main_wagon">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="trai_prop_main_wagon_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/vehicles/trai_vehicle_main_wagon/trai_vehicle_main_wagon_green_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/vehicles/trai_vehicle_main_wagon/trai_vehicle_main_wagon_nm"/>
+        <material_texture file="units/pd2_dlc_trai/vehicles/trai_vehicle_main_wagon/trai_vehicle_main_wagon_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="trai_prop_main_wagon_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/vehicles/trai_vehicle_main_wagon/trai_vehicle_main_wagon_undercarriage_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/vehicles/trai_vehicle_main_wagon/trai_vehicle_main_wagon_undercarriage_nm"/>
+        <material_texture file="units/pd2_dlc_trai/vehicles/trai_vehicle_main_wagon/trai_vehicle_main_wagon_undercarriage_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" version="2" name="mat_bnk_int_wall_1">
+        <diffuse_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_df"/>
+        <bump_normal_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_garage_lamp" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/props/bor_prop_garage_lamp/bor_prop_garage_lamp_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/props/bor_prop_garage_lamp/bor_prop_garage_lamp_nm"/>
+        <material_texture file="units/pd2_dlc_born/props/bor_prop_garage_lamp/bor_prop_garage_lamp_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_garage_lamp_lights" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_long_lamp/gen_prop_long_lamp_df"/>
+        <bump_normal_texture file="units/payday2/props/gen_prop_long_lamp/gen_prop_long_lamp_nm"/>
+    </material>
+    <material render_template="effect:DIFFUSE0_TEXTURE" name="mat_garage_lamp_il" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_long_lamp/gen_prop_long_lamp_il"/>
+        <variable type="scalar" name="intensity" value="dimlight"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DOUBLE_SIDED:VIEW_ANGLE_FALLOFF_OP" name="mat_garage_lamp_glow" version="2">
+        <diffuse_texture file="units/payday2/props/gen_prop_long_lamp/gen_prop_long_lamp_glow_v3_df"/>
+        <variable type="scalar" name="intensity" value="searchlight"/>
+        <variable type="scalar" name="falloff_exp" value="0.3100999891758"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_outline" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="1.0 0.5 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+        <variable type="scalar" name="contour_distance" value="300"/>
+    </material>
+</materials>

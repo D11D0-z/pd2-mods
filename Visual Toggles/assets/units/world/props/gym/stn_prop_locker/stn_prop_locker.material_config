@@ -1,0 +1,7 @@
+<materials version="3">
+    <material decal_material="sheet_metal" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2" name="stn_prop_locker">
+        <bump_normal_texture file="units/world/props/gym/stn_prop_locker/stn_prop_locker_nm"/>
+        <diffuse_texture file="units/world/props/gym/stn_prop_locker/stn_prop_locker_df"/>
+        <variable type="scalar" name="glossiness_control" value="0.41000001947396"/>
+    </material>
+</materials>

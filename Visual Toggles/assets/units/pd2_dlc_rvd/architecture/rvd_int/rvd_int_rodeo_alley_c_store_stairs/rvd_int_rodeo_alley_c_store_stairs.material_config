@@ -1,0 +1,66 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_rvd_baseboard" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm_e_ext/hcm_e_ext_bottom_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_e_ext/hcm_e_ext_bottom_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rvd_c_store_floor_tile" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_int_rodeo_alley_c_store_stairs/rvd_int_stone_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_tiles_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_tiles_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_rvd_handrail" version="2">
+        <diffuse_texture file="units/pd2_dlc_run/architecture/run_int_store_fronts/run_int_pizza_store_dark_wood_v2_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_rvd_planks" version="2">
+        <diffuse_texture file="units/world/architecture/suburbia/textures/wooden_deck_df"/>
+        <bump_normal_texture file="units/world/architecture/suburbia/textures/wooden_deck_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rvd_stairs" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_stone_wall/rvd_ext_store_gate_frame_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_stone_wall/rvd_ext_store_gate_frame_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_rvd_store_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_int_rodeo_alley_c_store_stairs/rvd_int_rodeo_alley_c_store_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_int_rodeo_alley_c_store_stairs/rvd_int_rodeo_alley_c_store_concrete_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_rvd_store_door_shutters" version="2">
+        <diffuse_texture file="units/payday2/props/lcm_prop_securitydoor/lcm_prop_securitydoor_01_df"/>
+        <bump_normal_texture file="units/payday2/props/lcm_prop_securitydoor/lcm_prop_securitydoor_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rvd_store_plaster" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rp_rvd_ext_building_backdrop_white_mortar_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rp_rvd_ext_building_backdrop_white_mortar_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rvd_wood_crown_molding" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_int_rodeo_alley_c_store_stairs/rvd_int_composite_wood_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_int_rodeo_alley_c_store_stairs/rvd_int_composite_wood_nm"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" name="mat_rvd_ext_bottom" src="GLOBAL">
+        <diffuse_texture file="units/payday2/architecture/hcm_e_ext/hcm_e_ext_bottom_df"/>
+        <bump_normal_texture file="units/payday2/architecture/hcm_e_ext/hcm_e_ext_bottom_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rvd_c_store_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_stone_wall/rvd_ext_store_wall_v2_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_stone_wall/rvd_ext_store_wall_v2_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_rvd_handrail_support" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_int_rodeo_alley_c_store_stairs/rvd_int_handrail_support_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_int_rodeo_alley_c_store_stairs/rvd_int_handrail_support_nm"/>
+    </material>
+    <material name="mat_frosted_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_FADE_TO_SOLID" version="2" decal_material="glass">
+        <opacity_texture file="units/pd2_dlc_flat/props/flt_prop_apartment_glass/flt_prop_apartment_glass_op"/>
+        <diffuse_texture file="units/payday2/architecture/air_glass/air_glass_a_df"/>
+        <bump_normal_texture file="units/payday2/architecture/air_glass/air_glass_a_nm"/>
+        <reflection_texture file="units/payday2/cubemaps/cubemap_window_weak_df" type="cubemap"/>
+        <variable type="vector3" name="fresnel_settings" value="1.789999961853 0.75 0.28000000119209"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="3346 10000 0"/>
+    </material>
+    <material name="mat_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" version="2" src="GLOBAL">
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.66999995708466"/>
+        <opacity_texture file="units/payday2/architecture/hcm_e_ext/hcm_e_glass_op"/>
+        <diffuse_texture file="units/payday2/architecture/hcm_e_ext/hcm_e_glass_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="0 2500 0"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

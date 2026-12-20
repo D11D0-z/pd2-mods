@@ -1,0 +1,17 @@
+<materials version="3">
+    <material name="dmg_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/payday2/architecture/lcm/lcm_glass_df"/> 
+		<opacity_texture file="units/payday2/architecture/lcm/lcm_glass_op"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+    <material name="glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE">
+      <variable value="2 1 0.59999996423721" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_small_dark_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_blue_df"/>
+        <reflection_texture file="environments/cubemaps/cubemap_hospital_01" type="cubemap"/>
+    </material>
+    <material name="bookshelf" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/world/props/suburbia_bookshelf/suburbia_bookshelf_df"/>
+        <bump_normal_texture file="units/world/props/suburbia_bookshelf/suburbia_bookshelf_nm"/>
+    </material>
+</materials> 

@@ -1,0 +1,24 @@
+<materials version="3">
+    <material name="mat_chl_ceilinglamp_add" version="2" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE">
+        <diffuse_texture file="units/world/architecture/suburbia/textures/add_df"/>
+        <variable value="identity" type="scalar" name="intensity"/>
+    </material>
+    <material name="mat_chl_interior_props" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/world/architecture/suburbia/textures/interior_props_df"/>
+    </material>
+    <material name="mat_chl_livingroom_bar" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/world/architecture/suburbia/cellar_bar_df" mip="1"/>
+        <bump_normal_texture file="units/world/architecture/suburbia/cellar_bar_nm"/>
+    </material>
+    <material name="mat_chl_int_bar_carpet" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_v2/bnk_int_part_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_v2/bnk_int_part_01_nm"/>
+    </material>
+    <material name="mat_chl_carpet_trim" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_v2/chl_int_bar_trim_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_v2/chl_int_bar_trim_nm"/>
+    </material>
+	<material name="mat_chl_int_bar_ao" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_bar_v2/chl_int_bar_ao_plane_df" mip="1"/>
+    </material>
+</materials>

@@ -1,0 +1,16 @@
+<materials version="3">
+    <material name="mat_control_console" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/props/bry_prop_control_console/bry_prop_control_screen_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/props/bry_prop_control_console/bry_prop_control_screen_nm"/>
+    </material>
+    <material name="mat_control_railings" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/architecture/are_lobby/are_lobby_railings_df"/>
+    </material>
+    <material name="mat_ares_hades" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/props/bry_prop_control_console/bry_prop_control_console_screen_bg_df"/>
+        <self_illumination_texture file="units/pd2_dlc_berry/props/bry_prop_control_console/bry_prop_control_console_screen_bg_df"/>
+        <variable value="identity" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mat_demeter_chronos" render_template="generic" version="2"/>
+    <material name="mat_zues_poseidon" render_template="generic" version="2"/>
+</materials>

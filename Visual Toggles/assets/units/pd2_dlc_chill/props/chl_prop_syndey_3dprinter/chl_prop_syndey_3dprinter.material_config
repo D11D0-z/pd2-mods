@@ -1,0 +1,24 @@
+<materials version="3">
+    <material name="mat_glass" decal_material="glass_breakable" version="2" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID">
+        <variable value="1.9699999094009 0.77999997138977 1" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_small_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable value="10000 10000 0" type="vector3" name="opacity_fade_to_solid"/>
+    </material>
+    <material name="mat_glass_lod" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:OPACITY_TEXTURE" version="2">
+        <diffuse_texture  file="units/pd2_dlc_chill/props/chl_prop_syndey_3dprinter/glass_clear_default_df" mip="1" />
+        <opacity_texture  file="units/pd2_dlc_chill/props/chl_prop_syndey_3dprinter/glass_clear_default_op" mip="1" />
+        <variable value="0" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_printer" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_syndey_3dprinter/chl_prop_syndey_3dprinter_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_syndey_3dprinter/chl_prop_syndey_3dprinter_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_syndey_3dprinter/chl_prop_syndey_3dprinter_gsma"/>
+    </material>
+    <material name="mat_printer_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture  file="units/pd2_dlc_chill/props/chl_prop_syndey_3dprinter/chl_prop_syndey_3dprinter_df" mip="1" />
+        <bump_normal_texture  file="units/pd2_dlc_chill/props/chl_prop_syndey_3dprinter/chl_prop_syndey_3dprinter_nm" mip="1" />
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

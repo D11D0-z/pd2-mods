@@ -1,0 +1,15 @@
+<materials version="3">
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:VERTEX_COLOR" name="mat_sign_logo" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_emblem_decal_df"/>
+        <opacity_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_emblem_decal_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_emblem_decal_nm" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:VERTEX_COLOR" name="mat_sign_text" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_df"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_gsma"/>
+    </material>
+    <material name="mat_pex_ext_text_policia_federal" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_text_policia_federal_df" />
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

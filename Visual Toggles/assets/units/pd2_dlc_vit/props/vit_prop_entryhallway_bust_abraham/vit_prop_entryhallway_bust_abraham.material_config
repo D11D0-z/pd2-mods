@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_bust_abraham" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_entryhallway_bust_abraham/vit_prop_entryhallway_bust_abraham_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_entryhallway_bust_abraham/vit_prop_entryhallway_bust_abraham_nm"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_entryhallway_bust_abraham/vit_prop_entryhallway_bust_abraham_gsma"/>
+    </material>
+</materials>

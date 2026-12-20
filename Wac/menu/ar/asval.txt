@@ -1,0 +1,60 @@
+{
+	"menu_id" : "wac_menu_ar_asval",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_asval",
+	"items" : [
+		{
+			"title" : "bm_wp_asval_b_proto",
+			"id" : "text_bm_wp_asval_b_proto",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_asvalprotob",
+			"title" : "",
+			"callback" : "callback_toggle_replace_asvalprotob",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_asvalprotob",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "wac_replace_usestnd_title",
+			"id" : "text_wac_replace_usestnd_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_asvalstock",
+			"title" : "",
+			"callback" : "callback_toggle_replace_asvalstock",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_ak_s_folding",
+				"bm_wp_asval_s_solid",
+				"bm_wp_baka_s_standard"
+			],
+			"value" : "replace_asvalstock",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_asvalsingle",
+			"title" : "wac_replace_singlefire_title",
+			"description" : "wac_singlefiremode_desc",
+			"callback" : "callback_toggle_replace_asvalsingle",
+			"value" : "replace_asvalsingle",
+			"default_value" : false
+		}
+	]
+}

@@ -1,0 +1,41 @@
+<materials version="3">
+    <material name="mat_mus_int_lab_door_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_int_lab/mus_int_lab_door_01_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_int_lab/mus_int_lab_door_01_nm"/>
+    </material>
+    <material name="mat_mus_int_lab_door_01_cubemap" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_int_lab/mus_int_lab_door_01_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_int_lab/mus_int_lab_door_01_nm"/>
+    </material>
+    <material name="mat_mus_int_lab_basement_door_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_1WEIGHT" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_int_lab/mus_int_lab_basement_door_01_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_int_lab/mus_int_lab_door_01_nm"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_1WEIGHT" name="mat_mus_int_lab_basement_door_01_cubemap">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_int_lab/mus_int_lab_basement_door_01_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_int_lab/mus_int_lab_door_01_nm"/>
+    </material>
+    <material name="hud_brackets" render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/gui/gui_brackets_df"/>
+        <variable value="identity" type="scalar" name="intensity"/>
+        <variable value="1" type="scalar" name="falloff_exp"/>
+    </material>
+    <material name="mtr_lockpick" render_template="effect:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/gui/lockpick_indicator_df"/>
+        <variable value="identity" type="scalar" name="intensity"/>
+        <variable value="1" type="scalar" name="falloff_exp"/>
+    </material>
+    <material name="mtr_saw" render_template="effect:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/gui/sawblade_indicator_df"/>
+        <variable value="identity" type="scalar" name="intensity"/>
+        <variable value="2" type="scalar" name="falloff_exp"/>
+        <variable value="3 0 0" type="vector3" name="uv0_speed"/>
+    </material>
+    <material version="2" unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_contour">
+        <diffuse_texture file="units/white_df"/>
+        <variable value="0 1 0" type="vector3" name="contour_color"/>
+        <variable value="1" type="scalar" name="contour_opacity"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

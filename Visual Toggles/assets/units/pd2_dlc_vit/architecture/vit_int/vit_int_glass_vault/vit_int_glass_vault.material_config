@@ -1,0 +1,50 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_vault" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/tilling_textures/generic_painted_wall/vit_generic_painted_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/tilling_textures/generic_painted_wall/vit_generic_painted_wall_nm"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/tilling_textures/generic_painted_wall/vit_generic_painted_wall_gsma"/>
+    </material>
+    <material name="mat_light_plane" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DOUBLE_SIDED:VIEW_ANGLE_FALLOFF_OP" version="2" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_glass_df"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="scalar" name="falloff_exp" value="0.5"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_concrete_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_screen" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_control_screen_df"/>
+        <self_illumination_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_control_screen_il"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+        <variable type="scalar" name="il_bloom" value="0.56200002669357"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_concrete_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" name="mat_alpha_grid" version="2">
+        <diffuse_texture file="units/pd2_dlc_bph/architecture/bph_ext/ext_textures/bph_ext_grid_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bph/architecture/bph_ext/ext_textures/bph_ext_grid_floor_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.046000002184883"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" name="mat_glass" version="2">
+        <variable type="vector3" name="fresnel_settings" value="1.5599999427795 0.62999999523163 1"/>
+        <opacity_texture file="units/glass/window_glass/windows_op_frosted glass_op" mip="1"/>
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_window_01_df"/>
+        <reflection_texture file="environments/cubemaps/cube_red_01" type="cubemap"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="gensec" version="2">
+        <diffuse_texture file="units/pd2_indiana/props/mus_prop_exhibit_display_set/mus_prop_exhibit_display_sign_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_panel" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_control_screen_df"/>
+    </material>
+    <material render_template="generic:VERTEX_COLOR" name="blinn8" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:VERTEX_COLOR" name="mat_ceiling" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_ceiling_df"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/vit_int/vit_int_glass_vault/vit_int_glass_vault_ceiling_gsma"/>
+    </material>
+</materials>

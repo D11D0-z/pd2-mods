@@ -1,0 +1,60 @@
+<materials version="3">
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:VERTEX_COLOR" name="mat_concrete_piece" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_concrete_piece_01_df"/>
+        <opacity_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_concrete_piece_01_op"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_concrete_piece_01_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_asphalt" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_road_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_road_01_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_road_01_gsma"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_asphalt_rough_broken_df"/>
+        <normal_layer0_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_asphalt_rough_broken_nm"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_asphalt_rough_broken_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SIMPLE_TINT" name="mat_grass" version="2">
+        <diffuse_texture file="units/world/vegetation/ground_grass/ground_grass_df"/>
+        <variable type="vector3" name="tint_color" value="0.76377952098846 0.76377952098846 0.76377952098846"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_pavement" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_concrete_slabs_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_concrete_slabs_01_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_concrete_slabs_01_gsma"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_concrete_slabs_blend_01_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pavement_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_concrete_slabs_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_concrete_slabs_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_concrete_slabs_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pavement_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_pavement_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_pavement_01_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_pavement_01_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:SIMPLE_TINT:VERTEX_COLOR" name="mat_road_markings" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_road_markings_df"/>
+        <opacity_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_road_markings_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/ext_textures/pex_ext_road_markings_mask"/>
+        <variable type="vector3" name="tint_color" value="1 1 1"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE" name="mat_road_decal_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_asphalt_decals_df"/>
+        <opacity_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_asphalt_decals_op"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_asphalt_decals_nm"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:OPACITY_TEXTURE:VERTEX_COLOR" name="mat_skidmarks_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_asphalt_skidmark_01_df"/>
+        <opacity_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_asphalt_skidmark_01_op"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_pavement_tiles_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_pavement_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_pavement_02_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/ext/pex_ext_pavement/pex_ext_pavement_02_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_stairs" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_sidewalk_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_sidewalk_tiles_nm"/>
+        <material_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_sidewalk_tiles_gsma"/>
+    </material>
+</materials>

@@ -1,0 +1,5 @@
+<materials version="3">
+    <material name="door_toilet" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/world/architecture/bank/bank_door_toilet/toilet_door_df"/>
+    </material>
+</materials>

@@ -1,0 +1,16 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-no-sound-muffle", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-no-sound-muffle.json" } } ],
+	"name" : "No Flashbang Ringing",
+	"description" : "Stops the flashbanging 'tinnitus' ringing effect",
+	"author" : "",
+	"contact" : "",
+	"version" : "0.1",	
+	"blt_version" : 2,
+	"color" : "255 128 0",
+	"hooks" : [
+		{
+			"hook_id" : "lib/units/beings/player/playerdamage",
+			"script_path" : "playerdamage.lua"
+		}
+	]
+}

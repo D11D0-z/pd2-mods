@@ -1,0 +1,17 @@
+<materials version="3">
+	<material name="mat_metal" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_trashcan_metal/rvd_prop_trashcan_metal_df" />
+		<material_texture file="units/pd2_dlc_rvd/props/rvd_prop_trashcan_metal/rvd_prop_trashcan_metal_gsma" />
+		<bump_normal_texture file="units/pd2_dlc_rvd/props/rvd_prop_trashcan_metal/rvd_prop_trashcan_metal_nm" />
+	</material>
+	<material name="mat_trashcan_inside" render_template="generic:VERTEX_COLOR" version="2" />
+	<material name="mat_metal_dark" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_trashcan_metal/rvd_prop_trashcan_metal_side_df" />
+		<material_texture file="units/pd2_dlc_rvd/props/rvd_prop_trashcan_metal/rvd_prop_trashcan_metal_gsma" />
+	</material>
+	<material name="mat_metal_no_normal" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_trashcan_metal/rvd_prop_trashcan_metal_side_df" />
+		<material_texture file="units/pd2_dlc_rvd/props/rvd_prop_trashcan_metal/rvd_prop_trashcan_metal_gsma" />
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

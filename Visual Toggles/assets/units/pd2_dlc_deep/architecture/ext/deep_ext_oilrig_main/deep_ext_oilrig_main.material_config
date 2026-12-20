@@ -1,0 +1,100 @@
+<materials version="3">
+	<material name="mat_metal_painted" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP" src="GLOBAL" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_red_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_nm" />
+		<variable name="blend_control" type="vector3" value="0.20999999344349 0.5 0" />
+		<variable name="glossiness_control" type="scalar" value="0.46400002203882" />
+		<diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df" />
+		<diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask" />
+	</material>
+	<material name="mat_metal_painted_white" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_nm" />
+		<variable name="blend_control" type="vector3" value="0.42500001192093 1 0" />
+		<variable name="glossiness_control" type="scalar" value="0.03" />
+		<diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df" />
+		<diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask" />
+	</material>
+	<material name="mat_decal_water_line" render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_water_line_decal_01/deep_water_line_decal_01_dcd" />
+		<opacity_texture file="units/pd2_dlc_deep/architecture/textures/deep_water_line_decal_01/deep_water_line_decal_01_op" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_water_line_decal_01/deep_water_line_decal_01_nm" />
+	</material>
+	<material name="mat_diamond_plate" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_nm" />
+		<variable name="glossiness_control" type="scalar" value="0.091000004322268" />
+		<variable name="blend_control" type="vector3" value="0.5 1 0" />
+		<diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_dirty_df" />
+		<diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_diamond_plate_01/deep_diamond_plate_01_mask" />
+	</material>
+	<material name="mat_dirt_decal" render_template="opacity:DIFFUSE_TEXTURE:OPACITY_FADE" version="2">
+		<opacity_texture file="units/pd2_dlc_deep/architecture/textures/deep_dirt_corner_decal_01/deep_dirt_corner_decal_01_op" />
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_dirt_corner_decal_01/deep_dirt_corner_decal_01_df" />
+		<variable name="opacity_fade" type="vector3" value="60 2400 0" />
+	</material>
+	<material name="mat_metal_corrugated_01" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_corrugated_01/deep_metal_corrugated_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_corrugated_01/deep_metal_corrugated_01_nm" />
+		<variable name="glossiness_control" type="scalar" value="0.21500001021195" />
+		<variable name="blend_control" type="vector3" value="0.5 1 0" />
+		<diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_corrugated_01/deep_metal_corrugated_01_dirt_df" />
+		<diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_corrugated_01/deep_metal_corrugated_01_mask" />
+	</material>
+	<material name="mat_metal_grating" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GSMA_TEXTURE:NORMALMAP:OPACITY_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_grating_01/deep_metal_grating_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_grating_01/deep_metal_grating_01_nm" />
+		<variable name="alpha_ref" type="scalar" value="0.21000000997446" />
+		<opacity_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_grating_01/deep_metal_grating_01_op" />
+		<material_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_grating_01/deep_metal_grating_01_gsma" />
+	</material>
+	<material name="mat_puddle_decal" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE" version="2">
+		<variable name="fresnel_settings" type="vector3" value="1.4599999189377 0 0.95999997854233" />
+		<opacity_texture file="units/pd2_dlc_deep/architecture/textures/deep_puddle_decal_01/deep_puddle_decal_01_mask" />
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_dirt_corner_decal_01/deep_dirt_corner_decal_01_df" />
+		<reflection_texture file="environments/cubemaps/cubemap_bank_01" type="cubemap" />
+		<variable name="opacity_fade" type="vector3" value="2833 10000 0" />
+	</material>
+	<material name="mat_metal" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/white_df" />
+	</material>
+	<material name="mat_floor_beams" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_des/architecture/des_int/des_int_floor_beams/des_int_metal_floor_beam_df" />
+		<bump_normal_texture file="units/pd2_dlc_des/architecture/des_int/des_int_floor_beams/des_int_metal_floor_beam_nm" />
+		<material_texture file="units/pd2_dlc_des/architecture/des_int/des_int_floor_beams/des_int_metal_floor_beam_gsma" />
+	</material>
+	<material name="mat_ceiling" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_metal_ceiling_df" />
+		<bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_metal_ceiling_nm" />
+		<material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_metal_ceiling_gsma" />
+	</material>
+	<material name="mat_trim_beams" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_nm" />
+	</material>
+	<material name="mat_mechanical_01" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_mechanical_01/deep_mechanical_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_mechanical_01/deep_mechanical_01_nm" />
+		<variable name="glossiness_control" type="scalar" value="0.025" />
+	</material>
+	<material name="mat_metal_pillars" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_metal_pillars_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_metal_pillars_nm" />
+		<material_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_metal_rusty_pillars_gsma" />
+		<reflection_texture global_texture="current_global_texture" type="cube" />
+		<diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_metal_rusty_pillars_df" />
+		<diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_metal_rusty_pillars_mask" />
+		<diffuse_layer2_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_metal_rusty_pillars_gsma" />
+		<variable name="blend_control" type="vector3" value="0.51999998092651 0.60000002384186 0" />
+	</material>
+	<material name="mat_trim_beams_01" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_trim_beams_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_trim_beams_01_nm" />
+		<material_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_trim_beams_01_gsma" />
+	</material>
+	<material name="mat_pillar_leak_decal" render_template="decal:DIFFUSE_TEXTURE:OPACITY_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_pillars_leak_decal_df" />
+		<opacity_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_pillars/deep_pillars_leak_decal_op" />
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

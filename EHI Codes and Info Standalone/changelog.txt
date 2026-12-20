@@ -1,0 +1,16 @@
+r5 (18. 10. 2026):
+VR: Trackers will appear on your wrist tablet
+
+r4 (12. 10. 2026):
+Lost in Transit: Added tracker for office code
+Lost in Transit: Added tracker for keygen panel
+
+r3 (03. 10. 2026):
+Code reorganization
+Under the Hammer: Fixed a possible crash on dropin
+
+r2 (27. 09. 2026):
+Fixed a crash when you are playing a heist with no codes or info
+
+r1 (26. 09. 2026):
+First Release

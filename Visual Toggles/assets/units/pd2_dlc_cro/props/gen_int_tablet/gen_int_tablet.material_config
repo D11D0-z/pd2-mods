@@ -1,0 +1,7 @@
+<materials version="3" group="gen_interactable_prop_ipad" >
+    <material name="iphone" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/pd2_dlc_cro/props/gen_int_tablet/iphone_black_df"/>
+        <self_illumination_texture file="units/pd2_dlc_cro/props/gen_int_tablet/iphone_il"/>
+        <variable value="sun" type="scalar" name="il_multiplier"/>
+    </material>
+</materials>

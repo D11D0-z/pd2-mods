@@ -1,0 +1,7 @@
+<materials version="3">
+    <material decal_material="glass_breakable" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_bathroom_mirror" version="2">
+        <diffuse_texture file="units/pd2_dlc_flat/props/flt_prop_bathroom_mirror/flt_prop_bathroom_mirror_df"/>
+        <bump_normal_texture file="units/pd2_dlc_flat/props/flt_prop_bathroom_mirror/flt_prop_bathroom_mirror_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.17400000826456"/>
+    </material>
+</materials>

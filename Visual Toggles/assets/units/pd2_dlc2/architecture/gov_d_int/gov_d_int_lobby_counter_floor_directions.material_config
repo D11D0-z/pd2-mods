@@ -1,0 +1,7 @@
+<materials version="3">
+    <material name="mat_counter_floor_directions" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_d_int_lobby_counter_floor_directions_df"/>
+        <variable value="0.11000000685453" type="scalar" name="alpha_ref"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_d_int/gov_d_int_lobby_counter_floor_directions_nm"/>
+    </material>
+</materials>

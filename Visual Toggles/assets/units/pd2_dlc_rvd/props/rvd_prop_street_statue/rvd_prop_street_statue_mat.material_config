@@ -1,0 +1,19 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_mortar" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_backdrop_building/rvd_ext_white_mortar_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/rvd_ext_backdrop_building/rvd_ext_white_mortar_nm"/>
+    </material>
+    <material name="mat_rvd_black_marble" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_marble_nm"/>
+    </material>
+    <material name="mat_rvd_props_statue_marble" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_street_statue/rvd_props_statue_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_marble_nm"/>
+    </material>
+    <material name="mtr_man" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_street_statue/statue_man_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/props/rvd_prop_street_statue/statue_man_nm"/>
+    </material>
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+</materials>

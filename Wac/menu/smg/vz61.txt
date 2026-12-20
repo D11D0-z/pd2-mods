@@ -1,0 +1,95 @@
+{
+	"menu_id" : "wac_menu_smg_vz61",
+	"parent_menu_id" : "wac_menu_smg",
+	"title" : "bm_w_scorpion",
+	"items" : [
+		{
+			"title" : "bm_wp_scorpion_g_ergo",
+			"id" : "text_bm_wp_scorpion_g_ergo",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_vz61ergo",
+			"title" : "",
+			"callback" : "callback_toggle_replace_vz61ergo",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_scorpion_g_wood",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_vz61ergo",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_scorpion_g_wood",
+			"id" : "text_bm_wp_scorpion_g_wood",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_vz61woodgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_vz61woodgrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_scorpion_g_ergo",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_vz61woodgrip",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_vz61extmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_vz61extmag",
+			"value" : "replace_vz61extmag",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_baka_s_standard",
+			"id" : "text_bm_wp_baka_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_vz61nost",
+			"title" : "",
+			"callback" : "callback_toggle_replace_vz61nost",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_scorpion_s_unfolded",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_vz61nost",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_scorpion_s_unfolded",
+			"id" : "text_bm_wp_scorpion_s_unfolded",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_vz61unfoldst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_vz61unfoldst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_s_standard",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_vz61unfoldst",
+			"default_value" : 1
+		}
+	]
+}

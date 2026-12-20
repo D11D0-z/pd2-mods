@@ -1,0 +1,10 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-consistent-damage-immunity", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-consistent-damage-immunity.json" } } ],
+    "name": "Consistent Damage Immunity",
+    "description": "Did you know that environmental damage such as tear gas and fire(not molotovs), can actually damage you through the damage immunity of both Anarchist and Armorer?\nDid you also know that Copycat doesn't have such issue?\nWell I found out about this and the inconsistency bothered me so now they all work like Copycat.",
+    "version": 1.0,
+    "author": "",
+    "hooks": [
+        {"hook_id": "lib/units/beings/player/playerdamage", "script_path": "mod.lua"}
+    ]
+}

@@ -1,0 +1,12 @@
+<materials version="3">
+    <material name="mat_chair" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_livingroom_chair_barcelona_single/chl_prop_livingroom_chair_barcelona_single_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_livingroom_chair_barcelona_single/chl_prop_livingroom_chair_barcelona_single_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_livingroom_chair_barcelona_single/chl_prop_livingroom_chair_barcelona_3seater_gsma"/>
+    </material>
+    <material name="mat_chair_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture  file="units/pd2_dlc_chill/props/chl_prop_livingroom_chair_barcelona_single/chl_prop_livingroom_chair_barcelona_single_df" mip="1" />
+        <bump_normal_texture  file="units/pd2_dlc_chill/props/chl_prop_livingroom_chair_barcelona_single/chl_prop_livingroom_chair_barcelona_single_nm" mip="1" />
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

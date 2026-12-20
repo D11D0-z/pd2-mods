@@ -1,0 +1,262 @@
+{
+	"menu_id" : "wac_menu_ar_g3",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_g3",
+	"items" : [
+		{
+			"title" : "bm_wp_g3_b_short",
+			"id" : "text_bm_wp_g3_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3barrelshort",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3barrelshort",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_g3_b_sniper"
+			],
+			"value" : "replace_g3barrelshort",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_aug_b_long",
+			"id" : "text_bm_wp_aug_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3barrel",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3barrel",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g3_b_short"
+			],
+			"value" : "replace_g3barrel",
+			"default_value" : 1
+		},
+		{
+			"title" : "wac_replace_stndb_title",
+			"id" : "text_wac_replace_stndb_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3barrel",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3barrel",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g3_b_short"
+			],
+			"value" : "replace_g3barrel",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_g3_b_sniper",
+			"id" : "text_bm_wp_g3_b_sniper",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3barreldmr",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3barreldmr",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_g3_b_short"
+			],
+			"value" : "replace_g3barreldmr",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_g3_fg_psg",
+			"id" : "text_bm_wp_g3_fg_psg",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3foregripprecision",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3foregripprecision",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g3_fg_railed",
+				"bm_wp_g3_fg_retro",
+				"bm_wp_g3_fg_retro_plastic",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_g3foregripprecision",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_g3_fg_railed",
+			"id" : "text_bm_wp_g3_fg_railed",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3foregriptactical",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3foregriptactical",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g3_fg_psg",
+				"bm_wp_g3_fg_retro",
+				"bm_wp_g3_fg_retro_plastic",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_g3foregriptactical",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_g3_fg_retro",
+			"id" : "text_bm_wp_g3_fg_retro",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3foregripwooden",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3foregripwooden",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g3_fg_psg",
+				"bm_wp_g3_fg_railed",
+				"bm_wp_g3_fg_retro_plastic",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_g3foregripwooden",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_g3_fg_retro_plastic",
+			"id" : "text_bm_wp_g3_fg_retro_plastic",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3handguardplastic",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3handguardplastic",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g3_fg_psg",
+				"bm_wp_g3_fg_railed",
+				"bm_wp_g3_fg_retro",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_g3handguardplastic",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_g3_g_sniper",
+			"id" : "text_bm_wp_g3_g_sniper",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3psg1grip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3psg1grip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g3_g_retro",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_g3psg1grip",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_g3_g_retro",
+			"id" : "text_bm_wp_g3_g_retro",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3retrogrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3retrogrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g3_g_sniper",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_g3retrogrip",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_g3_s_sniper",
+			"id" : "text_bm_wp_g3_s_sniper",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3sniperstock",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3sniperstock",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g3_s_wood",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_g3sniperstock",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_g3_s_wood",
+			"id" : "text_bm_wp_g3_s_wood",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_g3woodstock",
+			"title" : "",
+			"callback" : "callback_toggle_replace_g3woodstock",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_g3_s_sniper",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_g3woodstock",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_g3single",
+			"title" : "wac_replace_singlefire_title",
+			"description" : "wac_singlefiremode_desc",
+			"callback" : "callback_toggle_replace_g3single",
+			"value" : "replace_g3single",
+			"default_value" : false
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_g3psgforce",
+			"title" : "wac_replace_g3psgforce_title",
+			"callback" : "callback_toggle_replace_g3psgforce",
+			"value" : "replace_g3psgforce",
+			"default_value" : false
+		}
+	]
+}

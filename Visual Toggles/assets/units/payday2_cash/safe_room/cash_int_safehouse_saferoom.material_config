@@ -1,0 +1,120 @@
+<materials version="3">
+    <material name="mat_floodlight_cone" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_UVANIM:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/cash_light_rays_df"/>
+        <variable value="2" type="scalar" name="falloff_exp"/>
+        <variable value="match" type="scalar" name="intensity"/>
+        <variable value="0 0.05 0" type="vector3" name="uv0_speed"/>
+    </material>
+    <material name="mat_floodlight_spread" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:INTERSECTION_FADEOUT:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/cash_light_spread_df"/>
+        <variable value="identity" type="scalar" name="intensity"/>
+        <variable value="1" type="scalar" name="falloff_exp"/>
+        <variable value="200" type="scalar" name="fadeout_distance"/>
+    </material>
+    <material name="mat_floodlight_glow" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/light_glow_df"/>
+        <variable value="searchlight" type="scalar" name="intensity"/>
+        <variable value="1" type="scalar" name="falloff_exp"/>
+    </material>
+    <material name="mat_concrete" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/cash_concrete_bare_dirty_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/cash_concrete_bare_nm"/>
+    </material>
+    <material name="mtr_crate" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/mus_prop_exhibit_crate_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/mus_prop_exhibit_crate_nm"/>
+    </material>
+    <material name="mat_lootbag" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/gen_cs_trailer_lootbag_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/gen_cs_trailer_lootbag_nm"/>
+    </material>
+    <material name="mat_case" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/hardcase_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/hardcase_nm"/>
+    </material>
+    <material name="mat_table" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/air_prop_hangar_worktable_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/air_prop_hangar_worktable_nm"/>
+    </material>
+    <material name="mat_pedestal" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/material_pedestal_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/material_pedestal_nm"/>
+        <material_texture file="units/payday2_cash/safe_room/material_pedestal_gsma"/>
+    </material>
+    <material name="mtr_floodlight" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/floodlight_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/floodlight_nm"/>
+        <self_illumination_texture file="units/payday2_cash/safe_room/floodlight_il"/>
+        <variable value="monitor" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mtr_glass" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/payday2/glass/glass_clear_default_df"/>
+        <self_illumination_texture file="units/payday2/glass/glass_clear_default_df"/>
+        <variable value="dimlight" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mat_blend" render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/border_blend_df"/>
+        <opacity_texture file="units/payday2_cash/safe_room/border_blend_mask"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/cash_concrete_bare_nm"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/cash_concrete_bare_nm"/>
+    </material>
+    <material name="mat_dekal" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/pedestal_occlusion_df"/>
+        <variable value="0.82900005578995" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_dollar" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/100_dollar_bill_front_df"/>
+    </material>
+    <material name="mat_nailgun" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/str_prop_construction_nailgun_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/str_prop_construction_nailgun_nm"/>
+    </material>
+    <material name="mat_drill" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/drill_small_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/drill_small_nm"/>
+    </material>
+    <material name="mat_wpn_box" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/case_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/case_nm"/>
+    </material>
+    <material name="mat_markings" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/cash_markings_df"/>
+        <variable value="0.3870000243187" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_pipe" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/misc_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/misc_nm"/>
+    </material>
+    <material name="mat_noise_isolation" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/cash_noise_isolation_df"/>
+        <bump_normal_texture file="units/payday2_cash/safe_room/cash_noise_isolation_nm"/>
+    </material>
+    <material name="mat_noise_isolation_edge" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/cash_noise_isolation_df"/>
+    </material>
+    <material name="mat_mull" render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/cash_mull_df"/>
+        <variable value="dimlight" type="scalar" name="intensity"/>
+    </material>
+    <material name="mat_mull_light" render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/cash_mull_light_df"/>
+        <variable value="dimlight" type="scalar" name="intensity"/>
+    </material>
+    <material name="mat_mull_cash" render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/cash_mull_dollar_df"/>
+        <variable value="dimlight" type="scalar" name="intensity"/>
+    </material>
+    <material name="mat_cables" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2_cash/safe_room/cash_cables_df"/>
+    </material>
+    <material version="2" decal_material="water_puddle" name="oil_puddle" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE">
+        <variable value="1.3399999141693 0.81000000238419 0.28000000119209" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/world/brushes/puddle_oil/puddles_oil_df"/>
+        <diffuse_texture file="units/world/brushes/puddle_oil/puddles_oil_df"/>
+        <reflection_texture type="cubemap" file="environments/cubemaps/cubemap_street_01"/>
+    </material>
+    <material name="mtr_ak" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP">
+        <bump_normal_texture file="units/weapons/texture/ak_nm"/>
+        <diffuse_texture file="units/weapons/texture/ak_df"/>
+    </material>
+</materials>

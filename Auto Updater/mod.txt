@@ -1,0 +1,11 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-auto-updater", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-auto-updater.json" } } ],
+	"name" : "Auto Updater",
+	"author" : "",
+	"version" : "1",
+	"blt_version" : 2,
+	"priority" : 1000,
+	"hooks" : [
+		{ "hook_id" : "lib/entry", "script_path" : "auto_updater.lua" }
+	]
+}

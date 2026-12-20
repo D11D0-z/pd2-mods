@@ -1,0 +1,13 @@
+<materials version="3">
+    <material name="mat_teller" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_aru/props/aru_props_marble_bench/aru_marble_slate_df"/>
+    </material>
+    <material name="mat_panel_wood" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_aru/props/aru_props_marble_bench/aru_bench_panel_wood_df"/>
+        <bump_normal_texture file="units/pd2_dlc_aru/props/aru_props_marble_bench/aru_bench_panel_wood_nm"/>
+    </material>
+    <material name="mat_mulplanes" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/shadow_mullplan/shadow_mullplan_df"/>
+    </material>
+</materials>
+

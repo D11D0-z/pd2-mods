@@ -1,0 +1,25 @@
+<materials version="3">
+    <material name="mat_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP" decal_material="glass_breakable" version="2">
+        <variable type="vector3" name="fresnel_settings" value="1.0599999427795 0.78999996185303 1"/>
+        <opacity_texture file="units/glass/window_glass/windows_op_texture_03_op" mip="1"/>
+        <diffuse_texture file="units/glass/window_glass/window_glass_turcose_df" mip="1"/>
+        <reflection_texture file="environments/cubemaps/cubemap_bridge_01" type="cubemap"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_int_lab/mus_int_lab_curator_dividers_glass_nm" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_beams" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/mad_building_trims_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/mad_building_trims_01_nm" mip="2"/>
+        <material_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/mad_building_trims_01_gsma" mip="2"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_FADE" name="mat_frosted_glass" version="2">
+        <variable type="vector3" name="fresnel_settings" value="0 0 1"/>
+        <opacity_texture file="units/glass/window_glass/windows_op_frosted glass_op" mip="1"/>
+        <diffuse_texture file="units/glass/window_glass/window_glass_light_bluegreen_df" mip="1"/>
+        <reflection_texture file="units/pd2_dlc_dah/environments/cubemaps/cubemap_white_highlight_blurry" type="cubemap"/>
+        <variable type="vector3" name="opacity_fade" value="10 4000 0"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_int_lab/mus_int_lab_curator_dividers_glass_nm" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="gensec" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_int/sah_int_glass_partition/sah_prop_exhibit_display_sign_df" mip="1"/>
+    </material>
+</materials>

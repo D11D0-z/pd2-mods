@@ -1,0 +1,17 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-mental-breakdown", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-mental-breakdown.json" } } ],
+  "name": "Mental Breakdown",
+  "contact": "",
+  "version": "1.2.1",
+  "blt_version": 2,
+  "pre_hooks": [
+    { "hook_id": "lib/entry", "script_path": "src/init.lua" }
+  ],
+  "hooks": [
+    { "hook_id": "lib/tweak_data/blackmarket/weaponskinstweakdata", "script_path": "src/blackmarket-tweak.lua" },
+    { "hook_id": "lib/units/weapons/cosmeticsweaponbase", "script_path": "src/weapon-base.lua" },
+    { "hook_id": "lib/tweak_data/lootdroptweakdata", "script_path": "src/lootdrop-tweak.lua" },
+    { "hook_id": "lib/managers/localizationmanager", "script_path": "src/localization.lua" },
+    { "hook_id": "lib/tweak_data/dlctweakdata", "script_path": "src/dlc-tweak.lua" }
+  ]
+}

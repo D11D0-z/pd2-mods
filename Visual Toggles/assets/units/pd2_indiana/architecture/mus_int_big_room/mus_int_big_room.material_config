@@ -1,0 +1,61 @@
+<materials version="3">
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material name="mat_trim" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_int_big_room/mus_int_big_room_trim_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_int_big_room/mus_int_big_room_trim_nm"/>
+    </material>
+    <material name="mat_museum_01" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/test/gray_noise_df"/>
+    </material>
+    <material name="g_mcm_prop_garden_hedge_MAT" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_ext_courtyard/mcm_prop_garden_hedge_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_ext_courtyard/mcm_prop_garden_hedge_nm"/>
+        <variable value="0.18300001323223" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_court_windows" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_ext_courtyard/mus_ext_court_window_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_ext_courtyard/mus_ext_court_window_nm"/>
+    </material>
+    <material name="mat_courtyard_ground_concrete" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_ext_courtyard/mus_ext_courtyard_ground_concrete_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_ext_courtyard/mus_ext_courtyard_ground_concrete_nm"/>
+    </material>
+    <material name="mat_courtyard_ground_soil" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_ext_courtyard/mus_ext_courtyard_ground_soil_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_ext_courtyard/mus_ext_courtyard_ground_soil_nm"/>
+    </material>
+    <material name="mat_ornament_border" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_int_lobby/mus_int_lobby_ornate_border_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_int_lobby/mus_int_lobby_ornate_border_nm"/>
+    </material>
+    <material name="mat_glass" decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2">
+        <variable value="0 1 0.59999996423721" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_small_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_dark_df"/>
+        <reflection_texture type="cubemap" file="environments/cubemaps/cubemap_secret_stash_ext"/>
+    </material>
+    <material name="mat_court_windows_alpha" version="2" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_ext_courtyard/mus_ext_court_window_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_ext_courtyard/mus_ext_court_window_nm"/>
+        <variable value="0.120" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="mat_mus_int_hall_a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/int/mus_int_hall_a_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/int/mus_int_hall_a_nm"/>
+    </material>
+    <material name="mat_mus_int_hall_a_detail" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/int/mus_int_hall_a_detail_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/int/mus_int_hall_a_detail_nm"/>
+    </material>
+    <material name="mat_mus_int_hall_a_floor" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/int/mus_int_hall_a_floor_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/int/mus_int_hall_a_floor_nm"/>
+    </material>
+    <material name="mas_int_exhibit_floor" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/int/mus_int_exhibit_floor_df"/>
+    </material>
+    <material name="mat_mus_int_plaster" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/int/mus_int_plaster_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/int/mus_int_plaster_nm"/>
+    </material>
+</materials>

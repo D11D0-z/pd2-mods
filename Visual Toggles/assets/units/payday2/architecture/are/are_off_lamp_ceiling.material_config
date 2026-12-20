@@ -1,0 +1,9 @@
+<materials version="3">
+    <material name="mat_are_off_lamp_ceiling" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION">
+        <diffuse_texture file="units/payday2/architecture/are/are_off_lamp_ceiling_df"/>
+        <bump_normal_texture file="units/payday2/architecture/are/are_off_lamp_ceiling_nm"/>
+        <self_illumination_texture file="units/payday2/architecture/are/are_off_lamp_ceiling_il"/>
+        <variable value="sun" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

@@ -1,0 +1,21 @@
+<materials version="3">
+    <material name="mat_lamp" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_livingroom_lamp_floor/chl_prop_livingroom_lamp_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_livingroom_lamp_floor/chl_prop_livingroom_lamp_floor_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_livingroom_lamp_floor/chl_prop_livingroom_lamp_floor_gsma"/>
+    </material>
+    <material name="mat_lamp_lod" render_template="generic:DIFFUSE_TEXTURE:GLOBAL_ENVIRONMENT_MAPPING:NORMALMAP" version="2">
+        <diffuse_texture  file="units/pd2_dlc_chill/props/chl_prop_livingroom_lamp_floor/chl_prop_livingroom_lamp_floor_df" mip="1" />
+        <bump_normal_texture  file="units/pd2_dlc_chill/props/chl_prop_livingroom_lamp_floor/chl_prop_livingroom_lamp_floor_nm" mip="1" />
+    </material>
+    <material name="mat_marble" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_livingroom_lamp_floor/chl_prop_livingroom_lamp_floor_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_livingroom_lamp_floor/chl_prop_livingroom_lamp_floor_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_livingroom_lamp_floor/chl_prop_livingroom_lamp_floor_gsma"/>
+    </material>
+    <material name="mat_marble_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture  file="units/pd2_dlc_chill/props/chl_prop_livingroom_lamp_floor/chl_prop_livingroom_lamp_floor_df" mip="1" />
+        <bump_normal_texture  file="units/pd2_dlc_chill/props/chl_prop_livingroom_lamp_floor/chl_prop_livingroom_lamp_floor_nm" mip="1" />
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

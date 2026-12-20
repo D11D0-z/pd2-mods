@@ -1,0 +1,197 @@
+{
+	"menu_id" : "wac_menu_attch_vertgrip",
+	"parent_menu_id" : "wac_menu_attch",
+	"title" : "bm_menu_vertical_grip",
+	"items" : [
+		{
+			"title" : "wac_replace_vggeneric_title",
+			"id" : "text_wac_replace_vggeneric_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_vertgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_vertgrip",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stubbygrip_title",
+				"bm_w_polymer",
+				"wac_replace_afg2_title",
+				"bm_w_tecci",
+				"wac_replace_hajk_vg_moe_title",
+				"bm_w_tti",
+				"bm_w_slap"
+			],
+			"value" : "replace_vertgrip",
+			"default_value" : 1
+		},
+		{
+			"title" : "wac_replace_afg2_title",
+			"id" : "text_wac_replace_afg2_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_afg2",
+			"title" : "",
+			"callback" : "callback_toggle_replace_afg2",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stubbygrip_title",
+				"bm_w_polymer",
+				"wac_replace_vggeneric_title",
+				"bm_w_tecci",
+				"wac_replace_hajk_vg_moe_title",
+				"bm_w_tti",
+				"bm_w_slap"
+			],
+			"value" : "replace_afg2",
+			"default_value" : 1
+		},
+		{
+			"title" : "wac_replace_hajk_vg_moe_title",
+			"id" : "text_wac_replace_hajk_vg_moe_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_cz805vertgrip",
+			"title" : "",
+			"description" : "wac_replace_hajk_vg_moe_desc",
+			"callback" : "callback_toggle_replace_cz805vertgrip",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stubbygrip_title",
+				"wac_replace_vggeneric_title",
+				"wac_replace_afg2_title",
+				"bm_w_tecci",
+				"bm_w_polymer",
+				"bm_w_tti",
+				"bm_w_slap"
+			],
+			"value" : "replace_cz805vertgrip",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_w_mp7",
+			"id" : "text_bm_w_mp7",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_mp7vertgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_mp7vertgrip",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_vggeneric_title",
+				"bm_w_polymer",
+				"wac_replace_afg2_title",
+				"bm_w_tecci",
+				"wac_replace_hajk_vg_moe_title",
+				"bm_w_tti",
+				"bm_w_slap"
+			],
+			"value" : "replace_mp7vertgrip",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_w_polymer",
+			"id" : "text_bm_w_polymer",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_vectorvertgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_vectorvertgrip",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stubbygrip_title",
+				"wac_replace_vggeneric_title",
+				"wac_replace_afg2_title",
+				"bm_w_tecci",
+				"wac_replace_hajk_vg_moe_title",
+				"bm_w_tti",
+				"bm_w_slap"
+			],
+			"value" : "replace_vectorvertgrip",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_w_tecci",
+			"id" : "text_bm_w_tecci",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_hk416cvertgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_hk416cvertgrip",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stubbygrip_title",
+				"wac_replace_vggeneric_title",
+				"wac_replace_afg2_title",
+				"bm_w_polymer",
+				"wac_replace_hajk_vg_moe_title",
+				"bm_w_tti",
+				"bm_w_slap"
+			],
+			"value" : "replace_hk416cvertgrip",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_w_slap",
+			"id" : "text_bm_w_slap",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m320_vertgrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m320_vertgrip",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stubbygrip_title",
+				"wac_replace_vggeneric_title",
+				"wac_replace_afg2_title",
+				"bm_w_polymer",
+				"wac_replace_hajk_vg_moe_title",
+				"bm_w_tti",
+				"bm_w_tecci"
+			],
+			"value" : "replace_m320_vertgrip",
+			"default_value" : 1
+		}
+		{
+			"title" : "bm_w_victor",
+			"id" : "text_bm_w_victor",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_victor_herafg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_victor_herafg",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stubbygrip_title",
+				"wac_replace_vggeneric_title",
+				"wac_replace_afg2_title",
+				"bm_w_polymer",
+				"wac_replace_hajk_vg_moe_title",
+				"bm_w_tti",
+				"bm_w_tecci",
+				"bm_w_slap"
+			],
+			"value" : "replace_victor_herafg",
+			"default_value" : 1
+		}
+	]
+}

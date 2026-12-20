@@ -1,0 +1,22 @@
+<materials version="3">
+    <material name="Default" render_template="generic" version="2"/>
+    <material name="mat_ceiling_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/environment/cas_int/cas_ceiling/casino_toilet_ceiling/toillet_ceiling_plaster_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/environment/cas_int/cas_ceiling/textures/ceilling_plaster_nm"/>
+    </material>
+    <material name="mat_floor_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/environment/cas_int/cas_floor/casino_toillet_floor/marble_tiles_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/environment/cas_int/cas_ceiling/textures/ceilling_plaster_nm"/>
+    </material>
+    <material name="mat_sink_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/environment/cas_int/cas_lavatory/mirror_sink_gold_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/environment/cas_int/cas_lavatory/mirror_sink_gold_nm"/>
+    </material>
+    <material name="mat_trim_01" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/environment/cas_int/cas_floor/casino_toillet_floor/marble_trim_floor_df"/>
+    </material>
+    <material name="mat_wall_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/environment/cas_int/cas_walls/casino_toillet_wall/toillet_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/environment/cas_int/cas_walls/casino_toillet_wall/toillet_wall_nm"/>
+    </material>
+</materials>

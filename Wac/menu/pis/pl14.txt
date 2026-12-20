@@ -1,0 +1,37 @@
+{
+	"menu_id" : "wac_menu_pis_pl14",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_pl14",
+	"items" : [
+		{
+			"title" : "bm_wp_pl14_b_comp",
+			"id" : "text_bm_wp_pl14_b_comp",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_pl14protob",
+			"title" : "",
+			"callback" : "callback_toggle_replace_pl14protob",
+			"items" : [
+				"wac_default_multi",
+				"wac_nomodel_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_pl14protob",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_pl14extmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_pl14extmag",
+			"value" : "replace_pl14extmag",
+			"default_value" : false
+		}
+	]
+}

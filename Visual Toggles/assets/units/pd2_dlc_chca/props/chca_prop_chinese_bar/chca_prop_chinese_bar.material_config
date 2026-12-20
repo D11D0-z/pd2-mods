@@ -1,0 +1,10 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="chca_prop_chinese_bar" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_bar/chca_prop_chinese_bar_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_bar/chca_prop_chinese_bar_nm"/>
+        <material_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_bar/chca_prop_chinese_bar_gsma"/>
+        <self_illumination_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_bar/chca_prop_chinese_bar_il"/>
+        <variable type="scalar" name="il_multiplier" value="reddot"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

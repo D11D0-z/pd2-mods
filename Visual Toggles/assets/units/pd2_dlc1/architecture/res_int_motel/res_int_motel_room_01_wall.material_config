@@ -1,0 +1,18 @@
+<materials version="3">
+    <material name="mat_motel_brickwall_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_brickwall_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_brickwall_01_nm"/>
+    </material>
+    <material name="mat_motel_brickwall_broken_hack" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/res_ext_motel/res_ext_motel_brickwall_01_df"/>
+		<bump_normal_texture file="units/world/environment/mansion/man_ground_ext/man_ground_ext_grass_xy_nm"/>
+    </material>
+    <material name="mat_motel_wall_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/res_int_motel/res_int_motel_wall_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc1/architecture/res_int_motel/res_int_motel_wall_01_nm"/>
+    </material>
+    <material name="mat_concrete_rough" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/payday2/decals/concrete_border_df"/>
+        <bump_normal_texture file="units/payday2/decals/concrete_border_nm"/>
+    </material>
+</materials>

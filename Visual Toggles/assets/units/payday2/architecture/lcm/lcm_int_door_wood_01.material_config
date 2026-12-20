@@ -1,0 +1,7 @@
+<materials version="3">
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material name="mat_lcm_int_door_window_wood_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/lcm/lcm_int_door_window_wood_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/lcm/lcm_int_door_window_wood_01_nm"/>
+    </material>
+</materials>

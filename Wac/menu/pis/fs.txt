@@ -1,0 +1,36 @@
+{
+	"menu_id" : "wac_menu_pis_fs",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_lemming",
+	"items" : [
+		{
+			"title" : "bm_wp_lemming_b_nitride",
+			"id" : "text_bm_wp_lemming_b_nitride",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_fsnitrideb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_fsnitrideb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_fsnitrideb",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_fsextmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_fsextmag",
+			"value" : "replace_fsextmag",
+			"default_value" : false
+		}
+	]
+}

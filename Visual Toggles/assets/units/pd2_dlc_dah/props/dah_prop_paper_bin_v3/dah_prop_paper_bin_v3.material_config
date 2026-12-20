@@ -1,0 +1,16 @@
+<materials version="3">
+    <material version="2" render_template="generic:ALPHA_MASKED:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:OPACITY_TEXTURE:SIMPLE_TINT" name="mat_paper_bin_v2_holes">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_paper_bin_v1/dah__prop_paper_bin_v1_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/props/dah_prop_paper_bin_v1/dah__prop_paper_bin_v1_metal_nm"/>
+        <opacity_texture file="units/pd2_dlc_dah/props/dah_prop_paper_bin_v2/dah_paper_bin_v_2_op"/>
+        <material_texture file="units/pd2_dlc_dah/props/dah_prop_paper_bin_v1/dah__prop_paper_bin_v1_metal_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.32549020648003 0.32941177487373 0.32549020648003"/>
+        <reflection_texture file="units/pd2_dlc_dah/environments/cubemaps/cubemap_white_highlight_blurry" type="cubemap"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_paper_bin_v3" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_paper_bin_v1/dah__prop_paper_bin_v1_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/props/dah_prop_paper_bin_v1/dah__prop_paper_bin_v1_metal_nm"/>
+        <material_texture file="units/pd2_dlc_dah/props/dah_prop_paper_bin_v1/dah__prop_paper_bin_v1_metal_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.324224203825 0.33070868253708 0.32552111148834"/>
+    </material>
+</materials>

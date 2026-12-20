@@ -1,0 +1,38 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_slot_machine" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_gambling_slotmachine_c/cas_prop_gambling_slotmachine_c_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_gambling_slotmachine_c/cas_prop_gambling_slotmachine_c_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_slot_machine_dmg" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_gambling_slotmachine_c/cas_prop_gambling_slotmachine_c_dmg_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_gambling_slotmachine_c/cas_prop_gambling_slotmachine_c_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mtr_screen" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_gambling_slotmachine_c/screen_df"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_display_il" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_gambling_slotmachine_c/screen_il"/>
+        <variable type="scalar" name="intensity" value="monitor"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mtr_slotbar" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_gambling_slotmachine_c/slotbars_df"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mtr_slotbar_il" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_gambling_slotmachine_a/cas_prop_gambling_slotmachine_slotbars_il"/>
+        <variable type="scalar" name="intensity" value="monitor"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_gambling_slot_machine" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_gambling_slot_machine/chca_prop_gambling_slot_machine_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/props/chca_prop_gambling_slot_machine/chca_prop_gambling_slot_machine_nm"/>
+        <material_texture file="units/pd2_dlc_chca/props/chca_prop_gambling_slot_machine/chca_prop_gambling_slot_machine_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_gambling_slot_machine_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_gambling_slot_machine/chca_prop_gambling_slot_machine_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/props/chca_prop_gambling_slot_machine/chca_prop_gambling_slot_machine_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_chca/props/chca_prop_gambling_slot_machine/chca_prop_gambling_slot_machine_gsma"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" name="mat_dragon_il" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_gambling_slot_machine/chca_prop_gambling_slot_machine_df"/>
+        <variable type="scalar" name="intensity" value="monitor"/>
+    </material>
+</materials>

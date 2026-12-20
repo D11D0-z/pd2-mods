@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_elevator" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/equipment/pent_interactable_elevator/elevator_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/equipment/pent_interactable_elevator/elevator_nm"/>
+    </material>
+    <material unique="true" render_template="generic:ALPHA_MASKED:CONTOUR:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_outline" version="2">
+        <diffuse_texture file="units/white_df"/>
+        <variable type="vector3" name="contour_color" value="1.0 0.5 0"/>
+        <variable type="scalar" name="contour_opacity" value="1"/>
+        <opacity_texture file="units/transparent_op"/>
+    </material>
+</materials>

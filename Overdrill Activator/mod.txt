@@ -1,0 +1,21 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-overdrill-activator", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-overdrill-activator.json" } } ],
+	"name" : "Overdrill Activator",
+	"description" : "Overdrill activation for smaller lobbies/offline play",
+	"author" : "",
+	"contact" : "",
+	"image" : "logo.png",
+	"version" : "2.0",
+	"priority" : 10,
+	"keybinds" : [
+		{
+			"keybind_id": "Overdrill",
+            "name": "Overdrill",
+            "description": "Allows the Overdrill to be placed",
+            "script_path": "mod/Overdrill.lua",
+            "run_in_menu": false,
+            "run_in_game": true,
+            "localized": false
+		}
+	]
+}

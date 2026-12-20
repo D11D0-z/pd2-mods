@@ -1,0 +1,45 @@
+{
+	"menu_id" : "wac_menu_sh_ultima",
+	"parent_menu_id" : "wac_menu_sh",
+	"title" : "bm_w_ultima",
+	"items" : [
+		{
+			"title" : "bm_wp_ultima_body_rack",
+			"id" : "text_bm_wp_ultima_body_rack",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ultima_shellrack",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ultima_shellrack",
+			"items" : [
+				"wac_default_multi",
+				"wac_nomodel_multi"
+			],
+			"value" : "replace_ultima_shellrack",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_ultima_s_light",
+			"id" : "text_bm_wp_ultima_s_light",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ultima_wirest",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ultima_wirest",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_ultima_wirest",
+			"default_value" : 1
+		}
+	]
+}

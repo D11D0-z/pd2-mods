@@ -1,0 +1,33 @@
+<materials version="3">
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_ground_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/nature/bry_terrain_rock/bry_terrain_sand_02_df"/>
+        <diffuse_layer0_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mus_ext_landscape_soil_01_df"/>
+        <!--<normal_layer0_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mus_ext_landscape_mud_df"/>-->
+        <diffuse_layer1_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_mask_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/nature/bry_terrain_rock/bry_terrain_sand_02_nm"/>
+        <normal_layer0_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mus_ext_landscape_soil_01_nm"/>
+        <!--<normal_layer0_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mus_ext_landscape_mud_nm"/>-->
+    </material>
+    <!--
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_mex_road" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mus_ext_road_04_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mus_ext_road_04_nm"/>
+    </material> 
+	-->
+	<material name="mtr_road_to_road" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mus_ext_road_04_df"/>
+		<diffuse_layer0_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mus_ext_road_03_df"/>
+		<diffuse_layer1_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mum_ext_road_mask_df"/>
+		<normal_layer0_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mus_ext_road_03_nm"/>
+		<bump_normal_texture file="units/pd2_indiana/architecture/mus_landscape_compiled/mus_ext_road_04_nm"/>
+	</material>
+    <material name="mat_ext_concrete_slab_moss_blend" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_df"/>
+        <variable type="vector3" name="blend_control" value="0.68000000715256 0.60000002384186 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_moss_grunge_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_concrete_slabs_ground_gsma"/>
+    </material>
+</materials>

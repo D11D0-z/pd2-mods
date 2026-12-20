@@ -1,0 +1,12 @@
+<materials version="3">
+    <material name="mat_desk" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_wolf_desk/chl_prop_workshop_wolf_desk_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_wolf_desk/chl_prop_workshop_wolf_desk_nm"/>
+        <material_texture file="units/pd2_dlc_chill/props/chl_prop_workshop_wolf_desk/chl_prop_workshop_wolf_desk_gsma"/>
+    </material>
+    <material name="mat_desk_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture  file="units/pd2_dlc_chill/props/chl_prop_workshop_wolf_desk/chl_prop_workshop_wolf_desk_df" mip="1" />
+        <bump_normal_texture  file="units/pd2_dlc_chill/props/chl_prop_workshop_wolf_desk/chl_prop_workshop_wolf_desk_nm" mip="1" />
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

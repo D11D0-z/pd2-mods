@@ -1,0 +1,33 @@
+<materials version="3">
+    <material render_template="generic:ALPHA_MASKED:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:GSMA_ALPHA_MASKING:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_ranc_prop_chandelier" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/props/ranc_prop_chandelier/ranc_prop_chandelier_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/props/ranc_prop_chandelier/ranc_prop_chandelier_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/props/ranc_prop_chandelier/ranc_prop_chandelier_gsma"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="scalar" name="alpha_ref" value="0.5490000260761"/>
+        <self_illumination_texture file="units/pd2_dlc_ranc/props/ranc_prop_chandelier/ranc_prop_chandelier_il"/>
+        <variable type="scalar" name="il_bloom" value="1.4040000666864"/>
+        <variable type="scalar" name="il_multiplier" value="candle"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:GSMA_ALPHA_MASKING:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_ranc_prop_chandelier_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/props/ranc_prop_chandelier/ranc_prop_chandelier_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/props/ranc_prop_chandelier/ranc_prop_chandelier_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/props/ranc_prop_chandelier/ranc_prop_chandelier_gsma"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="scalar" name="alpha_ref" value="0.5490000260761"/>
+        <self_illumination_texture file="units/pd2_dlc_ranc/props/ranc_prop_chandelier/ranc_prop_chandelier_il"/>
+        <variable type="scalar" name="il_bloom" value="1.4040000666864"/>
+        <variable type="scalar" name="il_multiplier" value="candle"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_chandelier_wheel" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/props/ranc_prop_wagon_wheel/ranc_prop_wagon_wheel_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/props/ranc_prop_wagon_wheel/ranc_prop_wagon_wheel_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/props/ranc_prop_wagon_wheel/ranc_prop_wagon_wheel_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ranc_prop_chandelier_wheel_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/props/ranc_prop_wagon_wheel/ranc_prop_wagon_wheel_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/props/ranc_prop_wagon_wheel/ranc_prop_wagon_wheel_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/props/ranc_prop_wagon_wheel/ranc_prop_wagon_wheel_gsma"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

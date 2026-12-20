@@ -1,0 +1,46 @@
+<materials version="3">
+    <material version="2" render_template="decal:DIFFUSE_TEXTURE" name="mat_decals__trash01">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/decals/trash01_df"/>
+    </material>
+    <material name="mat_decals__trash_00" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/decals/trash_00_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_decals__window_glass03">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/decals/window_glass03_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE" name="mat_decals__door_wood35">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/decals/door_wood35_df"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" name="mat_decals__light_fluorescent01">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/decals/light_fluorescent01_df"/>
+        <self_illumination_texture file="units/pd2_dlc2/csgo_textures/decals/light_fluorescent01_il"/>
+        <variable value="monitor" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mat_decals__street_overlay_parkingstripe" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/street_overlay_parkingstripe_df"/>
+    </material>
+    <material version="2" render_template="decal:DIFFUSE_TEXTURE" name="mat_decals__street_overlay_noparking00">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/street_overlay_noparking00_df"/>
+    </material>
+    <material version="2" render_template="decal:DIFFUSE_TEXTURE" name="mat_nature__oldleaves01">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/nature/oldleaves01_df"/>
+    </material>
+    <material version="2" render_template="decal:DIFFUSE_TEXTURE" name="mat_nature__train_cement_stain_01">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/de_train/train_cement_stain_01_df"/>
+    </material>
+    <material name="mat_de_train__decalstain004a" render_template="decal:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/de_train/decalstain004a_df"/>
+    </material>
+    <material version="2" render_template="decal:DIFFUSE_TEXTURE" name="mat_concrete__street_overlay_02">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/street_overlay_02_df"/>
+    </material>
+    <material version="2" render_template="decal:DIFFUSE_TEXTURE" name="mat_concrete__street_overlay_crossing">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/concrete/street_overlay_crossing_df"/>
+    </material>
+    <material version="2" render_template="decal:DIFFUSE_TEXTURE" name="mat_de_tides__tiddecclosed">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/de_tides/tiddecclosed_df"/>
+    </material>
+    <material version="2" render_template="decal:DIFFUSE_TEXTURE" name="mat_decals__decal_water_stain02">
+        <diffuse_texture file="units/pd2_dlc2/csgo_textures/decals/decal_water_stain02_df"/>
+    </material>
+</materials>

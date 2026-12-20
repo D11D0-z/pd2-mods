@@ -1,0 +1,69 @@
+{
+	"Berserker_Help_mod_main_menu_title" : "Berserker Live Matters",
+	"Berserker_Help_mod_main_menu_desc" : "Hilft die Gesundheit auf einem guten Berserker Level zu halten",
+
+	"Berserker_Help_mod_profile_menu_title" : "Individuelle F-Sets",
+	"Berserker_Help_mod_profile_menu_desc" : "Werte für jedes individuelles Fertigkeitenset",
+	"Berserker_Help_mod_indiv_profile_menu_desc" : "Werte fürs Fertigkeitenset '$skillset_name'",
+
+	"Berserker_Help_mod_disable_title" : "Unterdrückender Host",
+	"Berserker_Help_mod_disable_desc" : "Wenn Host, limitiere Optionen für Klienten zu den großzügisten Optionen aller F-Sets",
+
+	"Berserker_Help_mod_opp_host_diplay_title" : "Überprüfe Unterdrückender Host Einstellungen",
+	"Berserker_Help_mod_opp_host_diplay_desc" : "Klicke hier, um derzeitige Einschränkungen zu überprüfen",
+
+	"Berserker_Help_mod_mult_title" : "Wiederbelebungs-Ges",
+	"Berserker_Help_mod_mult_desc" : "Gesundheitsmultiplikator nach Wiederbelebung",
+
+	"Berserker_Help_mod_combat_cancer_title" : "Kein Sanitäter Perfekt Effekt",
+	"Berserker_Help_mod_combat_cancer_desc" : "Erhalte keine 30% extra Gesundheit nach Wiederbelebung durch Sanitäter Perfekt",
+
+	"Berserker_Help_mod_hacker_cancer_title" : "Kein 'Botnetz' (Hacker Lvl 9) Effekt",
+	"Berserker_Help_mod_hacker_cancer_desc" : "Erhalte keine Gesundheit durch Taschen-ECM eines Teammitglieds",
+
+	"Berserker_Help_mod_tag_team_cancer_title" : "Kein 'Seelen Verwandte' (Tag Team Lvl 1) Effekt",
+	"Berserker_Help_mod_tag_team_cancer_desc" : "Erhalte keine Gesundheit, wenn markiert durch ein Teammitglied",
+
+	"Berserker_Help_mod_leech_cancer_title" : "Kein Blutegel Team Heilungs Effekt",
+	"Berserker_Help_mod_leech_cancer_desc" : "Erhalte keine Gesundheit durch Teammitglieder, die die Blutegel Ampulle benutzen",
+
+	"Berserker_Help_mod_fixed_title" : "Feste Maximale Gesundheit",
+	"Berserker_Help_mod_fixed_desc" : "Gesundheit kann Wiederbelebungsmultiplikator nicht überschreiten",
+
+	"Berserker_Help_mod_lobby_restricted" : "Host hat folgende Einschränkung in Lobby:",
+	"Berserker_Help_mod_lobby_restricted_host_poss" : "Diese Einschränkungen würden in deiner Lobby gelten:",
+	"Berserker_Help_mod_lobby_restricted_host_real" : "Diese Einschränkungen gelten in deiner Lobby:",
+	"Berserker_Help_mod_lobby_mult_restr" : "- Der niedrigste Ges-Multiplikator nach Wiederbelebung ist $multiplier",
+	"Berserker_Help_mod_lobby_fixed_restr" : "- Keine Feste Maximale Gesundheit",
+	"Berserker_Help_mod_lobby_unrestricted" : "Host hat Einschränkungen in Lobby aufgehoben",
+	"Berserker_Help_mod_lobby_unrestricted_host_poss" : "Keine Einschränkungen könnten gesetzt werden",
+	"Berserker_Help_mod_lobby_unrestricted_host_real" : "Keine Einschränkungen können gesetzt werden",
+
+	"Berserker_Help_mod_1mult" : "Standard",
+	"Berserker_Help_mod_2_mult" : "30%",
+	"Berserker_Help_mod_3_mult" : "25%",
+	"Berserker_Help_mod_4_mult" : "20%",
+	"Berserker_Help_mod_5_mult" : "15%",
+	"Berserker_Help_mod_6_mult" : "10%",
+	"Berserker_Help_mod_7_mult" : "5%",
+	"Berserker_Help_mod_8_mult" : "0%",
+
+	"Berserker_Help_mod_1_mult" : "Standard",
+	"Berserker_Help_mod_2_mult" : "30%",
+	"Berserker_Help_mod_3_mult" : "25%",
+	"Berserker_Help_mod_4_mult" : "20%",
+	"Berserker_Help_mod_5_mult" : "15%",
+	"Berserker_Help_mod_6_mult" : "10%",
+	"Berserker_Help_mod_7_mult" : "5%",
+	"Berserker_Help_mod_8_mult" : "0%",
+
+	"Berserker_Help_mod_upgrade_problem" : "Deine Mod Einstellungen sind auf die neuste Version aufgerüstet worden. Eine ausgewählte Einstellung wird nicht mehr unterstützt. Mehr Informationen auf modworkshop.",
+	"Berserker_Help_mod_upgrade_error" : "Der Mod hat Einstellungen mit höherer Versionsnummer gefunden und kann diese nicht verarbeiten. Dies kann durch Nutzung einer älteren Version oder Dateimanipulation passieren. Weitere Benutzung auf eigene Gefahr.",
+
+	"Berserker_Help_mod_use_default_title" : "Standardeinstellung",
+	"Berserker_Help_mod_use_default_desc" : "Benutze Standardeinstellung für dieses F-Set",
+	
+	"Berserker_Help_mod_force_application_title" : "Berserker Perfekt unnötig",
+	"Berserker_Help_mod_force_application_desc" : "Einstellungen werden benutzt auch wenn kein Berserker Perfekt benutzt wird (nützlich für Berserker normal sets oder extra Schwierigkeit)"
+
+}

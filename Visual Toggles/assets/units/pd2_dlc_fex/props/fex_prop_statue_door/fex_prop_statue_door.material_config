@@ -1,0 +1,88 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mtr_body" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/props/fex_prop_statue_reaper/prop_statue_reaper_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_fex/props/fex_prop_statue_reaper/prop_statue_reaper_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_fex/props/fex_prop_statue_reaper/prop_statue_reaper_gsma" mip="2"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mtr_globe" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/pickups/fex_pku_globe/fex_pku_puzzle_globe_df"/>
+        <bump_normal_texture file="units/pd2_dlc_fex/pickups/fex_pku_globe/fex_pku_puzzle_globe_nm"/>
+        <material_texture file="units/pd2_dlc_fex/pickups/fex_pku_globe/fex_pku_puzzle_globe_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mtr_platform" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/props/fex_prop_statue_reaper/prop_statue_platform_df"/>
+        <bump_normal_texture file="units/pd2_dlc_fex/props/fex_prop_statue_reaper/prop_statue_platform_nm"/>
+        <material_texture file="units/pd2_dlc_fex/props/fex_prop_statue_reaper/prop_statue_platform_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mtr_scythe" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/pickups/fex_pku_scythe/fex_pku_puzzle_scythe_df"/>
+        <bump_normal_texture file="units/pd2_dlc_fex/pickups/fex_pku_scythe/fex_pku_puzzle_scythe_nm"/>
+        <material_texture file="units/pd2_dlc_fex/pickups/fex_pku_scythe/fex_pku_puzzle_scythe_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_statue" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/props/fex_prop_statue_door/fex_prop_statue_door_df"/>
+        <bump_normal_texture file="units/pd2_dlc_fex/props/fex_prop_statue_door/fex_prop_statue_door_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT:VERTEX_COLOR" name="mat_wall_stucco" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/architecture/int/int_textures/fex_int_plaster_stucco_df"/>
+        <bump_normal_texture file="units/pd2_dlc_fex/architecture/int/int_textures/fex_int_plaster_stucco_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_fex/architecture/int/int_textures/fex_int_plaster_stucco_df"/>
+        <variable type="vector3" name="blend_control" value="0.17000000178814 0.20000000298023 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_nm"/>
+        <material_texture file="units/pd2_dlc_fex/architecture/int/int_textures/fex_int_plaster_stucco_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_plaster_01_gsma"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="tint_color" value="0.51968502998352 0.50338119268417 0.50338119268417"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_fex_ext_trims_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/architecture/ext/ext_textures/fex_ext_trims_01_df"/>
+        <material_texture file="units/pd2_dlc_fex/architecture/ext/ext_textures/fex_ext_trims_01_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_fex/architecture/ext/ext_textures/fex_ext_trims_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_terracotta_tiles_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_terracotta_tiles_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_terracotta_tiles_01_nm"/>
+        <material_texture file="units/pd2_dlc_pex/architecture/int/int_textures/pex_int_terracotta_tiles_01_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.2392156869173 0.21176470816135 0.16078431904316"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_rough_concrete_wall" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/tilling_textures/rough_concrete_wall/vit_rough_concrete_wall_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/tilling_textures/rough_concrete_wall/vit_rough_concrete_wall_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/tilling_textures/rough_concrete_wall/vit_rough_concrete_wall_gsma" mip="1"/>
+    </material>
+    <material name="oil_stains_decal" render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/world/props/oil_stains_decal/oil_stains_decal_df"/>
+        <variable value="identity" type="scalar" name="intensity"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mullplane" version="2">
+        <diffuse_texture file="units/payday2/props/shadow_mullplan/shadow_mullplan_v2_df"/>
+    </material>
+    <material name="mat_pictureframe" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_office_pictureframe/sfm_prop_office_pictureframe_df" />
+        <bump_normal_texture file="units/pd2_dlc_friend/props/sfm_prop_office_pictureframe/sfm_prop_office_pictureframe_nm" />
+        <material_texture file="units/pd2_dlc_friend/props/sfm_prop_office_pictureframe/sfm_prop_office_pictureframe_gsma" />
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_il_on" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_spotlight_b/dah_prop_spotligh_b_df"/>
+        <self_illumination_texture file="units/pd2_dlc_dah/props/dah_prop_spotlight_b/dah_prop_spotligh_b_df"/>
+        <variable type="scalar" name="il_multiplier" value="dimlight"/>
+        <variable type="scalar" name="il_bloom" value="5"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOBAL_ENVIRONMENT_MAPPING:GSMA_TEXTURE:NORMALMAP" name="mat_spotlight" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/props/dah_prop_spotlight_b/dah_prop_spotligh_b_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/props/dah_prop_spotlight_b/dah_prop_spotligh_b_nm"/>
+        <material_texture file="units/pd2_dlc_dah/props/dah_prop_spotlight_b/dah_prop_spotligh_b_gsma"/>
+    </material>
+    <material name="mtr_frame" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/props/fex_prop_statue_picture/fex_puzzle_picure_photoframe_df"  />
+        <bump_normal_texture file="units/pd2_dlc_fex/props/fex_prop_statue_picture/fex_puzzle_picure_photoframe_nm" />
+    </material>
+    <material name="mtr_picture" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_fex/props/fex_prop_statue_picture/fex_puzzle_solution_df" />
+    </material>
+    <material name="mat_broken" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/str_prop_park_fence/broken_concrete_df"/>
+        <bump_normal_texture file="units/payday2/props/str_prop_park_fence/broken_concrete_nm"/>
+    </material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

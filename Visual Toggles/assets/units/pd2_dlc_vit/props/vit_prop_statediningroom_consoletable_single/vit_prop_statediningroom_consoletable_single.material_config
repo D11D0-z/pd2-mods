@@ -1,0 +1,9 @@
+<materials version="3">
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GSMA_TEXTURE:NORMALMAP:OPACITY_TEXTURE" name="vit_prop_statediningroom_consoletable_mat" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_consoletable_double/vit_prop_statediningroom_consoletable_df"/>
+        <opacity_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_consoletable_double/vit_prop_statediningroom_consoletable_op"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_consoletable_double/vit_prop_statediningroom_consoletable_gsma" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_consoletable_double/vit_prop_statediningroom_consoletable_nm" mip="1"/>
+        <variable type="scalar" name="alpha_ref" value="0.284"/>
+    </material>
+</materials>

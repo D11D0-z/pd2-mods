@@ -1,0 +1,104 @@
+<materials version="3">
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_trai_concrete" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_worn_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_generic_blend_01_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/concrete_floor/trai_workshop_concrete_floor_clean_nm"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="scalar" name="glossiness_control" value="0.050000002374873"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_trai_metal_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_nm"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="scalar" name="glossiness_control" value="0.1980000094045"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_trai_metal_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_metal_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_metal_floor_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_trai_metal_panels" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_corrugated_shed_nm"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_trai_pipeline_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_pipeline_metal/trai_ext_pipeline_metal_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_pipeline_metal/trai_ext_pipeline_metal_dirt_df" mip="1"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_pipeline_metal/trai_ext_pipeline_metal_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_pipeline_metal/trai_ext_pipeline_metal_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.089000004227273"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP" name="mat_trai_metal_fence" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/int/int_textures/trai_int_metal_fence_square_01/trai_int_metal_fence_square_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/int/int_textures/trai_int_metal_fence_square_01/trai_int_metal_fence_square_01_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.19"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_trai_guardhouse" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/guard_booth/trai_prop_guardhouse_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/guard_booth/trai_prop_guardhouse_nm"/>
+        <variable type="vector3" name="tint_color" value="0.25196850299835 0.25196850299835 0.25196850299835"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:OPACITY_BY_DEPTH" name="mat_trai_leaks" version="2">
+        <opacity_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_decals_leaking_mask"/>
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_decals_leaking_df"/>
+        <variable type="scalar" name="depth_opacity" value="10"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:OPACITY_BY_DEPTH" name="mat_trai_dirt_trim" version="2">
+        <opacity_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_dirt_skirt_mask"/>
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_dirt_skirt_df"/>
+        <variable type="scalar" name="depth_opacity" value="10"/>
+    </material>
+    <material render_template="landscape:BLEND_MASKS:CUBEMAP:MAT0:MAT0_BLEND_WORLD_MASK:MAT0_NM:MAT0_W_UV_A:MAT1:MAT1_BLEND_WORLD_MASK:MAT1_NM:MAT1_W_UV_A:MAT2:MAT2_BLEND_WORLD_MASK:MAT2_NM:MAT2_W_UV_A:MAT3:MAT3_BLEND_WORLD_MASK:MAT3_NM:MAT3_W_UV_A:OVERLAY_OVER_DETAIL:WORLD_MASK_A_WETNESS:WORLD_NM:WORLD_OVERLAY_MASK_TEXTURE:WORLD_OVERLAY_TEXTURE:WORLD_TEX_UV1" name="mat_debris" version="2">
+        <world_overlay_mask_texture type="texture" global_texture="current_global_world_overlay_mask_texture"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_ext_ground_dirt_df" mip="1"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_ext_mud_tracks_df"/>
+        <normal_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_ext_ground_dirt_nm" mip="1"/>
+        <world_overlay_texture type="texture" global_texture="current_global_world_overlay_texture"/>
+        <normal_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_ext_mud_tracks_nm" mip="1"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_ext_asphalt_crack_small_df"/>
+        <normal_layer2_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_ext_asphalt_crack_small_nm" mip="1"/>
+        <diffuse_layer3_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_ext_gravel_df" mip="1"/>
+        <normal_layer3_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_ext_gravel_nm" mip="1"/>
+        <variable type="vector3" name="detail_scale" value="327 348.60000610352 0"/>
+        <variable type="scalar" name="specular_power" value="0.1190000056522"/>
+        <variable type="vector3" name="detail_fadeout" value="7801 17702 0"/>
+        <variable type="vector3" name="detail_fadeout" value="1 39902 0"/>
+        <variable type="vector3" name="mask_weight" value="0.80000001192093 1 1"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/ground/trai_ext_ground_terrain_nm"/>
+        <reflection_texture file="units/pd2_dlc_ranc/cubemaps/ranc_cubemap_ext" type="cubemap"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:RL_CORE_ENVIRONMENT:SKINNED_3WEIGHTS:VERTEX_COLOR" name="mat_trai_metal_trim_skin" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/metal_trim_01/trai_int_metal_trim_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.1980000094045"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_SMOOTH:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:RL_CORE_ENVIRONMENT:SKINNED_3WEIGHTS:VERTEX_COLOR" name="mat_trai_pipeline_metal_skin" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_pipeline_metal/trai_ext_pipeline_metal_df"/>
+        <diffuse_layer0_texture file="units/payday2/architecture/sub/shared_textures/subway_crater_set_junk_pile_df" mip="1"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_generic_blend_01_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/trai_ext_pipeline_metal/trai_ext_pipeline_metal_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.1980000094045"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT:SKINNED_1WEIGHT" name="mat_trai_guardhouse_skin" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/guard_booth/trai_prop_guardhouse_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/ext/ext_textures/guard_booth/trai_prop_guardhouse_nm"/>
+        <variable type="vector3" name="tint_color" value="0.25196850299835 0.25196850299835 0.25196850299835"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP:SKINNED_1WEIGHT" name="mat_trai_metal_fence_skin" version="2">
+        <diffuse_texture file="units/pd2_dlc_trai/architecture/int/int_textures/trai_int_metal_fence_square_01/trai_int_metal_fence_square_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_trai/architecture/int/int_textures/trai_int_metal_fence_square_01/trai_int_metal_fence_square_01_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.19"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_1WEIGHT:VERTEX_COLOR" name="mat_trai_metal_floor_skin" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_metal_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_metal_floor_nm"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

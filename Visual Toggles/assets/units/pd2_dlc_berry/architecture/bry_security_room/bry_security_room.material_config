@@ -1,0 +1,30 @@
+<materials version="3">
+	<material name="mat_bry_rock_interior_01" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_01_nm" />
+		<variable name="glossiness_control" type="scalar" value="0.30100002884865" />
+	</material>
+	<material name="mat_bry_concrete_interior_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_concrete_interior_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_concrete_interior_01_nm" />
+	</material>
+	<material name="mat_bry_rock_interior_floor_01_blend" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_wet_df" />
+		<diffuse_layer0_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_df" />
+		<diffuse_layer1_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_mask_df" />
+		<bump_normal_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_nm" />
+		<normal_layer0_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_floor_01_nm" />
+	</material>
+	<material name="mat_sec_room_concrete" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_berry/architecture/bry_security_room/bry_sec_room_concrete_df" />
+		<bump_normal_texture file="units/pd2_dlc_berry/architecture/bry_security_room/bry_sec_room_concrete_nm" />
+	</material>
+	<material name="mat_bry_cable" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_berry/architecture/bry_security_room/bry_cable_df" />
+		<bump_normal_texture file="units/pd2_dlc_berry/architecture/bry_security_room/bry_cable_df" />
+	</material>
+	<material name="mat_bry_door_abandoned" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_berry/props/bry_prop_mountain_door/bry_prop_mountain_door_abandoned_df" />
+		<bump_normal_texture file="units/pd2_dlc_berry/props/bry_prop_mountain_door/bry_prop_mountain_door_nm" />
+	</material>
+</materials>

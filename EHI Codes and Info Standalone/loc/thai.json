@@ -1,0 +1,40 @@
+{
+    "ehi_cai_level_restart_required" : "A level restart is required for options to take effect",
+
+    "ehi_cai_language" : "ภาษา",
+    "ehi_cai_language_desc" : "เปลี่ยนภาษาของม็อด.\nจำเป็นต้องมีการรีสตาร์ทด่านเพื่อให้การเปลี่ยนแปลงนี้ส่งผลลัพธ์",
+    "ehi_cai_language_1" : "ค้นพบภาษาอัตโนมัติ",
+
+    "ehi_cai_preview" : "พรีวิว (จำเป็นต้องรีสตาร์ทด่านเพื่อให้เกิดผลลัพธ์)\nขีดสีแดงตรงมุมซ้ายสุดของไอคอนติดตามตัวอย่างจากเมนูอันแรกสุดแสดงไอคอนที่กำลังจะเกิดเหตุการณ์ขึ้น",
+
+    "ehi_cai_x_offset" : "ตำแหน่งแกน X",
+    "ehi_cai_y_offset" : "ตำแหน่งแกน Y",
+
+    "ehi_cai_text_scale" : "ขนาดตัวอักษร",
+    "ehi_cai_text_scale_desc" : "ปรับขนาดตัวอักษร\nตัวเลือกนี้มีประโยชน์ต่อผู้เล่นที่มี mod ที่เกี่ยวข้องกับตัวอักษร",
+
+    "ehi_cai_scale" : "ขนาด",
+    "ehi_cai_scale_desc" : "ปรับขนาดของไอคอนติดตาม\nยิ่งตัวเลขค่ามากขึ้นเเพียงใด ขนาดไอคอนติดตามยิ่งใหญ่ขึ้นเท่านั้น ฯลฯ",
+
+    "ehi_cai_tracker_alignment" : "จัดตำแหน่งไอคอนติดตาม",
+    "ehi_cai_tracker_alignment_desc" : "กำหนดการจัดตำแหน่งไอคอนติดตาม",
+    "ehi_cai_tracker_alignment_1" : "แนวตั้ง; บนลงล่าง",
+    "ehi_cai_tracker_alignment_2" : "แนวตั้ง; ล่างขึ้นบน",
+    "ehi_cai_tracker_alignment_3" : "แนวนอน; ซ้ายไปขวา",
+    "ehi_cai_tracker_alignment_4" : "แนวนอน; ขวาไปซ้าย",
+
+    "ehi_cai_tracker_vertical_w_anim_1" : "ซ้ายไปขวา",
+    "ehi_cai_tracker_vertical_w_anim_2" : "ขวาไปซ้าย",
+
+    "ehi_cai_vr_x_offset" : "ตำแหน่งแกน X (VR)",
+    "ehi_cai_vr_y_offset" : "ตำแหน่งแกน Y (VR)",
+
+    "ehi_cai_show_tracker_bg" : "แสดงพื้นหลังไอคอนติดตาม",
+    "ehi_cai_show_tracker_bg_desc" : "Shows tracker background:\nเมื่อปิดตัวเลือกนี้ พื้นหลังของไอคอนติดตามจะถูกซ่อนและไม่มีการแสดงแอนิเมชันใดๆ ",
+    
+    "ehi_cai_show_tracker_corners" : "กำหนดขอบไอคอนติดตาม",
+    "ehi_cai_show_tracker_corners_desc" : "กำหนดขอบสีขาวให้แก่ไอคอนติดตาม",
+    
+    "ehi_cai_show_waypoints" : "แสดงจุดอ้างอิง",
+    "ehi_cai_show_waypoints_desc" : "แสดงจุดอ้างอิงในเกม"
+}

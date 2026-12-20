@@ -1,0 +1,24 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_int_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_trims_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_floor_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_floor_marble_nm"/>
+        <material_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_floor_marble_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_light_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_counter/auc_prop_counter_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/props/auc_prop_counter/auc_prop_counter_nm"/>
+        <material_texture file="units/pd2_dlc_auc/props/auc_prop_counter/auc_prop_counter_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_black_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_marble_nm"/>
+        <material_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_marble_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_crest" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_counter_crest_df"/>
+    </material>
+</materials>

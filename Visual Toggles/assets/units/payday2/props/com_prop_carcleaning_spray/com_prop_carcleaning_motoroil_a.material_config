@@ -1,0 +1,11 @@
+<materials version="3">
+    <material name="mat_motoroil_a" render_template="generic:DIFFUSE_TEXTURE:INSTANCED:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_carcleaning_spray/com_prop_carcleaning_motoroil_a_df"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_carcleaning_spray/com_prop_carcleaning_motoroil_a_nm"/>
+        <variable value="0.11200000345707" type="scalar" name="glossiness_control"/>
+    </material>
+    <material name="mat_motoroil_a_lod" render_template="generic:DIFFUSE_TEXTURE:INSTANCED:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/payday2/props/com_prop_carcleaning_spray/com_prop_carcleaning_motoroil_a_df"/>
+        <bump_normal_texture mip="4" file="units/payday2/props/com_prop_carcleaning_spray/com_prop_carcleaning_motoroil_a_nm"/>
+    </material>
+</materials>

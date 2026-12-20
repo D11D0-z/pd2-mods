@@ -1,0 +1,24 @@
+<materials group="drk_prop_train_cargo_carriage" version="3">
+	<material name="eus_tra_int" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_dark/props/drk_prop_train_cargo_carriage/drk_vehicle_train_2_df" />
+		<bump_normal_texture file="units/pd2_dlc_dark/props/drk_prop_train_cargo_carriage/drk_vehicle_train_2_nm" />
+	</material>
+	<material name="mat_barrels" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/props/ind_prop_cardealership_barrels/ind_prop_cardealership_barrel_df" />
+		<bump_normal_texture file="units/pd2_dlc_cage/props/ind_prop_cardealership_barrels/ind_prop_cardealership_barrel_nm" />
+	</material>
+	<material name="mat_bnk_int_wall_1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_df" />
+		<bump_normal_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_nm" />
+	</material>
+	<material name="mat_drk_warning_stripe" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_dark/props/drk_prop_security_control_panel/drk_prop_train_side_df" />
+		<bump_normal_texture file="units/pd2_dlc_dark/props/drk_prop_security_control_panel/drk_prop_train_side_nm" />
+	</material>
+	<material name="mat_eus_tra_ext" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_dark/props/drk_prop_train_cargo_carriage/drk_prop_train_cargo_carriage_df" />
+		<bump_normal_texture file="units/payday2/vehicles/eus_vehicle_train/eus_vehicle_train_nm" />
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>
+

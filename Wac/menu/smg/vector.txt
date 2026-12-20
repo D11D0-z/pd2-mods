@@ -1,0 +1,35 @@
+{
+	"menu_id" : "wac_menu_smg_vector",
+	"parent_menu_id" : "wac_menu_smg",
+	"title" : "bm_w_polymer",
+	"items" : [
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_vectorcrb",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_vectorcrb",
+			"value" : "replace_vectorcrb",
+			"default_value" : false
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_vectorhps",
+			"title" : "wac_replace_uniquesupp_title",
+			"callback" : "callback_toggle_replace_vectorhps",
+			"value" : "replace_vectorhps",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_vectorstock",
+			"title" : "wac_replace_usestndst_title",
+			"callback" : "callback_toggle_replace_vectorstock",
+			"value" : "replace_vectorstock",
+			"default_value" : false
+		}
+	]
+}

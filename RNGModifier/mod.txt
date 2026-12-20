@@ -1,0 +1,11 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-rngmodifier", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-rngmodifier.json" } } ],
+    "name": "RNGModifier",
+    "description": "https://www.speedrun.com/pd2/thread/v2elh",
+    "author": "",
+    "contact": "",
+    "version": "17.0",
+    "priority": 900,
+    "blt_version": 2,
+    "supermod_definition": "hooks.xml"
+}

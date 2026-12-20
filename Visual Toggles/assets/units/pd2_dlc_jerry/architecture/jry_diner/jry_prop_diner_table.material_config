@@ -1,0 +1,10 @@
+<materials version="3">
+    <material name="mat_table" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_jerry/architecture/jry_diner/jry_prop_diner_table_df"/>
+        <bump_normal_texture file="units/pd2_dlc_jerry/architecture/jry_diner/jry_prop_diner_table_nm"/>
+    </material>
+    <material name="mat_table_lod1" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture mip="5" file="units/pd2_dlc_jerry/architecture/jry_diner/jry_prop_diner_table_df"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

@@ -1,0 +1,10 @@
+<materials version="3">
+	<material name="mat_arm_ext_ground" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc1/architecture/arm_ext_ground/arm_ext_ground_b_df"/>
+		<diffuse_layer0_texture file="units/pd2_dlc1/architecture/arm_ext_ground/arm_ext_ground_a_df"/>
+		<diffuse_layer1_texture file="units/pd2_dlc1/architecture/arm_ext_ground/arm_ext_ground_mask_df"/>
+		<bump_normal_texture file="units/pd2_dlc1/architecture/arm_ext_ground/arm_ext_ground_b_nm"/>
+		<normal_layer0_texture file="units/pd2_dlc1/architecture/arm_ext_ground/arm_ext_ground_a_nm"/>
+	</material>
+	<material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+</materials>

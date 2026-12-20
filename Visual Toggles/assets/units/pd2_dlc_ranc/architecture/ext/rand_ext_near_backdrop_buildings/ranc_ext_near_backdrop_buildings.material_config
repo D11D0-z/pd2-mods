@@ -1,0 +1,63 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_int_wood_old_planks" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_old_planks_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_old_planks_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/int/int_textures/ranch_house/ranc_old_planks_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:VERTEX_COLOR" name="mat_ranc_barn_painted_planks" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_barn_planks_painted_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_barn_planks_floor_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.79300003766548"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ranc_barn_wood_blend_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_warehouse_wood_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_warehouse_wood_wall_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_warehouse_wood_wall_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ranc_currogated_roof_vtx" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_corrugated_metal_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_corrugated_metal_roof_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_corrugated_metal_roof_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ranc_peeling_paint_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_painted_metal_peeling_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_painted_metal_peeling_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_painted_metal_df"/>
+        <variable type="vector3" name="blend_control" value="0.35999998450279 0.20000000298023 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_painted_metal_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_painted_metal_peeling_gsma" mip="2"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_painted_metal_gsma" mip="2"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:VERTEX_COLOR" name="mat_ranc_black_roll_roof_vtx" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_black_roll_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_black_roll_roof_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.99900004744995"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ranc_currogated_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_roofing_metal_plates_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_roofing_metal_plates_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/tiling_textures/ranc_ext_roofing_metal_plates_gsma"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_water_tower_base" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_backdrop_all/ranc_bdrop_water_tower_wood_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_backdrop_all/ranc_bdrop_water_tower_wood_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_backdrop_all/ranc_bdrop_water_tower_wood_gsma"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:DOUBLE_SIDED:IS_WATER:NORMALMAP:TAKE_FOG" name="mat_water" version="2">
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <diffuse_texture file="units/world/water/water_foam_df"/>
+        <bump_normal_texture file="units/test/water_shader/water_nm"/>
+        <variable type="scalar" name="depth_opacity" value="121"/>
+        <variable type="vector3" name="water_col_a" value="0.14744482934475 0.1605681926012 0.19685041904449"/>
+        <variable type="vector3" name="water_col_b" value="0.17616179585457 0.21831095218658 0.27559053897858"/>
+        <variable type="vector3" name="water_settingz_b" value="0 0.39999997615814 0.3120000064373"/>
+        <variable type="vector3" name="water_settingz_c" value="0.047499947249889 1.3174998760223 0.15500000119209"/>
+        <variable type="vector3" name="surface_settings" value="0.21999999880791 1 0.58999997377396"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_tank_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_backdrop_all/ranc_bdrop_water_tower_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_backdrop_all/ranc_bdrop_water_tower_metal_nm"/>
+        <material_texture file="units/pd2_dlc_ranc/architecture/ext/ranc_ext_backdrop_all/ranc_bdrop_water_tower_metal_gsma" mip="2"/>
+    </material>
+</materials>

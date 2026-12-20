@@ -1,0 +1,55 @@
+{
+    "ehi_cai_mod_title" : "EHI Codes and Info Standalone",
+    "ehi_cai_mod_desc" : "",
+
+    "ehi_cai_level_restart_required" : "Aby se nastavení projevilo, je potřeba restartovat mapu",
+
+    "ehi_cai_language" : "Jazyk",
+    "ehi_cai_language_desc" : "Mění jazyk modifikace. Aby se nový jazyk načetl, je potřeba restartovat mapu.",
+    "ehi_cai_language_1" : "Automaticky",
+
+    "ehi_cai_color_r" : "Č",
+    "ehi_cai_color_g" : "Z",
+    "ehi_cai_color_b" : "M",
+    "ehi_cai_color_y" : "Ž",
+
+    "ehi_cai_preview" : "Náhled (Pro aktualizaci je nutný restart mapy)\nČervený roh ukazuje místo, kde se objeví první sledovač.",
+    "ehi_cai_preview_text" : "Náhled",
+
+    "ehi_cai_x_offset" : "Posun X",
+    "ehi_cai_y_offset" : "Posun Y",
+
+    "ehi_cai_text_scale" : "Měřítko textu",
+    "ehi_cai_text_scale_desc" : "Nastavuje měřítko textu\nTato funkce je užitečná pro hráče s modifikovaným písmem",
+
+    "ehi_cai_scale" : "Měřítko",
+    "ehi_cai_scale_desc" : "Nastavuje měřítko sledovačů. Čím větší číslo, tím jsou sledovače větší a naopak",
+
+    "ehi_cai_tracker_alignment" : "Zarovnání sledovačů",
+    "ehi_cai_tracker_alignment_desc" : "Nastavuje zarovnání sledovačů",
+    "ehi_cai_tracker_alignment_1" : "Svisle; Odshora dolů",
+    "ehi_cai_tracker_alignment_2" : "Svisle; Odspodu nahoru",
+    "ehi_cai_tracker_alignment_3" : "Vodorovně; Zleva doprava",
+    "ehi_cai_tracker_alignment_4" : "Vodorovně; Zprava doleva",
+
+    "ehi_cai_tracker_vertical_w_anim" : "Animace šířky panelu",
+    "ehi_cai_tracker_vertical_w_anim_desc" : "Nastavuje směr animace panelu při změně šířky sledovače",
+    "ehi_cai_tracker_vertical_w_anim_1" : "Zleva doprava",
+    "ehi_cai_tracker_vertical_w_anim_2" : "Zprava doleva",
+
+    "ehi_cai_show_tracker_bg" : "Zobrazovat pozadí ve sledovači",
+    "ehi_cai_show_tracker_bg_desc" : "Zobrazuje pozadí\nJe-li tato funkce vypnutá, pozadí je skryté a animace nejsou viditelné",
+
+    "ehi_cai_show_tracker_corners" : "Zobrazovat rohy ve sledovači",
+    "ehi_cai_show_tracker_corners_desc" : "Zobrazuje bílé rohy",
+
+    "ehi_cai_show_icon_position" : "Pozice ikon",
+    "ehi_cai_show_icon_position_desc" : "Nastavuje pozici ikon ve sledovači",
+    "ehi_cai_show_icon_position_1" : "Vlevo",
+    "ehi_cai_show_icon_position_2" : "Vpravo",
+
+    "ehi_cai_show_trackers" : "Zobrazovat sledovače",
+
+    "ehi_cai_show_waypoints" : "Zobrazovat ukazatele",
+    "ehi_cai_show_waypoints_desc" : "Zobrazuje ukazatele v herním světě"
+}

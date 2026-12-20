@@ -1,0 +1,10 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-go-infamous-automatically-on-full-infamy-pool", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-go-infamous-automatically-on-full-infamy-pool.json" } } ],
+	"name": "Go Infamous automatically on full Infamy Pool",
+	"description": "Go Infamous automatically on full Infamy Pool'.",
+	"author": "",
+	"version": "1.0",
+	"hooks": [
+		{"hook_id": "lib/managers/experiencemanager", "script_path": "experiencemanager.lua"}
+	]
+}

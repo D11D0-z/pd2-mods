@@ -1,0 +1,7 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_table" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_table/vit_prop_statediningroom_table_df"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_table/vit_prop_statediningroom_table_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_table/vit_prop_statediningroom_table_nm"/>
+    </material>
+</materials>

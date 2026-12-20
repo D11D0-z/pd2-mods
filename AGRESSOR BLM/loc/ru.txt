@@ -1,0 +1,69 @@
+{
+	"Berserker_Help_mod_main_menu_title" : "AGRESSOR BLM",
+	"Berserker_Help_mod_main_menu_desc" : "Расширенный и руссифицированный BLM",
+
+	"Berserker_Help_mod_profile_menu_title" : "Настройка для профилей навыков",
+	"Berserker_Help_mod_profile_menu_desc" : "Настройка каждого отдельного профиля навыков",
+	"Berserker_Help_mod_indiv_profile_menu_desc" : "Настройка для профиля '$skillset_name'",
+
+	"Berserker_Help_mod_disable_title" : "Жестокий хост",
+	"Berserker_Help_mod_disable_desc" : "В режиме хоста, выставите настройки для других игроков, основываясь на выших профилях навыков",
+
+	"Berserker_Help_mod_opp_host_diplay_title" : "Проверить настройки 'Жестокий хост'",
+	"Berserker_Help_mod_opp_host_diplay_desc" : "Нажми, что бы проверить выставленные настройки",
+
+	"Berserker_Help_mod_mult_title" : "Процент здоровья",
+	"Berserker_Help_mod_mult_desc" : "Устанавливает процент здоровья, после поднятия",
+
+	"Berserker_Help_mod_combat_cancer_title" : "Без про эффекта боевого медика",
+	"Berserker_Help_mod_combat_cancer_desc" : "Блокирует эффект про версии навыка 'Боевой медик'",
+
+	"Berserker_Help_mod_hacker_cancer_title" : "Без эффекта карты - 'Ботнет'",
+	"Berserker_Help_mod_hacker_cancer_desc" : "Блокирует эффект восстановления здоровья под действием карманного ЕСМ",
+
+	"Berserker_Help_mod_tag_team_cancer_title" : "Без эффекта карты - 'Товарищи по духу'",
+	"Berserker_Help_mod_tag_team_cancer_desc" : "Блокирует эффект восстановления здоровья под действием парилки",
+
+	"Berserker_Help_mod_leech_cancer_title" : "Без эффекта карты - 'Инерция'",
+	"Berserker_Help_mod_leech_cancer_desc" : "Блокирует эффект восстановления здоровья от ампулы",
+
+	"Berserker_Help_mod_fixed_title" : "Фиксация процента здоровья",
+	"Berserker_Help_mod_fixed_desc" : "Фиксирует процент здоровья, значением установленным выше",
+
+	"Berserker_Help_mod_lobby_restricted" : "Хост установил следующие настройки в этом лобби:",
+	"Berserker_Help_mod_lobby_restricted_host_poss" : "В вашем лобби будут установлены следующие настройки:",
+	"Berserker_Help_mod_lobby_restricted_host_real" : "В ваших лобби установлены следующие настройки:",
+	"Berserker_Help_mod_lobby_mult_restr" : "- Минимальный процент здоровья при воскрешении - $multiplier",
+	"Berserker_Help_mod_lobby_fixed_restr" : "- Без фиксации процента здоровья",
+	"Berserker_Help_mod_lobby_unrestricted" : "Хост убрал все оганичения в этом лобби",
+	"Berserker_Help_mod_lobby_unrestricted_host_poss" : "В вашем лобби не будут установлены настройки",
+	"Berserker_Help_mod_lobby_unrestricted_host_real" : "В вашем лобби не установлены настройки",
+
+	"Berserker_Help_mod_1mult" : "по умолчанию",
+	"Berserker_Help_mod_2mult" : "30%",
+	"Berserker_Help_mod_3mult" : "25%",
+	"Berserker_Help_mod_4mult" : "20%",
+	"Berserker_Help_mod_5mult" : "15%",
+	"Berserker_Help_mod_6mult" : "10%",
+	"Berserker_Help_mod_7mult" : "5%",
+	"Berserker_Help_mod_8mult" : "0%",
+
+	"Berserker_Help_mod_1_mult" : "по умолчанию",
+	"Berserker_Help_mod_2_mult" : "30%",
+	"Berserker_Help_mod_3_mult" : "25%",
+	"Berserker_Help_mod_4_mult" : "20%",
+	"Berserker_Help_mod_5_mult" : "15%",
+	"Berserker_Help_mod_6_mult" : "10%",
+	"Berserker_Help_mod_7_mult" : "5%",
+	"Berserker_Help_mod_8_mult" : "0%",
+
+	"Berserker_Help_mod_upgrade_problem" : "Настройки вашего мода были обновлены до последней версии. Выбранныt вами вариантs настроек больше не поддерживается. Для получения дополнительной информации ознакомьтесь с списком изменений на modworkshop.",
+	"Berserker_Help_mod_upgrade_error" : "Мод обнаружил настройки с более высоким номером версии, чем он может обработать. Это может произойти при установке старой версии мода или изменении файла сохранения. Действуйте на свой страх и риск.",
+
+	"Berserker_Help_mod_use_default_title" : "Использовать общие настройки",
+	"Berserker_Help_mod_use_default_desc" : "Использует общие заданные настройки мода",
+	
+	"Berserker_Help_mod_force_application_title" : "Без требования про версии навыка 'Берсеркер'",
+	"Berserker_Help_mod_force_application_desc" : "Убирает требование наличия про версии навыка 'Берсеркер'"
+
+}

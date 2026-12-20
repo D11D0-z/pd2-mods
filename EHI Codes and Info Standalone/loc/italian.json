@@ -1,0 +1,37 @@
+{
+    "ehi_cai_mod_title" : "EHI Codes and Info Standalone",
+    "ehi_cai_mod_desc" : "",
+
+    "ehi_cai_language" : "Lingua",
+    "ehi_cai_language_desc" : "Cambia la lingua della mod. È necessario un caricamento per rendere effettive le modifiche.",
+    "ehi_cai_language_1" : "Rileva automaticamente",
+
+    "ehi_cai_color_r" : "R",
+    "ehi_cai_color_g" : "V",
+    "ehi_cai_color_b" : "B",
+    "ehi_cai_color_y" : "G",
+ 
+    "ehi_cai_preview" : "Anteprima (Richiede il riavvio della mappa perché le modifiche facciano effetto)\nL'angolo rosso indica dove apparirà il primo tracciatore",
+ 
+    "ehi_cai_x_offset" : "Posizione X",
+    "ehi_cai_y_offset" : "Posizione Y",
+ 
+    "ehi_cai_text_scale" : "Dimensione Testo",
+    "ehi_cai_text_scale_desc" : "Imposta la dimensione del testo.\nQuesta funzionalità è utile per i giocatori che modificano il font originale",
+ 
+    "ehi_cai_scale" : "Dimensione",
+    "ehi_cai_scale_desc" : "Imposta la dimensione del tracciatore. Più il numero è alto, più i tracciatori sono grossi e vice versa",
+ 
+    "ehi_cai_tracker_alignment" : "Allineamento Tracciatore",
+    "ehi_cai_tracker_alignment_desc" : "Definisce come dovrebbero allinearsi i tracciatori",
+    "ehi_cai_tracker_alignment_1" : "Verticale; Top to bottom",
+    "ehi_cai_tracker_alignment_2" : "Verticale; Bottom to Top",
+    "ehi_cai_tracker_alignment_3" : "Orizzontale; Left to Right",
+    "ehi_cai_tracker_alignment_4" : "Orizzontale; Right to Left",
+ 
+    "ehi_cai_show_tracker_bg" : "Mostra Sfondo Tracciatore",
+    "ehi_cai_show_tracker_bg_desc" : "Mostra lo sfondo del tracciatore\nQuando disattivato, lo sfondo è nascosto e l'animazione non è visibile",
+ 
+    "ehi_cai_show_waypoints" : "Mostra Punti di Riferimento",
+    "ehi_cai_show_waypoints_desc" : "Mostra le punti di riferimento nel mondo di gioco"
+}

@@ -1,0 +1,18 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="corp_prop_display_monitor" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/props/corp_prop_display_monitors/corp_prop_display_monitor_df"/>
+        <variable type="scalar" name="il_multiplier" value="desklight"/>
+        <self_illumination_texture file="units/pd2_dlc_corp/props/corp_prop_display_monitors/corp_prop_display_monitor_il"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/props/corp_prop_display_monitors/corp_prop_display_monitor_nm"/>
+        <material_texture file="units/pd2_dlc_corp/props/corp_prop_display_monitors/corp_prop_display_monitor_gsma"/>
+        <variable type="scalar" name="il_bloom" value="0.15100000717212"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="corp_prop_display_monitor_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/props/corp_prop_display_monitors/corp_prop_display_monitor_df"/>
+        <variable type="scalar" name="il_multiplier" value="desklight"/>
+        <self_illumination_texture file="units/pd2_dlc_corp/props/corp_prop_display_monitors/corp_prop_display_monitor_il"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/props/corp_prop_display_monitors/corp_prop_display_monitor_nm"/>
+        <material_texture file="units/pd2_dlc_corp/props/corp_prop_display_monitors/corp_prop_display_monitor_gsma"/>
+        <variable type="scalar" name="il_bloom" value="0.15100000717212"/>
+    </material>
+</materials>

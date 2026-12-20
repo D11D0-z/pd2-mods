@@ -1,0 +1,39 @@
+<materials version="3">
+    <material name="mat_chca_stone" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" decal_material="no_decal">
+        <diffuse_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_concrete_ground_01_df"/>
+        <material_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_concrete_ground_01_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_plaster_painted_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_courtyard_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_elevator/rvd_elevator_doors_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_elevator/rvd_elevator_doors_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/architecture/rvd_int/rvd_elevator/rvd_elevator_doors_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_int_ornate_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_ornate_trim_sheet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_ornate_trim_sheet_nm"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_ornate_trim_sheet_gsma"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" name="mat_glass_courtyard" version="2">
+        <variable type="vector3" name="fresnel_settings" value="2 1 0.59999996423721"/>
+        <opacity_texture file="units/payday2/props/com_prop_barista_counters/com_prop_glass_op"/>
+        <diffuse_texture file="units/payday2/props/com_prop_barista_counters/com_prop_glass_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" name="mat_glass_frosted" version="2">
+        <opacity_texture file="units/payday2/architecture/lux/lux_ext_glass_01_op"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <diffuse_texture file="units/pd2_dlc_sand/architecture/int/int_textures/sand_int_glass/sand_int_glass_01_df"/>
+        <variable type="vector3" name="fresnel_settings" value="0.74000000953674 0.5799999833107 0.68999999761581"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="0 7504 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_conference_table" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_conference_table/chca_prop_chinese_conference_table_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_conference_table/chca_prop_chinese_conference_table_nm"/>
+        <material_texture file="units/pd2_dlc_chca/props/chca_prop_chinese_conference_table/chca_prop_chinese_conference_table_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mullplan" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_mullplan/ch_int_mullplan_df"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

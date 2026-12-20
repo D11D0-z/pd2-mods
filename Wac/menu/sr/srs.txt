@@ -1,0 +1,41 @@
+{
+	"menu_id" : "wac_menu_sr_srs",
+	"parent_menu_id" : "wac_menu_sr",
+	"title" : "bm_w_desertfox",
+	"items" : [
+		{
+			"title" : "wac_replace_stndb_title",
+			"id" : "text_wac_replace_stndb_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_srsshortb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_srsshortb",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_desertfox_b_long"
+			],
+			"value" : "replace_srsshortb",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_desertfox_b_long",
+			"id" : "text_bm_wp_desertfox_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_srslongb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_srslongb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_srslongb",
+			"default_value" : 1
+		}
+	]
+}

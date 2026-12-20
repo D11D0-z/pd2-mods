@@ -1,0 +1,17 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE" name="mat_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_main_gate_01/sah_prop_main_gate_alpha_01_df" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/props/sah_prop_main_gate_01/sah_prop_main_gate_alpha_01_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:GSMA_TEXTURE:OPACITY_TEXTURE" name="mat_alpha_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_main_gate_01/sah_prop_main_gate_alpha_01_df" mip="1"/>
+        <variable type="scalar" name="alpha_ref" value="0.12500000593718"/>
+        <opacity_texture file="units/pd2_dlc_sah/props/sah_prop_main_gate_01/sah_prop_main_gate_alpha_01_op" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/props/sah_prop_main_gate_01/sah_prop_main_gate_alpha_01_gsma" mip="1"/>
+        <reflection_texture file="units/pd2_dlc_dah/environments/cubemaps/cubemap_white_highlight_blurry" type="cubemap"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_BIGPROPS" name="mat_fence_stone" version="2">
+        <diffuse_texture file="units/payday2/props/str_prop_park_fence/str_prop_park_fence_stone_df" mip="1"/>
+        <bump_normal_texture file="units/payday2/props/str_prop_park_fence/str_prop_park_fence_stone_nm" mip="1"/>
+    </material>
+</materials>

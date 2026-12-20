@@ -1,0 +1,48 @@
+{
+	"menu_id" : "wac_menu_pis_p30l",
+	"parent_menu_id" : "wac_menu_pis",
+	"title" : "bm_w_packrat",
+	"items" : [
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_p30lwickcomp",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_p30lwickcomp",
+			"value" : "replace_p30lwickcomp",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_p30lextmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_p30lextmag",
+			"value" : "replace_p30lextmag",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_packrat_o_expert",
+			"id" : "text_bm_wp_packrat_o_expert",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_p30lfibersights",
+			"title" : "",
+			"callback" : "callback_toggle_replace_p30lfibersights",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndsight_title"
+			],
+			"value" : "replace_p30lfibersights",
+			"default_value" : 1
+		}
+	]
+}

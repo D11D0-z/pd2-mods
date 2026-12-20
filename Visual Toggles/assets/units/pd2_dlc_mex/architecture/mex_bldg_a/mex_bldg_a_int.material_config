@@ -1,0 +1,65 @@
+<materials version="3">
+
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+
+	<material name="mat_int_concrete_floor_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/air_hangar_segment/air_conc01_a_df" />
+		<bump_normal_texture file="units/payday2/architecture/air_hangar_segment/air_conc01_nm" />
+	</material>
+	<material name="mat_int_plaster_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc1/architecture/hcm_int_falcogini/hcm_int_painted_plaster_df" />
+		<bump_normal_texture file="units/pd2_dlc1/architecture/hcm_int_falcogini/hcm_int_painted_plaster_nm" />
+	</material>
+	<material name="mat_int_toilet_floor_tiles2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_cro/ind_security_building_a/textures/floor_tiles_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_cro/ind_security_building_a/textures/floor_tiles_01_nm" />
+	</material>
+	<material name="mat_int_toilet_wall_tiles2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_tiles_wall_02_df" />
+		<bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_tiles_wall_02_nm" />
+	</material>
+	<material name="mat_int_toilet_wall_tiles_vtx2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_tiles_wall_02_df" />
+		<bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/rvd_int_tiles_wall_02_nm" />
+	</material>
+	<material name="mat_metal_beam_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_metal_beam_01_df" />
+		<bump_normal_texture file="units/pd2_dlc_mex/architecture/ext_textures/mex_metal_beam_01_nm" />
+	</material>
+	<material name="mat_roof_dirty" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_ceiling_int_02_dirt_df"/>
+		<diffuse_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_ceiling_int_02_df"/>
+		<diffuse_layer1_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_ceiling_int_01_mask_df"/>
+		<bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_ceiling_int_02_dirt_nm"/>
+		<normal_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_ceiling_int_01_nm"/>
+	</material>
+	<material name="mat_upper_floow_walls" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_01_dirt_df"/>
+		<diffuse_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_01_df"/>
+		<diffuse_layer1_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_01_mask_df"/>
+		<bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_01_dirt_nm"/>
+		<normal_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_01_nm"/>
+	</material>
+	<material name="mat_upper_wall" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_tile_dirt_df"/>
+		<diffuse_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_tile_df"/>
+		<diffuse_layer1_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_tile_mask_df"/>
+		<bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_tile_nm"/>
+		<normal_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_tile_nm"/>
+	</material>
+	<material name="mat_wall_plaster" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_tile_df" />
+		<bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_corridor_wall_tile_nm" />
+	</material>
+	<material name="mat_wood_floor" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_floor_int_05_dirt_df"/>
+		<diffuse_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_floor_int_05_df"/>
+		<diffuse_layer1_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_floor_int_05_mask_df"/>
+		<bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_floor_int_05_nm"/>
+		<normal_layer0_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_floor_int_05_nm"/>
+	</material>
+	<material name="mat_wooden_beam_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_born/architecture/bor_clubhouse/bor_clubhouse_wood_beams_df" />
+		<bump_normal_texture file="units/pd2_dlc_born/architecture/bor_clubhouse/bor_clubhouse_wood_beams_nm" />
+	</material>
+</materials>

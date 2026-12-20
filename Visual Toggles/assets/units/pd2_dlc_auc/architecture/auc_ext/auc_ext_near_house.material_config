@@ -1,0 +1,53 @@
+<materials version="3">
+    <material version="2" name="mat_wall_int" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_wall_int_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_wall_int_nm"/>
+        <material_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_wall_int_gsma"/>
+    </material>
+    <material version="2" name="mat_beams" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_holly/river/props/lxa_prop_traintrack_fence/lxa_prop_traintrack_fence_df"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/river/props/lxa_prop_traintrack_fence/lxa_prop_traintrack_fence_nm"/>
+        <variable value="0.035000001662411" type="scalar" name="alpha_ref"/>
+    </material>
+    <material version="2" name="mat_ext_wood" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_wood_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_wood_nm"/>
+        <material_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_wood_gsma"/>
+    </material>
+    <material version="2" name="mat_floor_02" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_floor_01_nm"/>
+        <material_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_floor_01_gsma"/>
+    </material>
+    <material version="2" name="mat_chrome" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_metallics_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_gsma"/>
+    </material>
+    <material version="2" name="mat_water" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_main_building/lxa_ext_wall_03_df"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_main_building/lxa_ext_wall_03_nm"/>
+    </material>
+    <material version="2" name="mat_floor_01" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_auc/architecture/auc_ext/textures/auc_ext_concrete_gsma"/>
+    </material>
+    <material version="2" name="mat_railing" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_holly/river/props/lxa_prop_traintrack_fence/lxa_prop_traintrack_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/river/props/lxa_prop_traintrack_fence/lxa_prop_traintrack_metal_nm"/>
+    </material>
+    <material version="2" name="mat_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE">
+        <variable value="2 1 0.6" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_small_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+    <material version="2" name="mat_wall" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_SEPERATE:BLEND_NORMAL:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR">
+        <diffuse_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_main_building/lxa_concrete_bare_dirty_df"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_main_building/lxa_concrete_bare_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_main_building/lxa_concrete_bare_dirty_df"/>
+        <bump_normal_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_main_building/lxa_concrete_bare_nm"/>
+        <normal_layer0_texture file="units/pd2_dlc_holly/mansion/architecture/lxa_man_main_building/lxa_concrete_bare_nm"/>
+    </material>
+</materials>

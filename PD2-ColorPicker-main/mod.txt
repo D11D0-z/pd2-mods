@@ -1,0 +1,17 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-pd2-colorpicker-main", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-pd2-colorpicker-main.json" } } ],
+	"name" : "Colorpicker",
+	"description" : "A utility mod to allow for easy color selection.",
+	"author" : "",
+	"contact" : "",
+	"version" : "6",
+	"blt_version" : 2,
+	"color" : "255 255 255",
+	"image" : "icon.png",
+	"hooks" : [
+		{
+			"hook_id" : "lib/managers/menumanager",
+			"script_path" : "colorpicker.lua"
+		}
+	]
+}

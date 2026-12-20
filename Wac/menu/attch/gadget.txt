@@ -1,0 +1,167 @@
+{
+	"menu_id" : "wac_menu_attch_gadget",
+	"parent_menu_id" : "wac_menu_attch",
+	"title" : "bm_menu_gadget",
+	"items" : [
+		{
+			"title" : "bm_wp_upg_fl_ass_laser",
+			"id" : "text_bm_wp_upg_fl_ass_laser",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_compactlaser",
+			"title" : "",
+			"callback" : "callback_toggle_replace_compactlaser",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_fl_ass_smg_sho_peqbox",
+				"bm_wp_upg_fl_ass_smg_sho_surefire",
+				"wac_nomodellaser_multi"
+			],
+			"value" : "replace_compactlaser",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_fl_ass_peq15",
+			"id" : "text_bm_wp_upg_fl_ass_peq15",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_peq15",
+			"title" : "",
+			"callback" : "callback_toggle_replace_peq15",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_fl_ass_smg_sho_peqbox",
+				"bm_wp_upg_fl_ass_smg_sho_surefire",
+				"wac_nomodellaser_multi"
+			],
+			"value" : "replace_peq15",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_fl_ass_utg",
+			"id" : "text_bm_wp_upg_fl_ass_utg",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_utg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_utg",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_fl_ass_peq15",
+				"bm_wp_upg_fl_ass_smg_sho_peqbox",
+				"bm_wp_upg_fl_ass_smg_sho_surefire",
+				"wac_nomodellaser_multi"
+			],
+			"value" : "replace_utg",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_fl_dbal_laser",
+			"id" : "text_bm_wp_upg_fl_dbal_laser",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_dbal_laser",
+			"title" : "",
+			"callback" : "callback_toggle_replace_dbal_laser",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_fl_ass_peq15",
+				"bm_wp_upg_fl_ass_smg_sho_peqbox",
+				"bm_wp_upg_fl_ass_smg_sho_surefire",
+				"wac_nomodellaser_multi"
+			],
+			"value" : "replace_dbal_laser",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_upg_fl_x400v",
+			"id" : "text_bm_wp_upg_fl_x400v",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_x400v",
+			"title" : "",
+			"callback" : "callback_toggle_replace_x400v",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_fl_pis_laser",
+				"bm_wp_upg_fl_crimson",
+				"bm_wp_upg_fl_pis_tlr1",
+				"bm_wp_upg_fl_pis_perst",
+				"wac_nomodellaser_multi"
+			],
+			"value" : "replace_x400v",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_fl_crimson",
+			"id" : "text_bm_wp_upg_fl_crimson",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_cmr201",
+			"title" : "",
+			"callback" : "callback_toggle_replace_cmr201",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_fl_pis_laser",
+				"bm_wp_upg_fl_pis_tlr1",
+				"bm_wp_upg_fl_pis_perst",
+				"wac_nomodellaser_multi"
+			],
+			"value" : "replace_cmr201",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_fl_pis_m3x",
+			"id" : "text_bm_wp_upg_fl_pis_m3x",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m3x",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m3x",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_fl_pis_tlr1"
+			],
+			"value" : "replace_m3x",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_fl_pis_perst",
+			"id" : "text_bm_wp_upg_fl_pis_perst",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_pis_perst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_pis_perst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_upg_fl_pis_laser",
+				"bm_wp_upg_fl_crimson",
+				"bm_wp_upg_fl_pis_tlr1",
+				"wac_nomodellaser_multi"
+			],
+			"value" : "replace_pis_perst",
+			"default_value" : 1
+		}
+	]
+}

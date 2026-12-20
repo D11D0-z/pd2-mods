@@ -1,0 +1,18 @@
+<materials version="3">
+    <material name="mat_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2">
+        <variable type="vector3" name="fresnel_settings" value="1.5599999427795 0.62999999523163 1"/>
+        <opacity_texture file="units/glass/window_glass/windows_op_frosted glass_op" mip="1"/>
+        <diffuse_texture file="units/glass/window_glass/window_glass_turcose_df" mip="1"/>
+        <reflection_texture file="environments/cubemaps/cube_red_01" type="cubemap"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_photo" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_painting_president/vit_prop_painting_president_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_painting_president/vit_prop_painting_president_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_painting_president/vit_prop_painting_president_gsma" mip="1"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE" version="2" name="mat_text">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_painting_president/vit_prop_painting_president_text_df"/>
+        <opacity_texture file="units/pd2_dlc_vit/props/vit_prop_painting_president/vit_prop_painting_president_text_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_painting_president/vit_prop_painting_president_text_nm"/>
+    </material>
+</materials>

@@ -1,0 +1,79 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="door_mat_prop_bedroom_doorcrest_white1" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_office_doorcrest/sfm_prop_office_doorcrest_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="door_mat_sfm_white_side1" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_office_door_black/sfm_prop_office_door_black_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_mainroom_wall_red_square" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/sfm_int_mainroom/sfm_mainroom_wall_df"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/sfm_int_mainroom/sfm_mainroom_wall_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/sfm_int_mainroom/sfm_mainroom_wall_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:" name="mat_prop_bedroom_doorcrest_white" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_crest/sfm_prop_bedroom_crest_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_crest/sfm_prop_bedroom_crest_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_sfm_mainroom_white_door" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_doorframe/sfm_prop_bedroom_door_white_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/props/sfm_prop_bedroom_doorframe/sfm_prop_bedroom_door_white_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_sfm_mainroon_dado_rail" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_mainroom_marble_dado_rail_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_mainroom_marble_dado_rail_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_sfm_office_wall_001" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GSMA_TEXTURE:NORMALMAP:SKINNED_1WEIGHT:VERTEX_COLOR" name="mat_red_wall_blend_skinned" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/architecture/int/sfm_int_mainroom/sfm_mainroom_wall_df"/>
+        <variable type="vector3" name="blend_control" value="0.1499999910593 0.10000000149012 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/architecture/int/sfm_int_mainroom/sfm_mainroom_wall_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/architecture/int/sfm_int_mainroom/sfm_mainroom_wall_gsma"/>
+        <reflection_texture file="environments/cubemaps/cubemap_bank_01" type="cubemap"/>
+    </material>
+
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_red_wall_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/architecture/int/sfm_int_mainroom/sfm_mainroom_wall_df"/>
+        <variable type="vector3" name="blend_control" value="0.1499999910593 0.10000000149012 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/architecture/int/sfm_int_mainroom/sfm_mainroom_wall_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/architecture/int/sfm_int_mainroom/sfm_mainroom_wall_gsma"/>
+    </material>
+
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_bottom_trim_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_mainroom_marble_dado_rail_df"/>
+        <variable type="vector3" name="blend_control" value="0.28999999165535 0.40000000596046 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_mainroom_marble_dado_rail_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_mainroom_marble_dado_rail_df"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GSMA_TEXTURE:NORMALMAP:SKINNED_1WEIGHT:VERTEX_COLOR" name="mat_black_marble_blend_skinned" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_df"/>
+        <variable type="vector3" name="blend_control" value="0.15999999642372 0.10000000149012 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_gsma"/>
+        <reflection_texture file="environments/cubemaps/cubemap_flat_bathroom" type="cubemap"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_black_marble_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_df"/>
+        <variable type="vector3" name="blend_control" value="0.15999999642372 0.10000000149012 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_mainroom_broken_wall_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/architecture/int/textures/sfm_int_black_marble_gsma"/>
+    </material>
+</materials>

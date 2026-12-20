@@ -1,0 +1,13 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_table_dining" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_int_table_chair_dining/sfm_prop_int_table_dining_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/props/sfm_prop_int_table_chair_dining/sfm_prop_int_table_dining_nm"/>
+        <material_texture file="units/pd2_dlc_friend/props/sfm_prop_int_table_chair_dining/sfm_prop_int_table_dining_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_table_dining_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_int_table_chair_dining/sfm_prop_int_table_dining_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/props/sfm_prop_int_table_chair_dining/sfm_prop_int_table_dining_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_friend/props/sfm_prop_int_table_chair_dining/sfm_prop_int_table_dining_gsma" mip="4"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

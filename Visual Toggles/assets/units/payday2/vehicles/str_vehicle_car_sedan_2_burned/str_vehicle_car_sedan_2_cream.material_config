@@ -1,0 +1,57 @@
+<materials version="3" group="str_vehicle_car_sedan_2_burned">
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mtr_mull" version="2">
+        <diffuse_texture file="units/payday2/props/shadow_mullplan/shadow_mullplan_df"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:DOUBLE_SIDED:OPACITY_FADE" name="mtr_glass" version="2">
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.59999996423721"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_vehicle_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_vehicle_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+        <variable type="vector3" name="opacity_fade" value="10 4000 0"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:DOUBLE_SIDED:NORMALMAP:OPACITY_FADE" name="mtr_glass_dmg" version="2">
+        <variable type="vector3" name="fresnel_settings" value="2 1 0.59999996423721"/>
+        <opacity_texture file="units/payday2/glass/glass_shattered_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_shattered_df"/>
+        <bump_normal_texture file="units/payday2/glass/glass_shattered_nm"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+        <variable type="vector3" name="opacity_fade" value="10 4000 0"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:DOUBLE_SIDED:OPACITY_FADE:SKINNED_1WEIGHT" name="mtr_glass_skin" version="2">
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.59999996423721"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_vehicle_df"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_vehicle_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+        <variable type="vector3" name="opacity_fade" value="10 4000 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_1WEIGHT" name="mtr_light" version="2">
+        <diffuse_texture file="units/payday2/vehicles/str_vehicle_car_limo/str_vehicle_car_limo_light_df"/>
+        <bump_normal_texture file="units/payday2/vehicles/str_vehicle_car_limo/str_vehicle_car_limo_light_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" name="mtr_light_il" version="2">
+        <variable type="scalar" name="il_multiplier" value="reddot"/>
+        <self_illumination_texture file="units/payday2/vehicles/str_vehicle_car_limo/str_vehicle_car_limo_light_il"/>
+        <diffuse_texture file="units/payday2/vehicles/str_vehicle_car_limo/str_vehicle_car_limo_light_df"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:OPACITY_TEXTURE:SKINNED_1WEIGHT" name="mtr_logos" version="2">
+        <diffuse_texture file="units/payday2/vehicles/str_vehicle_car_sedan_2/str_vehicle_car_sedan_2_logo_df"/>
+        <opacity_texture file="units/payday2/vehicles/str_vehicle_car_sedan_2/str_vehicle_car_sedan_2_logo_op"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_3WEIGHTS" name="mtr_vehicle" version="2">
+        <diffuse_texture file="units/payday2/vehicles/str_vehicle_car_sedan_2/str_vehicle_car_sedan_2_cream_df"/>
+        <bump_normal_texture file="units/payday2/vehicles/str_vehicle_car_sedan_2/str_vehicle_car_sedan_2_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SKINNED_1WEIGHT" name="mtr_burned" version="2">
+        <diffuse_texture file="units/payday2/vehicles/str_vehicle_car_sedan_2_burned/burned_sedan_df"/>
+        <bump_normal_texture file="units/payday2/vehicles/str_vehicle_car_sedan_2_burned/burned_sedan_nm"/>
+    </material>
+    <material decal_material="metal" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2" name="mat_des_prop_gascan">
+        <bump_normal_texture file="units/world/props/desert/des_prop_gascan/des_prop_gascan_nm"/>
+        <diffuse_texture file="units/world/props/desert/des_prop_gascan/des_prop_gascan_df"/>
+    </material>
+    <material name="mat_des_prop_gascan_destroyed" decal_material="metal" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <bump_normal_texture file="units/world/props/desert/des_prop_gascan/des_prop_gascan_nm"/>
+        <diffuse_texture file="units/world/props/desert/des_prop_gascan/des_prop_gascan_destroyed_df"/>
+    </material>
+    <material render_template="shadow_caster_only" version="2" name="shadow_caster"/>
+</materials>

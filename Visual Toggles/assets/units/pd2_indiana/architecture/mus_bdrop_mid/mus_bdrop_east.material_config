@@ -1,0 +1,25 @@
+<materials version="3">
+    <material name="mtr_bdrop" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_bdrop_mid/mus_bdrop_mid_east_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_bdrop_mid/mus_bdrop_mid_east_nm"/>
+    </material>
+    <material name="mtr_near_east" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_bdrop_mid/mus_bdrop_near_east_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_bdrop_mid/mus_bdrop_near_east_nm"/>
+    </material>
+    <material name="mtr_bridge" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_bdrop_mid/mus_bdrop_near_east_bridge_df"/>
+        <bump_normal_texture file="units/pd2_indiana/architecture/mus_bdrop_mid/mus_bdrop_near_east_bridge_nm"/>
+    </material>
+    <material name="mtr_il" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_bdrop_mid/mus_bdrop_mid_east_il"/>
+        <self_illumination_texture file="units/pd2_indiana/architecture/mus_bdrop_mid/mus_bdrop_mid_east_il"/>
+        <variable value="streetlight" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mtr_il_near" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/pd2_indiana/architecture/mus_bdrop_mid/mus_bdrop_near_east_il"/>
+        <self_illumination_texture file="units/pd2_indiana/architecture/mus_bdrop_mid/mus_bdrop_near_east_il"/>
+        <variable value="streetlight" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

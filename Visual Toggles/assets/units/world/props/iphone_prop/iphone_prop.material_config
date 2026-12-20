@@ -1,0 +1,7 @@
+<materials version="3">
+    <material name="iphone" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/world/props/iphone/iphone_df"/>
+        <self_illumination_texture file="units/world/props/iphone/iphone_il"/>
+        <variable value="sun" type="scalar" name="il_multiplier"/>
+    </material>
+</materials>

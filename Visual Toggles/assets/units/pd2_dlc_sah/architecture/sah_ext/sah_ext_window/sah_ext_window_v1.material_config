@@ -1,0 +1,51 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_window_frame" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_window/sah_ext_window_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_window/sah_ext_window_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_window/sah_ext_window_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_window_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_window/sah_ext_window_trim_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_window/sah_ext_window_trim_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_window/sah_ext_window_trim_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:NORMALMAP_DEPTH_TEXTURE:NORMALMAP_UV1:PARALLAX" name="mat_white_marble_ornament_trims_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_ornament_trims_01/sah_white_marble_ornament_trims_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_ornament_trims_01/sah_white_marble_ornament_trims_01_dnm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_ornament_trims_01/sah_white_marble_ornament_trims_01_gsma" mip="1"/>
+        <reflection_texture file="units/pd2_dlc_dah/environments/cubemaps/cubemap_white_highlight" type="cubemap"/>
+        <variable type="scalar" name="parallax_scale" value="0.084000003989786"/>
+        <variable type="scalar" name="parallax_layers" value="5"/>
+    </material>
+    <material version="2" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" name="mat_glass" decal_material="glass_breakable">
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.59999996423721"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_small_op" mip="1"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_dark_df" mip="1"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_glass_door" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_glass_door/sah_ext_glass_door_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_glass_door/sah_ext_glass_door_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_glass_door/sah_ext_glass_door_gsma" mip="2"/>
+    </material>
+    <material name="mat_glass_shattered" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" decal_material="glass_breakable" version="2">
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.59999996423721"/>
+        <opacity_texture file="units/payday2/glass/glass_shattered_op" mip="1"/>
+        <diffuse_texture file="units/payday2/glass/glass_shattered_dark_df" mip="1"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+            <material render_template="generic:DIFFUSE_TEXTURE" name="gensec" version="2">
+        <diffuse_texture file="units/pd2_indiana/props/mus_prop_exhibit_display_set/mus_prop_exhibit_display_sign_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_frame" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_glass_door/sah_ext_glass_door_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_glass_door/sah_ext_glass_door_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/architecture/sah_ext/sah_ext_glass_door/sah_ext_glass_door_gsma" mip="2"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:DIFFUSE0_TINT" name="mat_glow" version="2">
+        <variable type="scalar" name="intensity" value="identity"/>
+        <diffuse_texture file="units/pd2_dlc_tag/props/tag_prop_glow_ext_window/tag_prop_glow_ext_window_il" mip="1"/>
+        <variable type="vector3" name="tint_diffuse0_color" value="0.54330706596375 0.38351088762283 0.27911069989204"/>
+    </material>	
+	<material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

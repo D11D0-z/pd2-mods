@@ -1,0 +1,19 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-p-draw-v4-purple", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-p-draw-v4-purple.json" } } ],
+	"name": "DRAW",
+	"description": "DRAW.",
+	"author": "",
+	"version": "1",
+	"blt_version" : 2.0,
+	"keybinds" : [
+	{
+		"keybind_id" : "draw",
+		"name" : "draw",
+		"description" : "Press this key to  draw",
+		"script_path" : "draw.lua",
+		"run_in_menu" : true,
+		"run_in_game" : true,
+		"localized" : false
+	}
+	]
+}

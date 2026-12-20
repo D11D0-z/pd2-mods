@@ -1,0 +1,16 @@
+<materials version="3">
+    <material render_template="opacity:DIFFUSE_TEXTURE" version="2" name="mat_int_shattered_glass">
+        <opacity_texture file="units/world/architecture/glass/glass_shattered_generic_diamond_op"/>
+        <diffuse_texture file="units/world/architecture/glass/glass_shattered_generic2_diamond_df"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" name="mat_glass" version="2">
+        <variable type="vector3" name="fresnel_settings" value="1.2200000286102 0.34000000357628 0.55000001192093"/>
+        <opacity_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_glass_logo_op"/>
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_glass_logo_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE" name="mat_int_middle_cover_reflection" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_entryhall_mirror/vit_prop_entryhall_mirror_df"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_entryhall_mirror/vit_prop_entryhall_mirror_gsma" mip="1"/>
+    </material>
+</materials>

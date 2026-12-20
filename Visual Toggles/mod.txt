@@ -1,0 +1,28 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-visual-toggles", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-visual-toggles.json" } } ],
+	"name" : "Visual Toggles",
+	"author" : "",
+	"version" : "1",
+	"blt_version" : 2,
+	"hooks" : [
+		{ "hook_id" : "lib/setups/setup", "script_path" : "assets.lua" },
+		{ "hook_id" : "lib/setups/gamesetup", "script_path" : "lights.lua" },
+		{ "hook_id" : "lib/managers/menumanager", "script_path" : "menu.lua" },
+		{ "hook_id" : "core/lib/managers/coresequencemanager", "script_path" : "glass.lua" },
+		{ "hook_id" : "core/lib/utils/dev/editor/coreworlddefinition", "script_path" : "worlddefinition.lua" },
+		{ "hook_id" : "core/lib/managers/viewport/corescriptviewport", "script_path" : "viewport.lua" },
+		{ "hook_id" : "core/lib/managers/viewport/coreviewportmanager", "script_path" : "viewport.lua" },
+		{ "hook_id" : "core/lib/managers/viewport/environment/coreenvironmenthandler", "script_path" : "environment.lua" },
+		{ "hook_id" : "core/lib/managers/viewport/environment/coreenvironmentfeeder", "script_path" : "feeder.lua" }
+	],
+	"keybinds" : [
+		{
+			"keybind_id" : "fullbright_toggle",
+			"name" : "Fullbright on / off",
+			"script_path" : "toggle.lua",
+			"run_in_menu" : true,
+			"run_in_game" : true,
+			"localized" : false
+		}
+	]
+}

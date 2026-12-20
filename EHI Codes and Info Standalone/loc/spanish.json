@@ -1,0 +1,55 @@
+{
+    "ehi_cai_mod_title" : "EHI Codes and Info Standalone",
+    "ehi_cai_mod_desc" : "",
+
+    "ehi_cai_level_restart_required" : "Se requiere un reinicio de nivel para que los cambios surtan efecto.",
+
+    "ehi_cai_language" : "Idioma",
+    "ehi_cai_language_desc" : "Cambiar el idioma del mod. (Se requiere un reinicio de nivel para que los cambios surtan efecto)",
+    "ehi_cai_language_1" : "Detectar automáticamente",
+
+    "ehi_cai_color_r" : "R",
+    "ehi_cai_color_g" : "V",
+    "ehi_cai_color_b" : "Az",
+    "ehi_cai_color_y" : "Am",
+
+    "ehi_cai_preview" : "VISTA PREVIA (Se requiere un reinicio de nivel para que los cambios surtan efecto)\nLa esquina roja indica donde aparecerá el primer contador.",
+    "ehi_cai_preview_text" : "Vista previa",
+
+    "ehi_cai_x_offset" : "Posición horizontal (Eje X)",
+    "ehi_cai_y_offset" : "Posición vertical (Eje Y)",
+
+    "ehi_cai_text_scale" : "Tamaño del texto",
+    "ehi_cai_text_scale_desc" : "Ajustar el tamaño del texto de los contadores.\nEsta característica es útil para jugadores con fuentes personalizadas.",
+
+    "ehi_cai_scale" : "Tamaño",
+    "ehi_cai_scale_desc" : "Ajustar el tamaño de los contadores.\nCuanto mayor sea el número, más grandes serán los contadores y viceversa.",
+
+    "ehi_cai_tracker_alignment" : "Alineación",
+    "ehi_cai_tracker_alignment_desc" : "Definir cómo se alinean los contadores en pantalla.",
+    "ehi_cai_tracker_alignment_1" : "En vertical; De arriba abajo",
+    "ehi_cai_tracker_alignment_2" : "En vertical; De abajo arriba",
+    "ehi_cai_tracker_alignment_3" : "En horizontal; De izquierda a derecha",
+    "ehi_cai_tracker_alignment_4" : "En horizontal; De derecha a izquierda",
+
+    "ehi_cai_tracker_vertical_w_anim" : "Anim. de ancho",
+    "ehi_cai_tracker_vertical_w_anim_desc" : "Define la dirección de la animación cuando cambia el ancho del contador.",
+    "ehi_cai_tracker_vertical_w_anim_1" : "Izquierda a derecha",
+    "ehi_cai_tracker_vertical_w_anim_2" : "Derecha a izquierda",
+
+    "ehi_cai_show_tracker_bg" : "Mostrar fondo del contador",
+    "ehi_cai_show_tracker_bg_desc" : "Muestra el fondo de los contadores.\nAl desactivar esta opción, los fondos y animaciones no se mostrarán.",
+
+    "ehi_cai_show_tracker_corners" : "Mostrar bordes del contador",
+    "ehi_cai_show_tracker_corners_desc" : "Muestra el borde de los contadores.",
+
+    "ehi_cai_show_icon_position" : "Posición de íconos",
+    "ehi_cai_show_icon_position_desc" : "Define la posición de los íconos en el contador.",
+    "ehi_cai_show_icon_position_1" : "Izquierda",
+    "ehi_cai_show_icon_position_2" : "Derecha",
+
+    "ehi_cai_show_trackers" : "Mostrar Contadores",
+
+    "ehi_cai_show_waypoints" : "Mostrar marcadores",
+    "ehi_cai_show_waypoints_desc" : "Muestra los marcadores en los mapas."
+}

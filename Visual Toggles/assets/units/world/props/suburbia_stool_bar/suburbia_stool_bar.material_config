@@ -1,0 +1,6 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" decal_material="cloth" version="2" name="mtr_stool_bar">
+        <bump_normal_texture file="units/world/props/suburbia_stool_bar/suburbia_stool_bar_nm"/>
+        <diffuse_texture file="units/world/props/suburbia_stool_bar/suburbia_stool_bar_df"/>
+    </material>
+</materials>

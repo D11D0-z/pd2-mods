@@ -1,0 +1,27 @@
+<materials version="3">
+	<material name="mtr_flag" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_pex/props/pex_prop_flag_mexican/pex_prop_flag_mexican_df" />
+		<bump_normal_texture file="units/pd2_dlc_aru/props/aru_prop_flag_british/aru_prop_flag_british_nm" mip="1" />
+	</material>
+	<material name="mtr_flag_cube" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_pex/props/pex_prop_flag_mexican/pex_prop_flag_mexican_df" />
+		<bump_normal_texture file="units/pd2_dlc_aru/props/aru_prop_flag_british/aru_prop_flag_british_nm" mip="1" />
+	</material>
+	<material name="mtr_flag_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_pex/props/pex_prop_flag_mexican/pex_prop_flag_mexican_df" mip="4" />
+		<bump_normal_texture file="units/pd2_dlc_aru/props/aru_prop_flag_british/aru_prop_flag_british_nm" mip="4" />
+	</material>
+	<material name="mtr_flag_cube_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_pex/props/pex_prop_flag_mexican/pex_prop_flag_mexican_df" mip="4" />
+		<bump_normal_texture file="units/pd2_dlc_aru/props/aru_prop_flag_british/aru_prop_flag_british_nm" mip="4" />
+	</material>
+	<material name="mtr_flag_federal" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_pex/props/pex_prop_flag_mexican/pex_prop_flag_mexican_federal_df" />
+		<bump_normal_texture file="units/pd2_dlc_aru/props/aru_prop_flag_british/aru_prop_flag_british_nm" />
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+	<material name="mtr_flag_federal_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_pex/props/pex_prop_flag_mexican/pex_prop_flag_mexican_federal_df" mip="4" />
+		<bump_normal_texture file="units/dev_tools/temp_textures/temp_texture_nm" />
+	</material>
+</materials>

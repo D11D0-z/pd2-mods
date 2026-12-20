@@ -1,0 +1,50 @@
+<materials version="3">
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material name="globe_mat_NT" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/world/props/bank/bank_globe/world_df"/>
+    </material>
+    <material name="mesh" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF" version="2">
+        <diffuse_texture file="units/world/props/bank/bank_globe/mesh_df"/>
+        <variable value="0.56200003623962" type="scalar" name="alpha_ref"/>
+    </material>
+    <material name="globe_Mat_1" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:SIMPLE_TINT" version="2">
+        <diffuse_texture file="units/world/props/bank/bank_globe/world_df"/>
+        <variable value="0.24500000476837" type="scalar" name="alpha_ref"/>
+        <variable value="0.57254904508591 0.48947334289551 0.40190699696541" type="vector3" name="tint_color"/>
+    </material>
+    <material name="globe_Mat_2" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:SIMPLE_TINT" version="2">
+        <diffuse_texture file="units/world/props/bank/bank_globe/world_df"/>
+        <variable value="0.24500000476837" type="scalar" name="alpha_ref"/>
+        <variable value="0.36609542369843 0.37054193019867 0.37795275449753" type="vector3" name="tint_color"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" decal_material="glass_breakable" version="2" name="glass_breakable">
+        <variable value="0 1 0.59999996423721" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/glass/glass_indoors_op"/>
+        <diffuse_texture file="units/glass/glass_indoors_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" decal_material="glass_breakable" name="glass_broken" version="2">
+        <variable value="2 1 0.6" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/world/architecture/glass/glass_shattered_generic_diamond_op"/>
+        <diffuse_texture file="units/world/architecture/glass/glass_shattered_generic_bank_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+    </material>
+
+	
+	<!-- 
+    <material name="chrome" decal_material="metal" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/world/architecture/bank/railing_df"/>
+    </material> 
+	-->
+	
+	
+    <material render_template="generic:DIFFUSE_TEXTURE" decal_material="marble" version="2" name="mat_int_brushedmetal">
+        <diffuse_texture file="units/pd2_dlc_red/architecture/textures/red_int_brushedmetal_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" decal_material="marble" version="2" name="mat_int_marble_05">
+        <diffuse_texture file="units/pd2_dlc_red/architecture/textures/red_int_marble_05_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" decal_material="marble" version="2" name="mat_int_wood">
+        <diffuse_texture file="units/pd2_dlc_red/architecture/textures/red_int_wood_df"/>
+    </material>
+</materials>

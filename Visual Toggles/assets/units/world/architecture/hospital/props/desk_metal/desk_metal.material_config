@@ -1,0 +1,5 @@
+<materials version="3">
+    <material name="mat_desk_metal" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/world/architecture/hospital/props/desk_metal/desk_metal_df"/>
+    </material>
+</materials>

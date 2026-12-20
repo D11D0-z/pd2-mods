@@ -1,0 +1,17 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_bex_prop_bank_plack" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/props/bex_prop_bank_plack/bex_prop_bank_plack_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/props/bex_prop_bank_plack/bex_prop_bank_plack_nm"/>
+        <material_texture file="units/pd2_dlc_bex/props/bex_prop_bank_plack/bex_prop_bank_plack_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_bex_prop_bank_plack_gold" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/props/bex_prop_bank_plack/bex_prop_bank_plack_gold_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/props/bex_prop_bank_plack/bex_prop_bank_plack_gold_nm"/>
+        <material_texture file="units/pd2_dlc_bex/props/bex_prop_bank_plack/bex_prop_bank_plack_gold_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_bex_prop_bank_plack_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/props/bex_prop_bank_plack/bex_prop_bank_plack_wood_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/props/bex_prop_bank_plack/bex_prop_bank_plack_wood_nm"/>
+        <material_texture file="units/pd2_dlc_bex/props/bex_prop_bank_plack/bex_prop_bank_plack_wood_gsma"/>
+    </material>
+</materials>

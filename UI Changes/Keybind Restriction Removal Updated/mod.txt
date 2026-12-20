@@ -1,0 +1,15 @@
+{
+	"name": "Keybind Restriction Removal (Updated)",
+	"description": "Allows you to bind one key to multiple controls or mod keybinds.",
+	"author": "",
+	"contact": "",
+	"version": "1.41",
+	"blt_version" : 2,
+	"color" : "178 135 42",
+	"image" : "2b1k_icon.png",
+	"hooks" : [
+		{ 	"hook_id" : "lib/managers/menu/menunodegui",
+			"script_path" : "menunodegui.lua"
+		}
+	]
+}

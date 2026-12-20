@@ -1,0 +1,10 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_chandelier_golden" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_chandelier_golden/vit_prop_statediningroom_chandelier_golden_df"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_chandelier_golden/vit_prop_statediningroom_chandelier_golden_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_chandelier_golden/vit_prop_statediningroom_chandelier_golden_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_vit/props/vit_prop_statediningroom_chandelier_golden/vit_prop_statediningroom_chandelier_golden_il"/>
+        <variable type="scalar" name="il_bloom" value="0.88500004203524"/>
+        <variable type="scalar" name="il_multiplier" value="match"/>
+    </material>
+</materials>

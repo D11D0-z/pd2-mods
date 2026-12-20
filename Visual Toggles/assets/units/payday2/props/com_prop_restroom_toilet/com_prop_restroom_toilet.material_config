@@ -1,0 +1,5 @@
+<materials version="3">
+    <material name="mat_restroom_toilet" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_restroom_toilet/com_prop_restroom_toilet_df"/>
+    </material>
+</materials>

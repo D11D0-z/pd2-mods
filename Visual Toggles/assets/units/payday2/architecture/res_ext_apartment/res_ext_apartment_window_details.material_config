@@ -1,0 +1,19 @@
+<materials version="3">
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:DOUBLE_SIDED:NORMALMAP" name="mat_res_ext_apartment_window_01_details_01">
+        <diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_ext_apartment_window_01_details_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_ext_apartment_window_01_details_01_nm"/>
+    </material>
+    <material name="mat_res_ext_apartment_window_01_details_01_cubemap" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_ext_apartment_window_01_details_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_ext_apartment_window_01_details_01_nm"/>
+    </material>
+    <material name="mat_res_ext_apartment_window_01_details_02" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:VEGETATION_BENDING" version="2">
+        <diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_ext_apartment_window_01_details_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_ext_apartment_window_01_details_02_nm"/>
+        <variable value="0.010000000707805" type="scalar" name="alpha_ref"/>
+        <variable value="0.30000001192093" type="scalar" name="speed"/>
+        <variable value="16.5 0.27500000596046 0" type="vector3" name="detail_settings"/>
+        <variable value="5 0.050000000745058 0" type="vector3" name="branch_settings"/>
+    </material>
+</materials>

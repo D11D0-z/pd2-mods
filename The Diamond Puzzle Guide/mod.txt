@@ -1,0 +1,23 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-the-diamond-puzzle-guide", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-the-diamond-puzzle-guide.json" } } ],
+    "name" : "The Diamond Puzzle Guide",
+    "description" : "Guidance color/highlighting for The Diamond puzzle.",
+    "author" : "",
+    "blt_version" : 2,
+    "version" : 0.9,
+    "priority": 0,
+    "hooks" : [
+        {
+            "hook_id" : "core/lib/managers/coreworldinstancemanager",
+            "script_path" : "main.lua"
+        },
+        {
+            "hook_id" : "lib/managers/missionmanager",
+            "script_path" : "main.lua"
+        },
+        {
+            "hook_id" : "lib/units/props/digitalgui",
+            "script_path" : "main.lua"
+        }
+    ]
+}

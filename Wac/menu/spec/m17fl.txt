@@ -1,0 +1,8 @@
+{
+	"menu_id" : "wac_menu_spec_m17fl",
+	"parent_menu_id" : "wac_menu_spec",
+	"title" : "bm_w_system",
+	"items" : [
+
+	]
+}

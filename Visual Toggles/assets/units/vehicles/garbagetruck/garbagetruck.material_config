@@ -1,0 +1,19 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP:VERTEX_COLOR" name="garbagetruck" version="2">
+        <diffuse_texture file="units/vehicles/garbagetruck/garbagetruck_df"/>
+        <bump_normal_texture file="units/vehicles/garbagetruck/garbagetruck_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.35800001700409"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_window" version="2">
+        <diffuse_texture file="units/payday2/textures/metal_df"/>
+        <bump_normal_texture file="units/payday2/textures/blank_nm"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mull" version="2">
+        <diffuse_texture file="units/payday2/props/shadow_mullplan/shadow_mullplan_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_lootbag" version="2">
+        <diffuse_texture file="units/payday2/pickups/gen_pku_lootbag/gen_pku_lootbag_df"/>
+        <bump_normal_texture file="units/payday2/pickups/gen_pku_lootbag/gen_pku_lootbag_nm"/>
+    </material>
+</materials>

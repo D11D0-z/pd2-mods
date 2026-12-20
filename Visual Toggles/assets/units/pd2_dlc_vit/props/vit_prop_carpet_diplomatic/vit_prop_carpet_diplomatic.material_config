@@ -1,0 +1,15 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_carpet_brown1" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_carpet_diplomatic/vit_carpet_redroom_brown_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_carpet_redroom/vit_carpet_redroom_brown_nm"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_carpet_redroom/vit_carpet_redroom_brown_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_carpet_trim1" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_carpet_oval_office/vit_prop_carpet_oval_office_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_carpet_oval_office/vit_prop_carpet_oval_office_nm"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_carpet_oval_office/vit_prop_carpet_oval_office_gray_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_contactshadow" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_carpet_redroom/vit_carpet_contactshadow_dcd"/>
+    </material>
+</materials>

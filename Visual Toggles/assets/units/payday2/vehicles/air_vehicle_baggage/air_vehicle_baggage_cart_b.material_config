@@ -1,0 +1,15 @@
+<materials version="3">
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+    <material name="mat_cart_b_no_cube" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/vehicles/air_vehicle_baggage/air_vehicle_baggage_cart_b_df"/>
+        <bump_normal_texture file="units/payday2/vehicles/air_vehicle_baggage/air_vehicle_baggage_cart_b_nm"/>
+    </material>
+    <material name="mat_cart_b" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/vehicles/air_vehicle_baggage/air_vehicle_baggage_cart_b_df"/>
+        <bump_normal_texture file="units/payday2/vehicles/air_vehicle_baggage/air_vehicle_baggage_cart_b_nm"/>
+    </material>
+    <material version="2" render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" name="mat_effect_text">
+        <diffuse_texture file="units/payday2/vehicles/air_vehicle_baggage/air_vehicle_baggage_cart_b_df"/>
+        <variable value="sun" type="scalar" name="intensity"/>
+    </material>
+</materials>

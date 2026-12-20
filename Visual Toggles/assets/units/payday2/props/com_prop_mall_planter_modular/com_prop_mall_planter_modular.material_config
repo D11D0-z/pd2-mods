@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="mat_planter" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_mall_planter_modular/com_prop_mall_planter_modular_df"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_mall_planter_modular/com_prop_mall_planter_modular_nm"/>
+    </material>
+</materials>

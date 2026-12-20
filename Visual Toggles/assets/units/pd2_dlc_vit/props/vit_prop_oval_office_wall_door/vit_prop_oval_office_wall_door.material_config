@@ -1,0 +1,31 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_door_handel_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_wall_door/vit_prop_oval_office_wall_door_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_wall_door/vit_prop_oval_office_wall_door_nm"/>
+        <material_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_wall_door/vit_prop_oval_office_wall_door_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_int_plaster_plain" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/tilling_textures/int_plaster_plain/vit_int_plaster_plain_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/tilling_textures/int_plaster_plain/vit_int_plaster_plain_nm"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/tilling_textures/int_plaster_plain/vit_int_plaster_plain_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_wallpaper_oval_office_wallpaper" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wallpaper_oval_office/vit_int_wallpaper_oval_offices_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wallpaper_oval_office/vit_int_wallpaper_oval_offices_nm"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_wallpaper_oval_office/vit_int_wallpaper_oval_offices_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_oval_office_floor_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_ocal_office_floor_trims/vit_int_oval_office_floor_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/architecture/tilling_textures/vit_int_ocal_office_floor_trims/vit_int_oval_office_floor_trims_nm"/>
+        <material_texture file="units/pd2_dlc_vit/architecture/tilling_textures/int_plaster_plain/vit_int_plaster_plain_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2" name="mat_vit_wooden_white">
+        <diffuse_texture file="units/pd2_dlc_vit/equipment/vit_interactable_door_wooden_brown/vit_interactable_door_wooden_brown_df"/>
+        <bump_normal_texture file="units/pd2_dlc1/equipment/gen_interactable_door_wooden_c/gen_interactable_door_wooden_c_nm"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE" version="2" name="mat_scorch_marks_decal">
+        <diffuse_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_wall_door/vit_prop_scorch_marks_df"/>
+        <opacity_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_wall_door/vit_prop_scorch_marks_mask"/>
+        <bump_normal_texture file="units/pd2_dlc_vit/props/vit_prop_oval_office_wall_door/vit_prop_scorch_marks_nm"/>
+    </material>
+</materials>

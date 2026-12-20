@@ -1,0 +1,39 @@
+<materials version="3">
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:DIFFUSE_UVANIM:NORMALMAP:NORMAL_UVANIM:VEGETATION_BENDING" version="2" name="mat_bex_fountain_01_water_panning">
+        <opacity_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_fountain/water_foam_op"/>
+        <diffuse_texture file="units/world/water/water_foam_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_fountain/water_nm"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="fresnel_settings" value="1.1799999475479 0.56000000238419 0.03999999910593"/>
+        <variable type="vector3" name="uv_speed" value="-0.125 -0.91799980401993 0"/>
+        <variable type="scalar" name="speed" value="5.2690002502641"/>
+        <variable type="vector3" name="detail_settings" value="17.49400138855 0.92900002002716 0"/>
+        <variable type="vector3" name="branch_settings" value="479.48101806641 1.5630000829697 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:DIFFUSE_UVANIM:VERTEX_COLOR" name="mat_bex_fountain_01_foam_panning" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_fountain/water_foam_il"/>
+        <variable type="vector3" name="uv_speed" value="-0.18699976801872 -0.31199976801872 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_bex_fountain_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_fountain/bex_fountain_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_fountain/bex_fountain_01_nm"/>
+        <material_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_fountain/bex_fountain_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_bex_fountain_01_statue" version="2">
+        <diffuse_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_fountain/bex_fountain_01_statue_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_fountain/bex_fountain_01_statue_nm"/>
+        <material_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_fountain/bex_fountain_01_statue_gsma"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:DOUBLE_SIDED:IS_WATER:NORMALMAP:TAKE_FOG" version="2" name="mat_bex_fountain_01_water_still">
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <diffuse_texture file="units/world/water/water_foam_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/bex_ext_fountain/water_nm"/>
+        <variable type="scalar" name="depth_opacity" value="521"/>
+        <variable type="vector3" name="water_col_a" value="0.19972212612629 0.22047245502472 0.18934695422649"/>
+        <variable type="vector3" name="water_col_b" value="0.45280224084854 0.81889760494232 0.75145900249481"/>
+        <variable type="vector3" name="water_settingz_b" value="0.013999999500811 0.17599999904633 0.3260999917984"/>
+        <variable type="vector3" name="water_settingz_c" value="0.021599948406219 1.6543998718262 0.18140000104904"/>
+        <variable type="vector3" name="surface_settings" value="0 0.74000000953674 0.37999999523163"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

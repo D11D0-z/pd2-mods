@@ -1,0 +1,93 @@
+{
+	"menu_id" : "wac_menu_ar_l85",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_l85a2",
+	"items" : [
+		{
+			"title" : "bm_wp_l85a2_b_long",
+			"id" : "text_bm_wp_l85a2_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_l85longb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_l85longb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_l85a2_b_short"
+			],
+			"value" : "replace_l85longb",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_l85a2_b_short",
+			"id" : "text_bm_wp_l85a2_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_l85shortb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_l85shortb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_l85a2_b_long"
+			],
+			"value" : "replace_l85shortb",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_l85flashhider",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_l85flashhider",
+			"value" : "replace_l85flashhider",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_l85a2_fg_short",
+			"id" : "text_bm_wp_l85a2_fg_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_l85railfg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_l85railfg",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_l85railfg",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_l85a2_g_worn",
+			"id" : "text_bm_wp_l85a2_g_worn",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_l85worngrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_l85worngrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_l85worngrip",
+			"default_value" : 1
+		}
+	]
+}

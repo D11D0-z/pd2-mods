@@ -1,0 +1,91 @@
+{
+	"menu_id" : "wac_menu_smg_m45",
+	"parent_menu_id" : "wac_menu_smg",
+	"title" : "bm_w_m45",
+	"items" : [
+		{
+			"title" : "bm_wp_smg_m45_g_ergo",
+			"id" : "text_bm_wp_smg_m45_g_ergo",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m45ergogrip",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m45ergogrip",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_smg_m45_g_bling",
+				"bm_wp_1911_g_standard"
+			],
+			"value" : "replace_m45ergogrip",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_m45extmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_m45extmag",
+			"value" : "replace_m45extmag",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_m4_s_standard",
+			"id" : "text_bm_wp_m4_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m45stndst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m45stndst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_smg_m45_s_folded",
+				"bm_wp_baka_s_standard"
+			],
+			"value" : "replace_m45stndst",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_smg_m45_s_folded",
+			"id" : "text_bm_wp_smg_m45_s_folded",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m45foldst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m45foldst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard",
+				"bm_wp_baka_s_standard"
+			],
+			"value" : "replace_m45foldst",
+			"default_value" : 1
+		},
+		{
+			"title" : "wac_replace_akimbost_title",
+			"id" : "text_wac_replace_akimbost_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m45x_st",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m45x_st",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard",
+				"bm_wp_baka_s_standard"
+			],
+			"value" : "replace_m45x_st",
+			"default_value" : 1
+		}
+	]
+}

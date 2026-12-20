@@ -1,0 +1,10 @@
+<materials version="3">
+	<material name="mat_effect" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/carshop_glow_df"/>
+        <variable value="inside of borg queen" type="scalar" name="intensity"/>
+    </material>
+	<material name="mat_logo_tile" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_int/ind_cardealership_logo_df" />
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

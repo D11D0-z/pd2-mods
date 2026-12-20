@@ -1,0 +1,36 @@
+<materials version="3">
+    <material name="lambert1" render_template="generic" version="2"/>
+    <material name="mat_staircase" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_entrance_staircase_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_entrance_staircase_nm"/>
+    </material>
+    <material name="mat_staircase_carpet" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_entrance_staircase_carpet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_entrance_staircase_carpet_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material name="wall" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_fence_solid_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_fence_solid_nm"/>
+    </material>
+    <material name="mat_asphalt_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/str_ext_ground_asphalt_a_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/str_ext_ground_asphalt_a_nm"/>
+    </material>
+    <material name="mat_road_01" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/ind_ext_road_mud_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/ind_ext_road_mud_nm"/>
+    </material>
+    <material name="foliage" version="2" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/cas_int_lobby_planter_base/cas_int_lobby_planter_foliage_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/cas_int_lobby_planter_base/cas_int_lobby_planter_foliage_nm"/>
+        <variable value="0.0060000000521541" type="scalar" name="alpha_ref"/>
+       
+    </material>
+    <material name="foliage_2" version="2" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP">
+        <diffuse_texture file="units/pd2_dlc_casino/vegetation/cas_prop_ext_creeper/cas_prop_ext_creeper_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/vegetation/cas_prop_ext_creeper/cas_prop_ext_creeper_nm"/>
+        <variable value="0.028000000864267" type="scalar" name="alpha_ref"/>
+        
+    </material>
+</materials>

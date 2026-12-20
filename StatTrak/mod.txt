@@ -1,0 +1,19 @@
+{
+	"updates" : [ { "identifier" : "pd2mods-stattrak", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-stattrak.json" } } ],
+	"name" : "StatTrak",
+	"description" : "CS:GO-style StatTrak attachment for every weapon. Counts every kill you make with that gun (enemies, guards, civilians, anything) and shows the count on the side of the gun.",
+	"author" : "",
+	"contact" : "",
+	"version" : "1.0",
+	"blt_version" : 2,
+	"priority" : 0,
+	"hooks" : [
+		{ "hook_id" : "lib/setups/setup", "script_path" : "lua/setup.lua" },
+		{ "hook_id" : "lib/managers/weaponfactorymanager", "script_path" : "lua/factory.lua" },
+		{ "hook_id" : "lib/managers/blackmarketmanager", "script_path" : "lua/blackmarket.lua" },
+		{ "hook_id" : "lib/managers/statisticsmanager", "script_path" : "lua/kills.lua" },
+		{ "hook_id" : "lib/units/weapons/newraycastweaponbase", "script_path" : "lua/display.lua" },
+		{ "hook_id" : "lib/units/weapons/cosmeticsweaponbase", "script_path" : "lua/display.lua" },
+		{ "hook_id" : "lib/managers/menumanager", "script_path" : "lua/menu.lua" }
+	]
+}

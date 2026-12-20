@@ -1,0 +1,39 @@
+<materials version="3">
+	<material name="mat_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE:TAKE_FOG" src="GLOBAL" version="2">
+		<variable name="fresnel_settings" type="vector3" value="2 1 1" />
+		<opacity_texture file="units/payday2/architecture/hcm/hcm_ext_01_glass_op" />
+		<diffuse_texture file="units/payday2/architecture/hcm/hcm_ext_01_glass_df" />
+		<reflection_texture global_texture="current_global_texture" type="cube" />
+		<variable name="opacity_fade" type="vector3" value="8000 4060 0" />
+	</material>
+	<material name="mat_hcm_b_ext_01" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/payday2/architecture/hcm_b/hcm_b_ext_01_df" />
+		<bump_normal_texture file="units/payday2/architecture/hcm_b/hcm_b_ext_01_nm" />
+	</material>
+	<material name="mat_hcm_e_ext_bottom" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/payday2/architecture/hcm_e_ext/hcm_e_ext_bottom_df" />
+		<bump_normal_texture file="units/payday2/architecture/hcm_e_ext/hcm_e_ext_bottom_nm" />
+	</material>
+	<material name="mat_door" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/payday2/equipment/gen_interactable_door_hcm/gen_interactable_door_hcm_df" />
+		<bump_normal_texture file="units/payday2/equipment/gen_interactable_door_glass_metal/gen_interactable_door_glass_metal_nm" />
+	</material>
+	<material name="mat_gold_metal" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/tiling_gold_df" />
+		<bump_normal_texture file="units/pd2_dlc_bex/architecture/ext/ext_textures/bex_ext_trim_set_nm" />
+		<material_texture file="units/pd2_dlc_rvd/architecture/rvd_int/int_textures/tiling_gold_gsma" />
+	</material>
+	<material name="mat_door" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/payday2/equipment/gen_interactable_door_hcm/gen_interactable_door_hcm_df" />
+		<bump_normal_texture file="units/payday2/equipment/gen_interactable_door_hcm/gen_interactable_door_hcm_nm" />
+	</material>
+	<material name="mat_mull_garage_hallway" render_template="decal:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_mullplan/ch_int_mullplan_df" />
+	</material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_dah_tiling_crome" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_metallics_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.63137257099152 0.6745098233223 0.69803923368454"/>
+    </material>
+</materials>

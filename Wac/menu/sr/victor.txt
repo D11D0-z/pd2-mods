@@ -1,0 +1,31 @@
+{
+	"menu_id" : "wac_menu_sr_victor",
+	"parent_menu_id" : "wac_menu_sr",
+	"title" : "bm_w_victor",
+	"items" : [
+		{
+			"title" : "bm_menu_vertical_grip",
+			"id" : "text_bm_w_victor_vg",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_victor_herafg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_victor_herafg",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stubbygrip_title",
+				"wac_replace_vggeneric_title",
+				"wac_replace_afg2_title",
+				"bm_w_polymer",
+				"wac_replace_hajk_vg_moe_title",
+				"bm_w_tti",
+				"bm_w_tecci",
+				"bm_w_slap"
+			],
+			"value" : "replace_victor_herafg",
+			"default_value" : 1
+		}
+	]
+}

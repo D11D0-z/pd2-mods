@@ -1,0 +1,99 @@
+{
+	"menu_id" : "wac_menu_smg_sigmpx",
+	"parent_menu_id" : "wac_menu_smg",
+	"title" : "bm_w_shepheard",
+	"items" : [
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_sigmpxflashhider",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_sigmpxflashhider",
+			"value" : "replace_sigmpxflashhider",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_shepheard_body_short",
+			"id" : "text_bm_wp_shepheard_body_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_sigmpxk_handguard",
+			"title" : "",
+			"callback" : "callback_toggle_replace_sigmpxk_handguard",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_sigmpxk_handguard",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_m4_s_standard",
+			"id" : "text_bm_wp_m4_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_sigmpx_stnd_st",
+			"title" : "",
+			"callback" : "callback_toggle_replace_sigmpx_stnd_st",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_s_standard"
+			],
+			"value" : "replace_sigmpx_stnd_st",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_shepheard_s_no",
+			"id" : "text_bm_wp_shepheard_s_no",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_sigmpx_st_removed",
+			"title" : "",
+			"callback" : "callback_toggle_replace_sigmpx_st_removed",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_sigmpx_st_removed",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_sigmpxstock",
+			"title" : "wac_replace_usestndst_title",
+			"callback" : "callback_toggle_replace_sigmpxstock",
+			"value" : "replace_sigmpxstock",
+			"default_value" : false
+		},
+		{
+			"title" : "wac_replace_akimbost_title",
+			"id" : "text_wac_replace_akimbost_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_sigmpx_akimbo_st",
+			"title" : "",
+			"callback" : "callback_toggle_replace_sigmpx_akimbo_st",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_sigmpx_akimbo_st",
+			"default_value" : 1
+		}
+	]
+}

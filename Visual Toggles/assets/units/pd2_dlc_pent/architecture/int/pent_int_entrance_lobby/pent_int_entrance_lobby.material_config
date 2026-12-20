@@ -1,0 +1,187 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_chas_int_mat_wood_parquet" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_int_mat_wood_parquet_df" mip="0"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_int_mat_wood_parquet_df"mip="2"/>
+        <material_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_int_mat_wood_parquet_gsma"mip="2"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_chas_int_mat_wood_wenge" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_gray_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_nm"/>
+        <material_texture file="units/pd2_dlc_chas/architecture/int/chas_int_teashop_01/materials/chas_int_mat_wood_wenge_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_chca_int_herringbone_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_herringbone_wood_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_herringbone_wood_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_herringbone_wood_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_dah_tiling_crome" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_df"  mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_metallics_nm"  mip="1"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_gsma"  mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_dah_tilling_gold" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_gold_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_metallics_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_gold_gsma"/>
+        <variable type="vector3" name="tint_color" value="1 0.77647066116333 0.55686277151108"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2" name="mat_glass">
+        <variable type="vector3" name="fresnel_settings" value="0.19999998807907 0.79999995231628 0"/>
+        <opacity_texture file="units/payday2/architecture/hcm/hcm_ext_01_glass_op"/>
+        <diffuse_texture file="units/payday2/architecture/hcm/hcm_ext_01_glass_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_gov_c_int_metal_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_metal_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_metal_trims_nm"/>
+        <material_texture file="core/textures/default_texture_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_gov_c_int_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_trims_nm"/>
+        <material_texture file="core/textures/default_texture_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_lxy_int_wall_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_wall_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_wall_marble_nm"/>
+        <material_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_wall_marble_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.40944880247116 0.40944880247116 0.40944880247116"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_pex_int_plaster_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_tag/architecture/tiling_textures/painted_walls/tag_painted_walls_df"/>
+        <bump_normal_texture file="units/pd2_dlc_tag/architecture/tiling_textures/painted_walls/tag_painted_walls_nm"/>
+        <material_texture file="units/pd2_dlc_tag/architecture/tiling_textures/painted_walls/tag_painted_walls_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.92913383245468 0.79796206951141 0.6012042760849"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_rvd_ext_black_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_marble_nm"/>
+        <material_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_wall_marble_gsma"/>
+        <variable type="vector3" name="tint_color" value="1 1 1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_sah_carpet_patterned" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_carpet_patterned_df"/>
+        <material_texture file="units/pd2_dlc_chca/architecture/int/int_textures/chca_int_office_carpet_gsma"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_carpet_patterned/sah_carpet_patterned_nm"/>
+        <variable type="vector3" name="tint_color" value="0.4960629940033 0.4960629940033 0.4960629940033"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_sah_marble_checkered_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_marble_checkered_floor/sah_marble_checkered_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_marble_checkered_floor/sah_marble_checkered_floor_nm"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_marble_checkered_floor/sah_marble_checkered_floor_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_sah_white_marble_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_01/sah_white_marble_01_df"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_01/sah_white_marble_01_gsma" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_01/sah_white_marble_01_nm" mip="1"/>
+    </material>
+    <material render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:VIEW_ANGLE_FALLOFF_OP" name="mat_showcase_light" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_prop_showcase_light_df"/>
+        <variable type="scalar" name="intensity" value="sun"/>
+        <variable type="scalar" name="falloff_exp" value="0.5"/>
+    </material>
+    <material render_template="generic" name="mat_temp" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_dah_office_ceiling" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_office_ceiling_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_office_ceiling_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_office_ceiling_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_gov_c_int_marble_d" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_marble_d_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_marble_d_nm" mip="2"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_gov_c_int" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_c_int_marble_d_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_c_int_marble_d_nm"/>
+        <material_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_wall_marble_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_gov_c_int_hand_rail" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_hand_rail_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_hand_rail_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_gov_c_int_wall_panel_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_c_int_wall_panel_wood_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_c_int_wall_panel_wood_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_pent_int_marble_slab_layered" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_int_marble_slab_layered_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_int_sah_white_marble_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_02/sah_white_marble_02_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_01/sah_white_marble_01_nm" mip="2"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_marble_01/sah_white_marble_01_gsma" mip="3"/>
+        <variable type="vector3" name="tint_color" value="0.32928827404976 0.32928827404976 0.33858269453049"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_rvd_mahogany_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_mahogany_wood_df"/>
+        <bump_normal_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_mahogany_wood_nm"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_mahogany_wood_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.96062994003296 0.91165673732758 0.85514909029007"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_pent_black_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_int_black_wood_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/architecture/int/int_textures/pent_int_black_wood_nm"/>
+        <variable type="vector3" name="tint_color" value="1 1 1"/>
+        <material_texture file="units/pd2_dlc_rvd/props/rvd_prop_showcase/rvd_mahogany_wood_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_sah_green_marble_03" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_green_marble_03/sah_green_marble_03_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_green_marble_01/sah_green_marble_01_nm"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_green_marble_01/sah_green_marble_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_int_wood_chips" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_mall_planter_modular/com_prop_mall_planter_modular_df" mip="1"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:DOUBLE_SIDED:IS_WATER:NORMALMAP:TAKE_FOG" name="mat_pent_water_waves" version="2">
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <diffuse_texture file="units/world/water/water_foam_df"/>
+        <bump_normal_texture file="units/test/water_shader/water_nm"/>
+        <variable type="scalar" name="depth_opacity" value="200"/>
+        <variable type="vector3" name="water_col_a" value="0.16591016948223 0.19675779342651 0.21259844303131"/>
+        <variable type="vector3" name="water_col_b" value="0.22371469438076 0.48364984989166 0.54330706596375"/>
+        <variable type="vector3" name="water_settingz_b" value="0 0.5 0.13759998977184"/>
+        <variable type="vector3" name="water_settingz_c" value="0.030999949201941 1.9999998807907 0.15500000119209"/>
+        <variable type="vector3" name="surface_settings" value="0.079999998211861 0.53999996185303 0"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:DIFFUSE_UVANIM:NORMALMAP:NORMAL_UVANIM:VEGETATION_BENDING" name="mat_pent_stream" version="2">
+        <opacity_texture file="units/payday2/props/str_prop_park_fountain/str_prop_park_fountain_water_op"/>
+        <diffuse_texture file="units/world/water/water_foam_df"/>
+        <bump_normal_texture file="units/test/water_shader/water_nm"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="fresnel_settings" value="1.7300000190735 0.46999999880791 0.68000000715256"/>
+        <variable type="vector3" name="uv_speed" value="0.89400029182434 2.3748725652695e-07 0"/>
+        <variable type="scalar" name="speed" value="0.2550000596093"/>
+        <variable type="vector3" name="detail_settings" value="2.6620001792908 0.4370000064373 0"/>
+        <variable type="vector3" name="branch_settings" value="19.011001586914 0.52600002288818 0"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mull_garage_hallway" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_int_mullplan/ch_int_mullplan_df"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP" name="gen_door_material" version="2">
+        <diffuse_texture file="units/payday2/equipment/gen_interactable_door_wooden_a/gen_interactable_door_wooden_a_df"/>
+        <variable type="scalar" name="alpha_ref" value="0"/>
+        <bump_normal_texture file="units/payday2/equipment/gen_interactable_door_wooden_a/gen_interactable_door_wooden_a_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_int_black_marble1" version="2">
+        <diffuse_texture file="units/pd2_dlc_rvd/architecture/rvd_ext/ext_textures/rvd_ext_black_marble_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_int_gold_trim1" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_trims_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_int_wood_chips1" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_mall_planter_modular/com_prop_mall_planter_modular_df"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mull1" version="2">
+        <diffuse_texture file="units/payday2/props/shadow_mullplan/mat_mull_small_df"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_mull" version="2">
+        <diffuse_texture file="units/payday2/props/shadow_mullplan/mat_mull_small_df"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2" name="mat_glass_no_flicker">
+        <variable type="vector3" name="fresnel_settings" value="2 0.69999998807907 1"/>
+        <opacity_texture file="units/payday2/architecture/hcm/hcm_ext_01_glass_op"/>
+        <diffuse_texture file="units/payday2/architecture/hcm/hcm_ext_01_glass_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+    </material>
+</materials>

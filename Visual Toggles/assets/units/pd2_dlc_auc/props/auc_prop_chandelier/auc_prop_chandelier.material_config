@@ -1,0 +1,33 @@
+<materials version="3" group="auc_prop_chandelier">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2" name="mat_trims">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_metal_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_metal_trims_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" version="2" name="mat_chandelier">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_chandelier/auc_prop_chandelier_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/props/auc_prop_chandelier/auc_prop_chandelier_gsma"/>
+        <material_texture file="units/pd2_dlc_auc/props/auc_prop_chandelier/auc_prop_chandelier_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_auc/props/auc_prop_chandelier/auc_prop_chandelier_il"/>
+        <variable type="scalar" name="il_multiplier" value="streetlight"/>
+        <variable type="scalar" name="il_bloom" value="0.4"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2" name="mat_chandelier_glass">
+        <opacity_texture file="units/payday2/glass/glass_clear_vehicle_dark_op"/>
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_chandelier/auc_prop_chandelier_glass_df"/>
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <variable type="vector3" name="fresnel_settings" value="0 1 0.5"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2" name="mat_black_marble">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_marble_nm"/>
+        <material_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_marble_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF" version="2" name="mat_chains">
+        <diffuse_texture file="units/pd2_dlc_peta/props/pta_prop_barn_chains/pta_prop_barn_chains_link_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.031000001472421"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2" name="mat_int_trims">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_trims_nm"/>
+    </material>
+</materials>

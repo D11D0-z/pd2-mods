@@ -1,0 +1,8 @@
+<materials version="3">
+	<material name="mat_cola_sign" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_jerry/architecture/jry_diner/jry_diner_coca_cola_sign_df" />
+	</material>
+		<material name="mat_cola_sign_lod_1" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_jerry/architecture/jry_diner/jry_diner_coca_cola_sign_df" mip="4" />
+	</material>
+</materials>

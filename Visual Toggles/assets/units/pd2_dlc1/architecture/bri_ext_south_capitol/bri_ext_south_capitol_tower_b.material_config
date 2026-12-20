@@ -1,0 +1,29 @@
+<materials version="3">
+    <material name="mat_bridge_tower" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/bri_ext_south_capitol/bridge_tower_df"/>
+        <bump_normal_texture file="units/pd2_dlc1/architecture/bri_ext_south_capitol/bridge_tower_nm"/>
+    </material>
+    <material name="mat_tower_props_gizmos" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/bri_ext_south_capitol/bridge_tower_props_gizmos_df"/>
+    </material>
+	
+	<!--     
+	<material version="2" decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" name="mat_glass">
+        <variable value="2 1 1" type="vector3" name="fresnel_settings"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_small_op"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_df"/>
+        <reflection_texture type="cubemap" file="environments/cubemaps/cubemap_quick_diamond_ext"/>
+        <variable value="10000 10000 0" type="vector3" name="opacity_fade_to_solid"/>
+    </material>
+	-->
+	
+    <material name="mat_tar_roof" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_ext_tarfloor_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_ext_tarfloor_01_df"/>
+    </material>
+    <material name="mat_glass" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc1/architecture/bri_ext_south_capitol/bridge_tower_df"/>
+    </material>
+	
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

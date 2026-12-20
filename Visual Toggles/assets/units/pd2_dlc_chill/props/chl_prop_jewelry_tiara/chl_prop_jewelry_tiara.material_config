@@ -1,0 +1,8 @@
+<materials version="3">
+    <material name="mat_jewels_vtc" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_jewelry_jewels/com_prop_jewelry_jewels_df" mip="1"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_jewelry_jewels/com_prop_jewelry_jewels_nm"/>
+        <self_illumination_texture file="units/payday2/props/com_prop_jewelry_jewels/com_prop_jewelry_jewels_il"/>
+        <variable value="match" type="scalar" name="il_multiplier"/>
+    </material>
+</materials>

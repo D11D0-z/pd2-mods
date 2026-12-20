@@ -1,0 +1,83 @@
+{
+	"menu_id" : "wac_menu_sr_r700",
+	"parent_menu_id" : "wac_menu_sr",
+	"title" : "bm_w_r700",
+	"items" : [
+		{
+			"title" : "bm_wp_r700_b_short",
+			"id" : "text_bm_wp_r700_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_r700_b_short",
+			"title" : "",
+			"callback" : "callback_toggle_replace_r700_b_short",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_r700_b_medium"
+			],
+			"value" : "replace_r700_b_short",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_r700_b_medium",
+			"id" : "text_bm_wp_r700_b_medium",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_r700_b_med",
+			"title" : "",
+			"callback" : "callback_toggle_replace_r700_b_med",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_r700_b_short"
+			],
+			"value" : "replace_r700_b_med",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_r700_s_military",
+			"id" : "text_bm_wp_r700_s_military",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_r700_milst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_r700_milst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_r700_s_tactical",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_r700_milst",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_r700_s_tactical",
+			"id" : "text_bm_wp_r700_s_tactical",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_r700_tactst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_r700_tactst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_r700_s_military",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_r700_tactst",
+			"default_value" : 1
+		}
+	]
+}

@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="mat_restroom_toiletbooth" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_restroom_toiletbooth/com_prop_restroom_toiletbooth_df"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_restroom_toiletbooth/com_prop_restroom_toiletbooth_nm"/>
+    </material>
+</materials>

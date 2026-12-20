@@ -1,0 +1,19 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_white_ceiling_patterned_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_ceiling_patterned_01/sah_white_ceiling_patterned_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_ceiling_patterned_01/sah_white_ceiling_patterned_01_dnm" mip="1"/>
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_ceiling_patterned_01/sah_white_ceiling_patterned_01_gsma" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:VERTEX_COLOR" name="mat_glow_ceiling" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_ceiling_patterned_01/sah_white_ceiling_patterned_01_df" mip="1"/>
+        <self_illumination_texture file="units/pd2_dlc_sah/tiling_textures/sah_white_ceiling_patterned_01/sah_white_ceiling_patterned_01_df" mip="1"/>
+        <variable type="scalar" name="il_multiplier" value="sun"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_wood_beams" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_main_mesh/sah_int_attic_wood_walls_df" />
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_wood_walls" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/architecture/sah_main_mesh/sah_int_attic_wood_walls_df" />
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+</materials>

@@ -1,0 +1,10 @@
+<materials version="3">
+	<material render_template="generic:DIFFUSE_TEXTURE" name="mat_planter_a" version="2">
+        <diffuse_texture file="units/payday2/props/str_prop_park_planting/str_prop_park_planting_a_df"  />
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_gravel" version="2">
+        <bump_normal_texture file="units/pd2_dlc_sah/tiling_textures/sah_gravel/sah_gravel_nm"  />
+        <diffuse_texture file="units/pd2_dlc_sah/tiling_textures/sah_gravel/sah_gravel_df"  />
+        <material_texture file="units/pd2_dlc_sah/tiling_textures/sah_gravel/sah_gravel_gsma"  />
+    </material>
+</materials>

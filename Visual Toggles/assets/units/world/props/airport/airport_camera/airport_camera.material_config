@@ -1,0 +1,7 @@
+<materials version="3">
+    <material name="camera_steel_concrete_atlas" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/world/props/airport/camera_steel_concrete_atlas_df"/>
+        <bump_normal_texture file="units/world/props/airport/camera_steel_concrete_atlas_nm"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

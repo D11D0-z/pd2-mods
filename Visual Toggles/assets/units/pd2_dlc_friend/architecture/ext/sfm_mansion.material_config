@@ -1,0 +1,207 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_temp" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm"/>
+    </material>
+    <material render_template="shadow_caster_only" name="shadow_caster" version="2"/>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_white_mortar" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_soil_woodchip_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_wooden_chips_df"/>
+        <variable type="vector3" name="blend_control" value="0.21999999880791 0.10000000149012 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_wooden_chips_nm"/>
+        <material_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_wooden_chips_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_grass_soil_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_grass_df"/>
+        <variable type="vector3" name="blend_control" value="0.23999999463558 0.60000002384186 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_grass_nm"/>
+        <material_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_grass_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_roof_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_roof_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_roof_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ext_grass" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_grass_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_grass_nm"/>
+        <material_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_grass_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ext_brick_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_brick_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_brick_floor_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_brick_floor_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ext_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_trims_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_trims_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_trims_vtx" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_trims_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_trims_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_stairs1" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_stairs_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_stairs_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_stairs_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ext_stone_generic" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_generic_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_generic_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_generic_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:NORMALMAP_DEPTH_TEXTURE:NORMALMAP_UV1:PARALLAX:PARALLAX_RELIEF" name="mat_stone_wall_parallax" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_wall_dnm"/>
+        <variable type="scalar" name="parallax_scale" value="0.018000000854954"/>
+        <variable type="scalar" name="parallax_layers" value="5"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_wall_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_wall_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_wall_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_wall_trim_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_wall_trim_gsma"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:DOUBLE_SIDED:IS_WATER:NORMALMAP:TAKE_FOG" name="mat_water" version="2">
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <diffuse_texture file="units/world/water/water_foam_df"/>
+        <bump_normal_texture file="units/test/water_shader/water_nm"/>
+        <variable type="scalar" name="depth_opacity" value="116"/>
+        <variable type="vector3" name="water_col_a" value="0.16368690133095 0.24218003451824 0.24409449100494"/>
+        <variable type="vector3" name="water_col_b" value="0.26586383581161 0.6456692814827 0.63807320594788"/>
+        <variable type="vector3" name="water_settingz_b" value="0 0.5 0.13759998977184"/>
+        <variable type="vector3" name="water_settingz_c" value="0.030999949201941 1.9999998807907 0.15500000119209"/>
+        <variable type="vector3" name="surface_settings" value="0.41999998688698 0.56999999284744 0"/>
+    </material>
+    <material render_template="opacity:DIFFUSE_TEXTURE:DOUBLE_SIDED:IS_WATER:NORMALMAP:TAKE_FOG:TAKE_GLOBAL_LIGHT" name="mat_water_lod" version="2">
+        <reflection_texture type="cube" global_texture="current_global_texture"/>
+        <diffuse_texture file="units/world/water/water_foam_df" mip="4"/>
+        <bump_normal_texture file="units/test/water_shader/water_nm" mip="4"/>
+        <variable type="scalar" name="depth_opacity" value="200"/>
+        <variable type="vector3" name="water_col_a" value="0 0 0"/>
+        <variable type="vector3" name="water_col_b" value="0.15649220347404 0.22047244012356 0.14438784122467"/>
+        <variable type="vector3" name="water_settingz_b" value="0.017400000244379 0.01549999974668 0.011599999852479"/>
+        <variable type="vector3" name="water_settingz_c" value="0.69770002365112 0.7441999912262 0.15500000119209"/>
+        <variable type="vector3" name="surface_settings" value="0.19999998807907 0.50999999046326 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_terracotta_tiles_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_terracotta_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_terracotta_tiles_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_terracotta_tiles_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_terracotta_tiles_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_terracotta_tiles_middle_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_terracotta_tiles_middle_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_terracotta_tiles_middle_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_mortar_trim1" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_trim_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_trim_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_mortar_trim_vtx" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_trim_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_trim_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_ext_stone_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_floor_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_floor_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_concrete_floor_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_tiles_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_tiles_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_white_mortar_v2" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_v2_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_v2_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_v2_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_concrete_asphalt_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_asphalt_df"/>
+        <variable type="vector3" name="blend_control" value="0.12999999523163 0.69999998807907 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_asphalt_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_asphalt_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_bridge_stones" version="2">
+        <diffuse_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_stone_wall_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_stone_wall_02_nm"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_concrete_soil_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_df"/>
+        <variable type="vector3" name="blend_control" value="0.45999997854233 0 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_concrete_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_stone_soil_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_bridge_df"/>
+        <bump_normal_texture file="units/pd2_dlc_peta/architecture/pta_2/pta_stone_wall_02_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_df"/>
+        <variable type="vector3" name="blend_control" value="0.45999997854233 0 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_stone_bridge_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_grass_gravel_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_gravel_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_gravel_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_grass_df"/>
+        <variable type="vector3" name="blend_control" value="0.23999999463558 0.60000002384186 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_grass_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_gravel_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_grass_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_wood_dark" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_wood_planks_dark_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_wood_planks_dark_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_wood_planks_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_brick_floor_vtxc" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_brick_floor_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_brick_floor_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_brick_floor_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_terracotta_floor_vtxc" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_terracotta_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_terracotta_tiles_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_terracotta_tiles_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_white_mortar_house_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_df"/>
+        <variable type="vector3" name="blend_control" value="0.23999999463558 0.60000002384186 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_nm"/>
+        <material_texture file="units/pd2_dlc_friend/nature/terrain/textures/sfm_terrain_soil_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_gsma"/>
+    </material>
+    <material name="mat_white_door" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_office_door_black/sfm_prop_office_door_white_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/props/sfm_prop_office_door_black/sfm_prop_office_door_black_nm"/>
+    </material>
+        <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_relief_figures" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_relieffigures_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_relieffigures_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_relieffigures_gsma"/>
+    </material>
+</materials>

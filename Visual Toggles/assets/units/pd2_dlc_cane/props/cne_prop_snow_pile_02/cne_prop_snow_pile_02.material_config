@@ -1,0 +1,17 @@
+<materials version="3">
+    <material name="mat_snow_02" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:INSTANCED:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cane/props/cne_prop_snow_pile_02/cne_prop_snow_pile_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cane/props/cne_prop_snow_pile_02/cne_prop_snow_pile_02_nm"/>
+        <material_texture file="units/pd2_dlc_cane/props/cne_prop_snow_pile_02/cne_prop_snow_pile_02_gsma"/>
+    </material>
+    <material name="mat_snow_02_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:INSTANCED:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_cane/props/cne_prop_snow_pile_02/cne_prop_snow_pile_02_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_cane/props/cne_prop_snow_pile_02/cne_prop_snow_pile_02_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_cane/props/cne_prop_snow_pile_02/cne_prop_snow_pile_02_gsma"/>
+    </material>
+    <material version="2" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE:INSTANCED:VIEW_ANGLE_FALLOFF_OP" name="mat_glitter">
+        <diffuse_texture file="units/pd2_dlc_cane/props/cne_prop_snow_pile_04/cne_prop_snow_glitter_df"/>
+        <variable value="sun" type="scalar" name="intensity"/>
+        <variable value="31.010099411011" type="scalar" name="falloff_exp"/>
+    </material>
+</materials>

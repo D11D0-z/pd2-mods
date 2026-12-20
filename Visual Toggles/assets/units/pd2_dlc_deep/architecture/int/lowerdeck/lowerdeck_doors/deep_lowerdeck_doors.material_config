@@ -1,0 +1,24 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="deep_prop_sealed_door" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/props/deep_prop_sealed_door/deep_prop_sealed_door_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/props/deep_prop_sealed_door/deep_prop_sealed_door_nm"/>
+        <material_texture file="units/pd2_dlc_deep/props/deep_prop_sealed_door/deep_prop_sealed_door_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_MASK_CONTROL:BLEND_MASK_SEPERATE:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GLOSS_CONTROL_VALUE:NORMALMAP:VERTEX_COLOR" name="mat_metal_trim_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_02/deep_metal_trim_02_nm"/>
+        <variable type="vector3" name="blend_control" value="0.47499999403954 1 0"/>
+        <variable type="scalar" name="glossiness_control" value="0.03"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_dirty_df"/>
+        <diffuse_layer1_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_painted_01/deep_metal_painted_01_mask"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" name="mat_plastic_trim" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/architecture/textures/deep_worktop_01/deep_worktop_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/architecture/textures/deep_metal_trim_01/deep_int_metal_trim_01_nm"/>
+        <variable type="scalar" name="glossiness_control" value="0.99900004744995"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_sealed_door" version="2">
+        <diffuse_texture file="units/pd2_dlc_deep/props/deep_prop_sealed_door/deep_prop_sealed_door_df"/>
+        <bump_normal_texture file="units/pd2_dlc_deep/props/deep_prop_sealed_door/deep_prop_sealed_door_nm"/>
+    </material>
+</materials>

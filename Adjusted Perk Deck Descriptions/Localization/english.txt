@@ -1,0 +1,351 @@
+{
+	"menu_deckall_2_desc" : "The headshot damage of your ranged weapons is increased by ##25%##."
+
+	"menu_deckall_4_desc" : "Your concealment is increased by ##1##.\n\nYour armor's movement speed penalty is decreased by ##15%##.\n\nThe experience you gain when you complete a day of a heist is increased ##45%##."
+
+	"menu_deckall_6_desc" : "You can now equip the armor bag as a deployable.\n\nYour ammo pick up rate is increased by ##35%##, for a total of ##135%##."
+
+	"menu_deckall_8_desc" : "The damage of your ranged weapons is increased by ##5%##.\n\nYour interaction speed with Doctor Bags is increased by ##20%##.\n\nNote: The damage does not apply to throwables, grenade launchers, and rocket launchers."
+
+
+
+	"menu_st_spec_1_desc" : "The Crew Chief, also known as the Caporegime, is the head of a branch of an organized crime syndicate. The Crew Chief commands a crew of soldiers and reports directly to a boss or an underboss.\n\nWhen the crime syndicate needs to have someone dealt with, the Crew Chief and their soldiers make sure it's done."
+
+	"menu_deck1_1" : "Ingenuity"
+
+	"menu_deck1_1_desc" : "Your crew receives an ##8%## damage reduction.\n\nYour crew receives an additional ##8%## damage reduction when your health is lower than ##50%##."
+
+	"menu_deck1_3_desc" : "The stamina of you and your crew is increased by ##50%##.\n\nThe range of your intimidation is increased by ##25%##.\n\nYou receive an ##8%## damage reduction when ##1## or more enemies are within ##18## meters of you.\n\nNote: The stamina increase does not stack with other ##Crew Chief## users."
+
+	"menu_deck1_5_desc" : "The health of you and your crew is increased by ##20%## and ##10%##, respectively.\n\nNote: The health increase does not stack with other ##Crew Chief## users."
+
+	"menu_deck1_7_desc" : "The armor of you and your crew is increased by ##10%## and ##5%##, respectively.\n\nNote: The armor increase does not stack with other ##Crew Chief## users."
+
+	"menu_deck1_9_desc" : "The health and stamina of you and your crew is increased by ##6%## and ##12%##, respectively, for every hostage and/or converted enemy your crew has. The health and stamina can stack up to ##4## times, for a total of ##24%## health and ##48%## stamina.\n\nYou and your crew receive an ##8%## damage reduction while having at least ##1## hostage and/or converted enemy.\n\nNote: The health, stamina, and damage reduction increases do not stack with other ##Crew Chief## users.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_2_desc" : "The Muscle is tough and uses violence to send messages from their Mafia superiors. They are the backbone of any criminal organization.\n\nThe Muscle is called in whenever the need to rough someone up, break some legs, crush a skull, or remind people who's boss arises."
+
+	"menu_deck2_1_desc" : "Your health is increased by ##10%##."
+
+	"menu_deck2_3_desc" : "The chance that enemies will target you when you are close to a crew member is increased by ##15%##.\n\nYour health is increased by an additional ##10%##, for a total of ##20%##."
+
+	"menu_deck2_5_desc" : "Your health is increased by an additional ##20%##, for a total of ##40%##."
+
+	"menu_deck2_7_desc" : "Your LMGs, Miniguns, Assault Rifles, SMGs, Shotguns, Pistols, Sniper Rifles and Flamethrowers have a ##20%## chance to cause nearby enemies in a ##10## meter radius to panic, making them go into short bursts of uncontrollable fear and leaving them unable to move or attack.\n\nNote: The aforementioned weapons cannot have a suppressor equipped for the panic chance to occur."
+
+	"menu_deck2_9_desc" : "Your health is increased by an additional ##60%##, for a total of ##100%##.\n\nYou regenerate ##3%## health every ##5## seconds.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+
+	"menu_st_spec_3_desc" : "The Armorer was formerly a profession within the military. Their job is to maintain, repair, and improve armors.\n\nAny self-respecting crime syndicate needs the Armorer to make sure the soldiers have the necessary protection to do their jobs."
+
+	"menu_deck3_1_desc" : "Your armor is increased by ##10%##."
+
+	"menu_deck3_3_desc" : "Your armor is increased by an additional ##10%##, for a total of ##20%##."
+
+	"menu_deck3_5_desc" : "Your armor is increased by an additional ##10%##, for a total of ##30%##."
+	
+	"menu_deck3_7_desc" : "Your armor recovery speed is increased by ##10%##.\n\nYou become invulnerable to all damage for ##2## seconds upon your armor depleting. This effect has a ##15## second cooldown after being triggered."
+
+	"menu_deck3_9_desc" : "Your armor is increased by an additional ##5%##, for a total of ##35%##.\n\nThe armor recovery speed of you and your crew is increased by ##10%##.\n\nNote: The armor recovery speed increase does not stack with other ##Armorer## users.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+
+	"menu_st_spec_4_desc" : "The Rogue is a stealthy criminal, capable of sneaky tricks and deadly force. Versatile and deceptive, the Rogue is hired to do anything from pickpocketing to burglaries and con jobs.\n\nThe trademark of the Rogue is their versatility - what they lack in strength, they make up for in skill."
+
+	"menu_deck4_1_desc" : "Your dodge chance is increased by ##15%##."
+
+	"menu_deck4_3_desc" : "The chance that enemies will target you when you are close to a crew member is decreased by ##15%##."
+
+	"menu_deck4_5_desc" : "Your dodge chance is increased by an additional ##15%##, for a total of ##30%##."
+
+	"menu_deck4_7_desc" : "Your dodge chance is increased by an additional ##15%##, for a total of ##45%##."
+
+	"menu_deck4_9_desc" : "The swap speed of your ranged weapons is increased by ##80%##.\n\nYou have a ##25%## chance to pierce through enemy armor with your weapons, except Bulldozer armor plates.\n\nNote: The armor piercing effect does not apply to throwables.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+
+	"menu_st_spec_5_desc" : "The Hitman is a professional killer from the criminal underworld who excels at close and ranged combat.\n\nCriminal syndicates will hire the Hitman as a last resort to enforce criminal authority, deliver retribution, or eliminate competition."
+
+	"menu_deck5_1_desc" : "Your armor recovery speed is increased by ##5%##."
+
+	"menu_deck5_3_desc" : "The stability of your Akimbo weapons is increased by ##16##.\n\nThe total ammo of your Akimbo weapons is increased by ##50%##.\n\nYour armor recovery speed is increased by an additional ##10%##, for a total of ##15%##."
+
+	"menu_deck5_5_desc" : "Your armor recovery speed is increased by an additional ##10%##, for a total of ##25%##."
+
+	"menu_deck5_7_desc" : "Your armor recovery speed is increased by an additional ##10%##, for a total of ##35%##."
+
+	"menu_deck5_9_desc" : "Your armor recovery speed is increased by an additional ##10%##, for a total of ##45%##.\n\nYour armor will recover in ##1.5## seconds after being fully depleted.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_6_desc" : "The Crook is a versatile criminal. The term is as old as crime itself.\n\nTruly, the Crook is a jack of all trades and a master of none. They steal, lie, cheat, and do any and every dishonest or illegal work necessary to get by."
+
+	"menu_deck6_1_desc" : "Your dodge chance is increased by ##15%##."
+
+	"menu_deck6_3_desc" : "The dodge chance of Ballistic Vests is increased by ##5%##.\n\nThe armor of Ballistic Vests is increased by ##20%##."
+
+	"menu_deck6_5_desc" : "The dodge chance of Ballistic Vests is increased by an additional ##10%##, for a total of ##15%##.\n\nThe armor of Ballistic Vests is increased by an additional ##20%##, for a total of ##40%##."
+
+	"menu_deck6_7_desc" : "The dodge chance of Ballistic Vests is increased by an additional ##10%##, for a total of ##25%##.\n\nThe armor of Ballistic Vests is increased by an additional ##25%##, for a total of ##65%##."
+
+	"menu_deck6_9_desc" : "Your armor recovery rate is increased by ##10%##.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_7_desc" : "The Burglar and their natural dexterity has benefits beyond merely breaking and entering. Being nimble allows the Burglar to pick locks, bag bodies, and answer pagers faster.\n\nThey are also harder to hit in combat. They stay alive by staying out of the way. This physical conditioning also gives the Burglar a high tolerance to pain and the ability to shrug off wounds quickly."
+
+	"menu_deck7_1_desc" : "Your dodge chance is increased by ##20%##."
+
+	"menu_deck7_3_desc" : "The chance that enemies will target you when you are stationary and crouching is decreased by ##10%##.\n\nYour interaction speed when you bag a body is increased by ##20%##."
+
+	"menu_deck7_5_desc" : "Your dodge chance is increased by an additional ##5%##, for a total of ##25%##.\n\nThe chance that enemies will target you when you are stationary and crouching is decreased by an additional ##5%##, for a total of ##15%##.\n\nYour interaction speed when you lockpick is increased by ##20%##.\n\nNote: The interaction speed does not apply to lockpicking safes."
+
+	"menu_deck7_7_desc" : "Your dodge chance is increased by an additional ##5%##, for a total of ##30%##.\n\nThe chance that enemies will target you when stationary and crouching is decreased by an additional ##5%##, for a total of ##20%##.\n\nThe interaction time when you answer a pager is decreased by ##10%##."
+
+	"menu_deck7_9_desc" : "Your armor recovery speed when you are stationary, standing or crouching, is increased by ##20%##.\n\nYour movement speed when you crouch is increased by ##10%##.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	
+	"menu_st_spec_8_desc" : "The Infiltrator is an agent hired by a government or large criminal organization to obtain information about its enemies, or by a corporation to obtain industrial secrets from its competitors.\n\nThe Infiltrator is a close combat specialist who knows how to use the environment in order to get the upper hand."
+
+	"menu_deck8_1" : "Overdog"
+	"menu_deck8_1_desc" : "You receive a ##12%## damage reduction when ##3## or more enemies are within ##18## meters of you.\n\nYour melee damage is increased by ##1,000%## for ##1## second when you hit an enemy with a melee attack. This effect is reset on every melee hit."
+
+	"menu_deck8_3" : "Basic Close Combat"
+	"menu_deck8_3_desc" : "You receive an ##8%## damage reduction when ##1## or more enemies are within ##18## meters of you."
+
+	"menu_deck8_5" : "Advanced Close Combat"
+	"menu_deck8_5_desc" : "You receive an additional ##8%## damage reduction when ##1## or more enemies are within ##18## meters of you, for a total of ##16%##.\n\nThe duration of Overdog is increased by ##6## seconds, for a total of ##7## seconds. The melee damage increase is removed when missing a melee attack."
+
+	"menu_deck8_7" : "Expert Close Combat"
+	"menu_deck8_7_desc" : "You receive an additional ##8%## damage reduction when ##1## or more enemies are within ##18## meters of you, for a total of ##24%##."
+
+	"menu_deck8_9_desc" : "You regenerate ##20%## health when you hit an enemy with a melee attack. This effect has a ##10## second cooldown after being triggered.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_9_desc" : "The Sociopath is known to be one of the most effective type of criminals. Where they are effective, they are also difficult to deal with, which is why larger organizations avoid them.\n\nBold, disinhibitted and mean, the Sociopath excels in the most violent of jobs. Unable to feel guilt for the crimes they commit, the Sociopath is a dangerous enemy."
+
+	"menu_deck9_1" : "No Talk"
+	"menu_deck9_1_desc" : "You receive a ##12%## damage reduction when ##3## or more enemies are within ##18## meters of you.\n\nYour melee damage is increased by ##1,000%## for ##1## second when you hit an enemy with a melee attack. This effect is reset on every melee hit."
+
+	"menu_deck9_3_desc" : "You regenerate ##30## armor when you kill an enemy. This effect has a ##1## second cooldown after being triggered.\n\nYour armor is increased by ##10%##."
+
+	"menu_deck9_5_desc" : "You regenerate ##10%## health when you kill an enemy with a melee attack. This effect has a ##1## second cooldown after being triggered.\n\nYou receive an ##8%## damage reduction when ##1## or more enemies are within ##18## meters of you."
+
+	"menu_deck9_7_desc" : "You regenerate ##30## armor when you kill an enemy within ##18## meters of you. This effect has a ##1## second cooldown after being triggered.\n\nYour armor is increased by an additional ##10%##, for a total of ##20%##."
+
+	"menu_deck9_9_desc" : "You have a ##75%## chance on kill to cause nearby enemies in a ##10## meter radius to panic, making them go into short bursts of uncontrollable fear and leaving them unable to move or attack. This effect has a ##1## second cooldown after being triggered.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+
+	"menu_st_spec_10_desc" : "The Gambler understands that heading into the furnace of battle requires skill, hardness, and more than a little luck. And some people just have it.\n\nLuck is an elusive quality. It requires preparation and forethought to get your pieces in place as to maximizes your chances of a return. Anyone can help the team win, but it takes the Gambler to help the team win big."
+
+	"menu_deck10_1_desc" : "You regenerate between ##16## to ##24## health when picking up an ammo box. This effect has a ##3## second cooldown after being triggered.\n\nThe health regeneration is increased by an additional ##20%## when your health is lower than your crew's and can stack up to ##3## times, for a total of ##60%##."
+
+	"menu_deck10_3_desc" : "When you pick up an ammo box, your crew will receive ##50%## of the ammo as if they had picked up an ammo box themselves. This effect has a ##5## second cooldown after being triggered.\n\nYour health is increased by ##20%##."
+
+	"menu_deck10_5_desc" : "Your crew now receives ##50%## of the health regeneration you receive from an ammo box.\n\nYour health is increased by an additional ##20%##, for a total of ##40%##."
+	
+	"menu_deck10_7_desc" : "Minimum and maximum health regeneration is increased by an additional ##8## health, for a total of ##24## to ##32## health."
+
+	"menu_deck10_9_desc" : "Minimum and maximum health regeneration is increased by an additional ##8## health, for a total of ##32## to ##40## health.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_11_desc" : "The Grinder is a hard working individual, able to take control of difficult situations and turn them around.\n\nThe Grinder relies heavily on always being in the front and dishing out punishment, being able to survive due to the fact that they do damage to their enemies regardless of how much damage they have sustained."
+
+	"menu_deck11_1_desc" : "You regenerate ##1## health every ##0.3## seconds for ##3## seconds when you deal damage to an enemy. The health regeneration can stack indefinitively but has a ##1.5## second cooldown after being triggered, and can only be triggered with the Two-Piece Suit or Lightweight Ballistic Vest equipped."
+
+	"menu_deck11_3_desc" : "You now regenerate ##2## health every ##0.3## seconds for ##3## seconds when you deal damage to an enemy.\n\nYour health is increased by ##20%##."
+
+	"menu_deck11_5_desc" : "You now regenerate ##3## health every ##0.3## seconds for ##3## seconds when you deal damage to an enemy.\n\nYou have a ##10%## chance to pierce through enemy armor with your weapons, except Bulldozer armor plates.\n\nNote: The armor piercing effect does not apply to throwables."
+
+	"menu_deck11_7_desc" : "You now regenerate ##4## health every ##0.3## seconds for ##3## seconds when you deal damage to an enemy.\n\nYour health is increased by an additional ##20%##, for a total of ##40%##."
+
+	"menu_deck11_9_desc" : "You now regenerate ##4## health every ##0.3## seconds for ##4.2## seconds when you deal damage to an enemy.\n\nThe chance to pierce enemy armor is increased by an additional ##20%##, for a total of ##30%##.\n\nNote: The armor piercing effect does not apply to throwables.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_12_desc" : "The Yakuza is one of the most feared criminals in the world. Ruled by the Ninkyo and lead by the Oyabun, the Yakuza are known for their strict code of conduct, organized nature and the tattoos that cover their entire bodies.\n\nAn outcast and a dropout from society, the Yakuza knows how it is to fend for themselves. While they appear gentle, they are not to be taken lightly."
+
+	"menu_deck12_1_desc" : "Your armor recovery speed is increased by up to ##20%## when your health is lower than ##25%##."
+
+	"menu_deck12_3_desc" : "Your movement speed is increased by up to ##20%## when your health is lower than ##25%##."
+
+	"menu_deck12_5_desc" : "Your armor recovery speed is increased by an additional ##20%##, for a total of up to ##40%## when your health is lower than ##25%##."
+
+	"menu_deck12_7_desc" : "Your armor recovery speed is increased by an additional ##20%##, for a total of up to ##60%## when your health is lower than ##25%##."
+
+	"menu_deck12_9_desc" : "Your movement speed and armor recovery speed increases are now activated when your health is lower than ##50%##.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_13_desc" : "The Ex-President is one of the most daring criminals out there. A great risk taker and brother-in-arms. Their lack of fear for their own mortality brings their crew closer and makes them as successful as they are.\n\nThe Ex-President follows no rules and only adheres to the Ozaki 8, a set of trials to honor their nature."
+
+	"menu_deck13_1_desc" : "##4## health will be stored when you or your crew kill an enemy while your armor is not depleted.\n\nAll stored health will be converted into normal health when your armor is regenerated, whether overtime or by the ##Bullseye## skill.\n\nThe health storage capacity is based on what armor you are using, with low armor having high capacity, and vice-versa.\n\nTwo-Piece Suit - ##210## health\nLightweight Ballistic Vest - ##202.5## health\nBallistic Vest - ##187.5## health\nHeavy Ballistic Vest - ##180## health\nFlak Jacket - ##157.5## health\nCombined Tactical Vest - ##142.5## health\nImproved Combined Tactical Vest - ##60## health"
+
+	"menu_deck13_3_desc" : "An additional ##4## health will be stored when you or your crew kill an enemy while your armor is not depleted, for a total of ##8## health per kill.\n\nYour health is increased by ##10%##."
+
+	"menu_deck13_5_desc" : "The health storage capacity increased by ##50%##.\n\nYour health is increased by an additional ##10%##, for a total of ##20%##.\n\nYour dodge chance is increased by ##15%##."
+
+	"menu_deck13_7_desc" : "An additional ##4## health will be stored when you or your crew kill an enemy while your armor is not depleted, for a total of ##12## health per kill.\n\nYour health is increased by an additional ##20%##, for a total of ##40%##."
+
+	"menu_deck13_9_desc" : "Your armor recovery speed is increased when you kill an enemy. The armor recovery speed is dependant on your current amount of armor, the higher the amount, the less effective this effect is. This effect is reset once armor is fully recovered.\n\nTwo-Piece Suit - ##1.15## seconds\nLightweight Ballistic Vest - ##1.15## seconds\nBallistic Vest - ##1.16## seconds\nHeavy Ballistic Vest - ##1.17## seconds\nFlak Jacket - ##1.19## seconds\nCombined Tactical Vest - ##1.21## seconds\nImproved Combined Tactical Vest -  ##1.45## seconds\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_14_desc" : "The Maniac is the embodiment of crazy and never accepting bad odds in moments of danger.\n\nBy pushing through and constantly dealing damage, the Maniac grants a temporary shield to their crew, making them share an invulnerable spirit."
+
+	"menu_deck14_1_desc" : "The damage you deal to an enemy is converted into ##Hysteria Stacks##, up to ##240## every ##4## seconds. The maximum amount of stacks is ##600##.\n\nYou receive ##1## damage absorption for every ##30## stacks. The ##Hysteria Stacks## decay ##60% + 80## stacks every ##8## seconds."
+
+	"menu_deck14_3_desc" : "Your crew now also receives the effect of your ##Hysteria Stacks##.\n\nNote: The damage absorption does not stack with other ##Maniac## users. Only the ##Maniac## with the highest ##Hysteria Stacks## will have effect."
+
+	"menu_deck14_5_desc" : "The ##Hysteria Stacks## now decay ##60% + 40## stacks every ##8## seconds."
+
+	"menu_deck14_7_desc" : "The damage absorption of your ##Hysteria Stacks## on you and your crew is now ##1## damage absorption for every ##25## stacks."
+
+	"menu_deck14_9_desc" : "The damage absorption from the ##Hysteria Stacks## on you is now ##2## damage absorption for every ##25## stacks.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_15_desc" : "The Anarchist refuses to acknowledge the arbitrary laws imposed by traditional authority. Kings, queens, and presidents hold no sway over their mind. Fly free and make your own rules is the motto.\n\nThis refusal to abide by established truths enables the Anarchist to go where others cannot, employing unconventional tactics to slip through the cracks and reach seemingly impossible objectives."
+
+	"menu_deck15_1_desc" : "Your armor partially regenerates over the time, regardless of external conditions, instead of fully regenerating when not under fire.\n\nThe armor recovery speed and amount are based on what armor you are using, with low armor having fast recovery speed but low recovery amount, and vice-versa.\n\nTwo-Piece Suit - ##2## seconds for ##10## armor\nLightweight Ballistic Vest - ##3## seconds for ##15## armor\nBallistic Vest - ##4## seconds for ##20## armor\nHeavy Ballistic Vest - ##5## seconds for ##25## armor\nFlak Jacket - ##6## seconds for ##35## armor\nCombined Tactical Vest - ##7## seconds for ##45## armor\nImproved Combined Tactical Vest - ##10## seconds for ##85## armor\n\nYou become invulnerable to all damage for ##2## seconds upon your armor depleting. This effect has a ##15## second cooldown after being triggered.\n\nNote: The skills and perk decks that affect armor recovery speed are disabled when using ##Anarchist##."
+
+	"menu_deck15_3_desc" : "##50%## of your health is converted into ##100%## armor."
+
+	"menu_deck15_5_desc" : "##50%## of your health is now converted into ##110%## armor."
+	
+	"menu_deck15_7_desc" : "##50%## of your health is now converted into ##120%## armor."
+	
+	"menu_deck15_9_desc" : "You regenerate ##30## armor when you deal damage to an enemy. This effect has a ##1.5## second cooldown after being triggered.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_16_desc" : "The Biker is feared all over the world, and their biggest clubs are common household names. The Biker is tough, loyal, and knows that the rules of the club are absolute. The Biker is known to be ruthless and violent, and they are never afraid to challenge anyone that dare to cross them.\n\nWhen wearing their patch and riding their bike, they proclaim to everyone that they belong to the 1%. The 1% that refuse to follow the rules of society and proudly carry the title of Outlaw. For the Biker, all that matters are their fellow club members and their ride."
+
+	"menu_deck16_1_desc" : "You regenerate ##5## health and ##5## armor when you or your crew members kill an enemy. The health and armor regeneration can stack ##4## times, but each stack has a ##4## second cooldown that triggers seperately."
+
+	"menu_deck16_3_desc" : "Your armor regeneration is increased by an additional ##1## armor for every ##10%## of missing health."
+	 
+	"menu_deck16_5_desc" : "The cooldown of the stacks is decreased by an additional ##0.1## seconds for every ##10%## of missing health."
+	
+	"menu_deck16_7_desc" : "Your health regeneration is increased by an additional ##1## health for every ##10%## of missing armor."
+	 
+	"menu_deck16_9_desc" : "The cooldown of the stacks is decreased by an additional ##0.1## seconds for every ##10%## of missing armor.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_17_desc" : "The Kingpin is the boss, an autocrat whose every whim must be obeyed. The only thing the Kingpin has in this world are their balls and their word, and they don't break them for anybody.\n\nBut you gotta get the money first. Then when you get the money, you get the power. Remember, the only thing in this world that gives orders... is balls."
+
+	"menu_deck17_1_desc" : "Unlocks and equips the ##Injector##.\n\nChanging to another perk deck will make the ##Injector## unavailable again. The ##Injector## replaces the current throwable, is equipped in the throwable slot, and can be switched out if desired.\n\nYou can use the throwable key to activate the ##Injector##.\n\n##75%## of all damage taken to your armor will be converted into your health for a duration of ##6## seconds while the ##Injector## is activated.\n\nThe ##Injector## has a ##30## second cooldown after use, but the cooldown is decreased by an additional ##1## second when you kill an enemy.\n\nNote: The ##75%## damage-to-health conversion still applies when your armor is depleted, effectively making it a ##75%## damage reduction."
+
+	"menu_deck17_3_desc" : "Your health is increased by ##10%##."
+  
+	"menu_deck17_5_desc" : "The chance that enemies will target you is increased significantly while under the effect of the ##Injector##.\n\nYour health is increased by an additional ##10%##, for a total of ##20%##."
+
+	"menu_deck17_7_desc" : "The damage-to-health conversion is increased by an additional ##25%## when your health is lower than ##50%##, for a total of ##100%##.\n\nYour health is increased by an additional ##20%##, for a total of ##40%##.\n\nNote: The ##100%## damage-to-health conversion still applies even when your armor is depleted, effectively making it a ##100%## damage reduction when your health is lower than ##50%##. However, if the damage you take is more than your maximum health, you will go into bleedout."
+
+	"menu_deck17_9_desc" : "The cooldown of the ##Injector## is decreased by ##1## second for every ##50## health regenerated during the ##Injector## effect when your health is at ##100%##.\n\nYour health is increased by an additional ##40%##, for a total of ##80%##.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_18_desc" : "The Sicario is a must in every drug cartel. Someone who takes care of all types of problems in a most lethal way.\n\nThe Sicario never ducks out of a fight, they get the job done - without hesitation or fear."
+
+	"menu_deck18_1_desc" : "Unlocks and equips the ##Smoke Bomb##.\n\nChanging to another perk deck will make the ##Smoke Bomb## unavailable again. The ##Smoke Bomb## replaces the current throwable, is equipped in the throwable slot, and can be switched out if desired.\n\nYou can use the throwable key to throw the ##Smoke Bomb##.\n\nThe ##Smoke Bomb## can be used to create a ##smoke screen## for a duration of ##10## seconds.\n\nThe chance for you and your crew to get hit while inside the ##smoke screen## is decreased by up to ##50%##.\n\nThis effect from the ##smoke screen## is based on what armor you are using, with low armor having higher chance, and vice-versa.\n\nThe accuracy of enemies while inside the ##smoke screen## is decreased by ##50%##.\n\nThe ##Smoke Bomb## has a ##60## second cooldown once thrown, but the cooldown is decreased by an additional ##1## second when you kill an enemy."
+
+	"menu_deck18_3_desc" : "Your dodge chance is increased by an additional ##20%## when you get hit. The dodge chance can stack indefinitely, but has a ##4## second cooldown after being triggered, and is reset once dodging successfully."
+
+	"menu_deck18_5_desc" : "Your dodge chance is increased by ##15%##."
+
+	"menu_deck18_7_desc" : "You regenerate ##100%## armor when you dodge successfully."
+
+	"menu_deck18_9_desc" : "Your crew's dodge chance while inside the ##smoke screen## is increased by ##10%##.\n\nThe effects of ##Twitch## and ##Subtle## are increased by ##100%## while inside the ##smoke screen##.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_19_desc" : "The Stoic is an unbreakable wall of resolve and calm. Discipline of the mind helps them overcome situations that would make others fall crying into shaking heaps.\n\nCombinations of breathing and physical reaction-control learned from Buddhist monks lets the Stoic keep going long enough to finish the job, no matter what the enemy throws at them."
+
+	"menu_deck19_1_desc" : "Unlocks and equips the ##Stoic Hip Flask##.\n\nChanging to another perk deck will make the ##Stoic Hip Flask## unavailable again. The ##Stoic Hip Flask## replaces the current throwable, is equipped in the throwable slot, and can be switched out if desired.\n\nYou can use the throwable key to activate the ##Stoic Hip Flask##.\n\n##75%## of all damage taken will be converted into damage-over-time for a duration of ##12## seconds. The ##25%## of the remaining damage is applied directly.\n\n##100%## of the remaining damage-over-time will be negated immediately when ##Stoic Hip Flask## is activated.\n\nThe ##Stoic Hip Flask## has a ##10## second cooldown after use, but the cooldown is decreased by an additional ##1## second when you kill an enemy."
+
+	"menu_deck19_3_desc" : "##100%## of your armor is converted into ##100%## health.\n\nNote: The skills and perk decks that affect armor recovery or recovery speed are disabled when using ##Stoic##."
+	
+	"menu_deck19_5_desc" : "The remaining damage-over-time on you will be negated if you do not take any damage for ##4## seconds."
+	
+	"menu_deck19_7_desc" : "The cooldown of the ##Stoic Hip Flask## is decreased by an additional ##1## second when you kill an enemy while your health is lower than ##35%##, for a total of ##2## seconds."
+
+	"menu_deck19_9_desc" : "You regenerate an additional ##50%## health of the remaining damage-over-time when the damage-over-time is negated, for a total of ##150%##.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_20_desc" : "The Tag Team know that some experiences are best when shared, even in the case of performance-enhancing aerosol dispensers.\n\nThe Tag Team bond over looting vaults and taking care of business."
+
+	"menu_deck20_1_desc" : "Unlocks and equips the ##Gas Dispenser##.\n\nChanging to another perk deck will make the ##Gas Dispenser## unavailable again. The ##Gas Dispenser## replaces the current throwable, is equipped in the throwable slot, and can be switched out if desired.\n\nYou can use the throwable key to activate the ##Gas Dispenser##.\n\nYou can tag an ally for a duration of ##12## seconds when the ##Gas Dispenser## is activated. However, you need to look at that ally within an ##18## meter radius with clear line of sight in order to activate it.\n\nYou and your tagged ally regenerate ##15## and ##7.5## health, respectively, when either of you kill an enemy.\n\nThe effect duration of the ##Gas Dispenser## is increased by ##1.5## seconds when you kill an enemy.\n\nThe ##Gas Dispenser## has a ##60## second cooldown after use, but the cooldown is decreased by an additional ##2## seconds when you kill an enemy."
+
+	"menu_deck20_3_desc" : "Your health is increased by ##20%##."
+
+	"menu_deck20_5_desc" : "You receive ##2## damage absorption when you or your tagged ally kill an enemy, this can stack up to ##10## times for a total of ##20## damage absorption. The damage absorption lasts until the ##Gas Dispenser## is off cooldown. If you are still under the effect of the ##Gas Dispenser## and it is off cooldown, the damage absorption will last until the end of the effect."
+
+	"menu_deck20_7_desc" : "Your health is increased by an additional ##20%##, for a total of ##40%##."
+
+	"menu_deck20_9_desc" : "The cooldown of the ##Gas Dispenser## is decreased by an additional ##2## seconds when your tagged ally kills an enemy.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_21_desc" : "The Hacker uses their sharp mind and gear to bring any security system to it's knees with the push of a button.\n\nThe Hacker is never caught unaware by a camera or security guard, but if things do go awry, they can just as easily brute-force their way into enemy comms to deliver a nasty surprise for anyone listening."
+
+	"menu_deck21_1_desc" : "Unlocks and equips the ##Pocket ECM Device##, or ##pECM## for short.\n\nChanging to another perk deck will make the ##pECM## unavailable again. The ##pECM## replaces the current throwable, is equipped in the throwable slot, and can be switched out if desired.\n\nYou can use the throwable key to activate the ##pECM##.\n\nActivating the ##pECM## before the alarm is raised will trigger the ECM jamming effect, disabling all electronics and pagers for a duration of ##6## seconds.\n\nActivating the ##pECM## after the alarm is raised will trigger the ECM feedback effect, which has a chance to incapacitate the enemies in the radius of you for a duration of ##6## seconds.\n\nThe ##pECM## has ##2## charges with a ##100## second cooldown after use, but the cooldown is decreased by an additional ##6## seconds when you kill an enemy."
+
+	"menu_deck21_3_desc" : "Your health is increased by ##20%##."
+
+	"menu_deck21_5_desc" : "You regenerate ##20## health when you kill an enemy while the ##pECM## is active.\n\nYour dodge chance is increased by ##15%##."
+
+	"menu_deck21_7_desc" : "Your dodge chance is increased by ##20%## for ##30## seconds when you kill an enemy while the ##pECM## is active."
+
+	"menu_deck21_9_desc" : "Your crew members regenerate ##10## health when they kill an enemy while the ##pECM## is active.\n\nYour dodge chance is increased by an additional ##15%##, for a total of ##30%##.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_22_desc" : "The Leech is a selective parasite in combat, draining their foes to strengthen themselves and their crew.\n\nStill, the Leech is not just some brick shithouse that can take a beating. They can dish out the pain and use that aggression to bolster their crew."
+
+	"menu_deck22_1_desc" : "Unlocks and equips the ##Leech Ampule##.\n\nChanging to another perk deck will make the ##Leech Ampule## unavailable again. The ##Leech Ampule## replaces the current throwable, is equipped in the throwable slot, and can be switched out if desired.\n\nYou can use the throwable key to activate the ##Leech Ampule##.\n\nActivating the ##Leech Ampule## will disable your armor and heal you for ##40%## health.\n\nWhile the ##Leech Ampule## is active, your health will be divided into ##5## segments of ##20%## health. Taking less than ##200## damage will remove ##1## segment while taking more than ##200## damage removes ##2## segments. Killing ##2## enemies will restore ##1## segment and make you invulnerable to all damage for ##1## second. Taking damage while the ##Leech Ampule## is active heals your crew members for ##5%## of their health.\n\nThe ##Leech Ampule## has a duration of ##6## seconds and has a ##40## second cooldown after use.\n\nNote: Health regeneration for your crew members is capped at ##20%## of their maximum health per second."
+
+	"menu_deck22_3_desc" : "While the ##Leech Ampule## is active, you cannot go into bleedout. Instead, being at ##0## health will reduce your movement speed by ##80%##.\n\nYour health is increased by ##20%##."
+
+	"menu_deck22_5_desc" : "The duration of the ##Leech Ampule## is increased by an additional ##4## seconds, for a total of ##10## seconds.\n\nThe cooldown of the ##Leech Ampule## is decreased by an additional ##1## second when you kill an enemy.\n\nTaking damage while the ##Leech Ampule## is active now heals your crew members for an additional ##5%##, for a total of ##10%##.\n\nNote: Multiple ##Leech## users does not increase the health regeneration for crew members."
+
+	"menu_deck22_7_desc" : "Your health is increased by an additional ##20%##, for a total of ##40%##. "
+
+	"menu_deck22_9_desc" : "You can now activate the ##Leech Ampule## while downed, temporarily reviving you for the duration. If you revive a crew member or use a Doctor Bag before the duration of the ##Leech Ampule## ends you will confirm your self-revive. You must also be above ##0## health for the self-revive to be confirmed. This effect has a cooldown, but it is reset upon reviving a crew member, using a Doctor Bag, or using First Aid Kit.\n\nWhile the ##Leech Ampule## is active, your health is now divided into ##10## segments of ##10%## health.\n\nYour health is increased by an additional ##40%##, for a total of ##80%##.\n\nDeck Completion Bonus: The chance of getting a higher quality item during a Payday is increased by ##10%##."
+
+
+
+	"menu_st_spec_23" : "Copycat"
+
+	"menu_st_spec_23_desc" : "The Copycat is a physical phenomenon with an eidetic memory and photographic reflexes. Anticipating movement has made them quick on their feet, to the point that they can dodge and even deflect bullets with ease.\n\nThe Copycat has studied their crew closely, and they can mimic the base abilities of other perk decks to enhance their own. Mixing and matching techniques to create a style both echoic and unique. If the crew accuses them of stealing, the Copycat reminds them that imitation is the sincerest form of flattery."
+
+	"menu_deck23_1" : "Tactical Reload"
+
+	"menu_deck23_1_desc" : "Killing ##10## enemies with your primary weapon will auto-reload your secondary weapon, and vice versa.\n\nThe swap speed of your ranged weapons will be near instant for ##3## seconds after the auto-reload.\n\nNote: The ##10## kills do not have be consecutive for the auto-reload effect to trigger."
+
+	"menu_deck23_3" : "Head Games"
+
+	"menu_deck23_3_desc" : "You regenerate ##10## health for getting a headshot. This effect has a ##2## second cooldown after being triggered."
+
+	"menu_deck23_5" : "Is This Your Bullet?"
+
+	"menu_deck23_5_desc" : "When you successfully dodge bullets, they will ricochet back at the enemy that fired them."
+
+	"menu_deck23_7" : "Grace Period"
+
+	"menu_deck23_7_desc" : "You become invulnerable to health damage for ##2## seconds when your health is below ##50%##. This effect has a ##15## second cooldown after being triggered."
+}

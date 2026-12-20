@@ -1,0 +1,121 @@
+{
+	"menu_id" : "wac_menu_sh_870",
+	"parent_menu_id" : "wac_menu_sh",
+	"title" : "bm_w_r870",
+	"items" : [
+		{
+			"title" : "bm_wp_r870_fg_wood",
+			"id" : "text_bm_wp_r870_fg_wood",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_r870zhpump",
+			"title" : "",
+			"callback" : "callback_toggle_replace_r870zhpump",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndfg_title",
+				"bm_wp_r870_fg_railed",
+				"bm_wp_r870_fg_small"
+			],
+			"value" : "replace_r870zhpump",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_r870extmag",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_r870extmag",
+			"value" : "replace_r870extmag",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_r870_s_nostock",
+			"id" : "text_bm_wp_r870_s_nostock",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_r870stock1",
+			"title" : "",
+			"callback" : "callback_toggle_replace_r870stock1",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_r870_s_solid",
+				"bm_wp_r870_s_solid_big",
+				"bm_wp_r870_s_nostock_big",
+			],
+			"value" : "replace_r870stock1",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_r870_s_solid_big",
+			"id" : "text_bm_wp_r870_s_solid_big",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_r870stock2",
+			"title" : "",
+			"callback" : "callback_toggle_replace_r870stock2",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_r870_s_solid",
+				"bm_wp_r870_s_nostock",
+				"bm_wp_r870_s_nostock_big"
+			],
+			"value" : "replace_r870stock2",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_upg_m4_s_mk46",
+			"id" : "text_bm_wp_upg_m4_s_mk46",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_r870stock3",
+			"title" : "",
+			"callback" : "callback_toggle_replace_r870stock3",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_r870_s_solid",
+				"bm_wp_r870_s_solid_big",
+				"bm_wp_r870_s_nostock",
+				"bm_wp_r870_s_nostock_big"
+			],
+			"value" : "replace_r870stock3",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_r870_body_rack",
+			"id" : "text_bm_wp_r870_body_rack",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_shellrack",
+			"title" : "",
+			"callback" : "callback_toggle_replace_shellrack",
+			"items" : [
+				"wac_default_multi",
+				"wac_nomodel_multi"
+			],
+			"value" : "replace_shellrack",
+			"default_value" : 1
+		}
+	]
+}

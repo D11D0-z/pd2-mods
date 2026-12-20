@@ -1,0 +1,23 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_cords" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/tunnel_02/des_tunnel_02_df"/>
+        <bump_normal_texture file="units/payday2/textures/blank_nm"/>
+        <material_texture file="units/pd2_dlc_des/tiling_textures/tunnel_02/des_tunnel_02_gsma"/>
+    </material>
+    <material decal_material="metal" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_tunnel_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/tunnel_01/des_tunnel_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/tiling_textures/tunnel_01/des_tunnel_01_nm"/>
+        <material_texture file="units/pd2_dlc_des/tiling_textures/tunnel_01/des_tunnel_01_gsma"/>
+    </material>
+    <material decal_material="metal" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_tunnel_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/tunnel_02/des_tunnel_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_des/tiling_textures/tunnel_02/des_tunnel_02_nm"/>
+        <material_texture file="units/pd2_dlc_des/tiling_textures/tunnel_02/des_tunnel_02_gsma"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_ao_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/tunnel_02/des_tunnel_02_ao_df"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_ao_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_des/tiling_textures/tunnel_01/des_tunnel_01_ao_df"/>
+    </material>
+</materials>

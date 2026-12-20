@@ -1,0 +1,63 @@
+{
+	"menu_id" : "wac_menu_ar_m1a",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_m14",
+	"items" : [
+		{
+			"title" : "bm_wp_m14_body_ebr",
+			"id" : "text_bm_wp_m14_body_ebr",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1a_ebr",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1a_ebr",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m14_body_jae",
+				"bm_wp_m14_body_dmr"
+			],
+			"value" : "replace_m1a_ebr",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_m14_body_jae",
+			"id" : "text_bm_wp_m14_body_jae",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1a_jagerstock",
+			"title" : "",
+			"callback" : "callback_toggle_replace_m1a_jagerstock",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m14_body_ebr",
+				"bm_wp_m14_body_dmr"
+			],
+			"value" : "replace_m1a_jagerstock",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_m14_body_ruger",
+			"id" : "text_bm_wp_m14_body_ruger",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_m1a_rugerst",
+			"title" : "",
+			"description" : "wac_m1a_rugerst_desc",
+			"callback" : "callback_toggle_replace_m1a_rugerst",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_m14_body_jae",
+				"bm_wp_m14_body_ebr",
+				"bm_wp_m14_body_dmr"
+			],
+			"value" : "replace_m1a_rugerst",
+			"default_value" : 1
+		}
+	]
+}

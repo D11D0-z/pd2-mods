@@ -1,0 +1,5 @@
+<materials version="3">
+    <material name="mat_hcm_tiles_notan" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/architecture/hcm_d/hcm_d_ext_tiles_df"/>
+    </material>
+</materials>

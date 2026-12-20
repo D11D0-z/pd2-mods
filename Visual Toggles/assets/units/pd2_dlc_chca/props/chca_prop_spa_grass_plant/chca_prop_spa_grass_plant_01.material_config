@@ -1,0 +1,26 @@
+<materials version="3">
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:GSMA_ALPHA_MASKING:GSMA_TEXTURE:NORMALMAP" name="mat_prop_spa_grass_plant" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_nm"/>
+        <material_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_gsma"/>
+        <variable type="scalar" name="alpha_ref" value="0.13500000641216"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:GSMA_ALPHA_MASKING:GSMA_TEXTURE:NORMALMAP" name="mat_prop_spa_grass_plant_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_nm"/>
+        <material_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_gsma"/>
+        <variable type="scalar" name="alpha_ref" value="0.13500000641216"/>
+    </material>
+	<material name="mat_prop_spa_grass_plant_pot" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_df" />
+		<bump_normal_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_nm" />
+		<material_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_gsma" />
+	</material>
+	<material name="mat_prop_spa_grass_plant_pot_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_df" />
+		<bump_normal_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_nm" />
+		<material_texture file="units/pd2_dlc_chca/props/chca_prop_spa_grass_plant/chca_prop_spa_grass_plant_gsma" />
+	</material>
+</materials>
+
+

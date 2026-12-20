@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="mat_tiles" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT">
+        <diffuse_texture file="units/payday2/architecture/off_int_fbi/off_int_fbi_lobby_df"/>
+        <bump_normal_texture file="units/payday2/architecture/off_int_fbi/off_int_fbi_lobby_nm"/>
+    </material>
+</materials>

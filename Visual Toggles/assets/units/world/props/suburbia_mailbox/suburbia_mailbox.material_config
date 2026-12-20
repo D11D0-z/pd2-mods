@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="mailbox" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/world/props/suburbia_mailbox/suburbia_mailbox_df"/>
+    </material>
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+</materials>

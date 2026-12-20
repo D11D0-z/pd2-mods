@@ -1,0 +1,45 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_int_trims" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_trims_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_trims_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_floor_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_floor_marble_nm"/>
+        <material_texture file="units/pd2_dlc_lxy/architecture/yacht_dhruva/textures/lxy_int_floor_marble_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_light_wood" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_counter/auc_prop_counter_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/props/auc_prop_counter/auc_prop_counter_nm"/>
+        <material_texture file="units/pd2_dlc_auc/props/auc_prop_counter/auc_prop_counter_gsma"/>
+    </material>
+    <material render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:VERTEX_COLOR" name="mat_glass" version="2" decal_material="glass_breakable">
+        <variable name="fresnel_settings" value="0 0.75 0.94999998807907" type="vector3"/>
+        <diffuse_texture file="units/payday2/glass/glass_clear_small_dark_df"/>
+        <opacity_texture file="units/payday2/glass/glass_clear_default_op"/>
+        <reflection_texture global_texture="current_global_texture" type="cube"/>
+    </material>
+    <material render_template="decal:DIFFUSE_TEXTURE" name="mat_crest" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_counter_crest_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_black_marble" version="2">
+        <diffuse_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_marble_df"/>
+        <bump_normal_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_marble_nm"/>
+        <material_texture file="units/pd2_dlc_auc/props/auc_prop_reception_desk/auc_prop_marble_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_panicroom" version="2">
+        <diffuse_texture file="units/pd2_dlc_flat/props/flt_prop_panic_room/flt_prop_panicroom_df"/>
+        <bump_normal_texture file="units/pd2_dlc_flat/props/flt_prop_panic_room/flt_prop_panicroom_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_security" version="2">
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_interactable_hackbox/sah_prop_conduit_df"/>
+        <bump_normal_texture file="units/pd2_dlc_sah/props/sah_interactable_hackbox/sah_prop_conduit_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_sah/props/sah_interactable_hackbox/sah_prop_conduit_il"/>
+        <variable name="il_multiplier" value="streetlight" type="scalar"/>
+        <variable name="il_bloom" value="0.3120000148192" type="scalar"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_socket" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_power_socket/textures/power_sockets_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_power_socket/textures/power_sockets_nm"/>
+    </material>
+</materials>

@@ -1,0 +1,13 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE" name="mat_whitebox" version="2">
+        <diffuse_texture file="units/payday2/architecture/mkp/mkp_grid_df"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mtr_crate_paintings" version="2">
+        <diffuse_texture file="units/payday2/equipment/gen_interactable_art_crate/crates_df"/>
+        <bump_normal_texture file="units/payday2/equipment/gen_interactable_art_crate/crates_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_silver" version="2">
+        <diffuse_texture file="units/pd2_dlc_ranc/props/ranc_int_prop_anvil/silver_ingot_df"/>
+        <bump_normal_texture file="units/pd2_dlc_ranc/props/ranc_int_prop_anvil/silver_ingot_nm"/>
+    </material>
+</materials>

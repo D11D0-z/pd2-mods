@@ -1,0 +1,8 @@
+local _inc_dodge_count = TeamAIDamage.inc_dodge_count
+function TeamAIDamage:inc_dodge_count(...)
+    local unit = alive(self._unit) and self._unit.brain and self._unit:brain()
+    if not (unit and unit._logic_data) then
+        return
+    end
+    return _inc_dodge_count(self, ...)
+end

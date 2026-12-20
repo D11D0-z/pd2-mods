@@ -1,0 +1,25 @@
+<materials version="3">
+	<material name="mat_backdrop" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_run/architecture/run_ext_facade_g/run_ext_facade_g_backdrop_df" />
+		<bump_normal_texture file="units/pd2_dlc_run/architecture/run_ext_facade_g/run_ext_facade_g_backdrop_nm" />
+		<material_texture file="units/pd2_dlc_run/architecture/run_ext_facade_g/run_ext_facade_g_backdrop_gsma"/>
+	</material>
+	<material decal_material="glass_unbreakable" name="mat_glass" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/payday2/glass/glass_clear_small_df" />
+		<opacity_texture file="units/payday2/glass/glass_clear_small_op" />
+		<variable value="0" type="scalar" name="alpha_ref" />
+		<reflection_texture type="cubemap" global_texture="current_global_texture"/>
+        <variable type="vector3" name="fresnel_settings" value="0.22999998927116 1 0.81000000238419"/>
+	</material>
+	<material name="mat_store" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_run/architecture/run_ext_facade_g/run_ext_facade_g_store_df" />
+		<bump_normal_texture file="units/pd2_dlc_run/architecture/run_ext_facade_g/run_ext_facade_g_store_nm" />
+		<material_texture file="units/pd2_dlc_run/architecture/run_ext_facade_g/run_ext_facade_g_store_gsma"/>
+	</material>
+	<material name="mat_wall" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_run/architecture/run_ext_facade_g/run_ext_facade_g_wall_df" />
+		<bump_normal_texture file="units/pd2_dlc_run/architecture/run_ext_facade_g/run_ext_facade_g_wall_nm" />
+		<material_texture file="units/pd2_dlc_run/architecture/run_ext_facade_g/run_ext_facade_g_wall_gsma"/>
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2" />
+</materials>

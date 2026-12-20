@@ -1,0 +1,8 @@
+<materials version="3">
+    <material name="mat_sign" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/bnk_prop_lobby_floor_signs/bnk_prop_lobby_floor_sign_01_df"/>
+    </material>
+    <material name="mat_metal" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/bnk_prop_lobby_floor_signs/bnk_prop_lobby_floor_sign_01_df"/>
+    </material>
+</materials>

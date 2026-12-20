@@ -1,0 +1,11 @@
+<materials version="3">
+    <material render_template="effect:DIFFUSE0_TEXTURE" name="mat_prop_text_glow" version="2">
+        <variable type="scalar" name="intensity" value="match"/>
+        <diffuse_texture file="units/pd2_dlc_sah/props/sah_prop_recpetion_logo/sah_prop_reception_logo_df" mip="1"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_prop_text" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/props/dah_prop_garnet_group_v1/dah_prop_garnet_group_logo_v1_nm" mip="1"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_gsma" mip="1"/>
+    </material>
+</materials>

@@ -1,0 +1,177 @@
+<materials version="3">
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+    <material name="mat_temp" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm"/>
+    </material>
+    <material name="mat_workshop_cinderblocks_wall" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_cinderblocks_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_cinderblocks_wall_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_cinderblocks_wall_gsma"/>
+    </material>
+    <material name="mat_workshop_cinderblocks_wall_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_cinderblocks_wall_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_cinderblocks_wall_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_cinderblocks_wall_gsma"/>
+    </material>
+    <material name="mat_workshop_concrete_floor" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_clean_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_clean_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_worn_df"/>
+        <variable value="0.20000000298023 0.69999998807907 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_worn_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_clean_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_worn_gsma"/>
+    </material>
+    <material name="mat_workshop_concrete_floor_lod" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_clean_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_clean_nm"/>
+        <diffuse_layer0_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_worn_df"/>
+        <variable value="0.20000000298023 0.69999998807907 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_worn_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_clean_gsma"/>
+        <diffuse_layer2_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_worn_gsma"/>
+    </material>
+    <material name="mat_ind_ext_level_stairs_alpha" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_TEXTURE:RL_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_tunnel_railings/bry_mountain_tunnel_platform_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_stairs_nm"/>
+        <opacity_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_stairs_alpha_df"/>
+    </material>
+    <material name="mat_ind_ext_level_railing" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_tunnel_railings/bry_mountain_tunnel_railings_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_railing_nm"/>
+    </material>
+    <material name="mat_ind_ext_level_stairs" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_tunnel_railings/bry_mountain_tunnel_platform_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_stairs_nm"/>
+    </material>
+    <material name="mat_ind_ext_level_railing_mount" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_tunnel_railings/bry_mountain_tunnel_railings_mount_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_railing_mount_nm"/>
+    </material>
+    <material name="mat_ind_ext_level_railing_mount_add" render_template="effect:BLEND_MUL:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_level_railing_mount_df"/>
+        <variable value="dimlight" type="scalar" name="intensity"/>
+    </material>
+    <material name="mat_workshop_brick_wall" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_painted_df"/>
+        <variable value="0.099999994039536 0.40000000596046 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_gsma"/>
+    </material>
+    <material name="mat_workshop_brick_wall_lod" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_nm"/>
+        <diffuse_layer0_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_painted_df"/>
+        <variable value="0.099999994039536 0.40000000596046 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_gsma"/>
+        <diffuse_layer2_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_brick_wall_gsma"/>
+    </material>
+    <material name="mat_roof" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_df"/>
+        <bump_normal_texture file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_nm"/>
+    </material>
+    <material name="mat_roof_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_cage/architecture/ind_cardealership_facade/ind_cardealership_facade_roof_nm"/>
+    </material>
+    <material name="mat_workshop_concrete_floor_green" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_green_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_clean_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_oil_df"/>
+        <variable value="0.26999998092651 0.20000000298023 0" type="vector3" name="blend_control"/>
+        <normal_layer0_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_oil_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_clean_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_oil_gsma"/>
+    </material>
+    <material name="mat_workshop_concrete_floor_green_lod" render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_green_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_clean_nm"/>
+        <diffuse_layer0_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_oil_df"/>
+        <variable value="0.26999998092651 0.20000000298023 0" type="vector3" name="blend_control" mip="4"/>
+        <normal_layer0_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_oil_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_concrete_floor_clean_gsma"/>
+        <diffuse_layer2_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_oil_gsma"/>
+    </material>
+    <material name="mat_workshop_metal_trims" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_nm"/>
+        <material_texture file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_gsma"/>
+    </material>
+    <material name="mat_workshop_metal_trims_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_mad/architecture/mad_sawmill/mad_building_trims_01_gsma"/>
+    </material>
+    <material name="mat_workshop_roof_trim" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_roof_trim_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_roof_trim_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_roof_trim_gsma"/>
+    </material>
+    <material name="mat_chains" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:DOUBLE_SIDED:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE" version="2">
+        <diffuse_texture file="units/world/props/playground/chain_df"/>
+        <opacity_texture file="units/world/props/playground/chain_op"/>
+        <variable value="0.62000000476837" type="scalar" name="alpha_ref"/>
+        <bump_normal_texture file="units/world/props/playground/chain_nm"/>
+    </material>
+    <material name="mat_workshop_support_concrete" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_red/architecture/textures/red_int_concrete_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_support_concrete_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_support_concrete_gsma"/>
+    </material>
+    <material name="mat_workshop_support_concrete_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_red/architecture/textures/red_int_concrete_02_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_support_concrete_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_support_concrete_gsma"/>
+    </material>
+    <material name="mat_int_orange_tint" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:SIMPLE_TINT" version="2">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_orange_tint_df"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_orange_tint_nm"/>
+        <variable value="0.20000000298023" type="scalar" name="alpha_ref"/>
+        <variable value="0.17322835326195 0.17322835326195 0.17322835326195" type="vector3" name="tint_color"/>
+    </material>
+    <material name="mat_workshop_metal_plates" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_metal_plates_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_metal_plates_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_metal_plates_gsma"/>
+    </material>
+    <material name="mat_workshop_metal_plates_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_metal_plates_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_metal_plates_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_metal_plates_gsma"/>
+    </material>
+    <material name="mat_workshop_plastic_insulation" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_plastic_insulation_df"/>
+        <bump_normal_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_plastic_insulation_nm"/>
+        <material_texture file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_plastic_insulation_gsma"/>
+    </material>
+    <material name="mat_workshop_plastic_insulation_lod" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_plastic_insulation_df"/>
+        <bump_normal_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_plastic_insulation_nm"/>
+        <material_texture mip="4" file="units/pd2_dlc_born/architecture/bor_workshop/bor_workshop_plastic_insulation_gsma"/>
+    </material>
+    <material name="mat_workshop_airducts" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" version="2">
+        <diffuse_texture file="units/payday2/props/off_prop_ceiling/off_prop_ceiling_duct_01_df"/>
+        <bump_normal_texture file="units/payday2/props/off_prop_ceiling/off_prop_ceiling_duct_01_nm"/>
+        <variable value="0.18897640705109 0.18897640705109 0.18897640705109" type="vector3" name="tint_color"/>
+    </material>
+    <material name="mat_workshop_airducts_lod" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" version="2">
+        <diffuse_texture mip="3" file="units/payday2/props/off_prop_ceiling/off_prop_ceiling_duct_01_df"/>
+        <bump_normal_texture mip="3" file="units/payday2/props/off_prop_ceiling/off_prop_ceiling_duct_01_nm"/>
+        <variable value="0.18897640705109 0.18897640705109 0.18897640705109" type="vector3" name="tint_color"/>
+    </material>
+    <material name="mat_workshop_cables" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/world/props/prop_cables_pipes/prop_cables_pipes_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/temp_textures/white_no_spec_nm"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:RL_ENVIRONMENT:SIMPLE_TINT" decal_material="concrete" name="mat_workshop_stripes" version="2">
+        <diffuse_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_stripes_01_df"/>
+        <bump_normal_texture file="units/payday2/architecture/ind/ind_ext_level/ind_ext_stripes_01_nm"/>
+        <variable value="0.22000001370907" type="scalar" name="alpha_ref"/>
+        <variable value="0.24409449100494 0.24409449100494 0.24409449100494" type="vector3" name="tint_color"/>
+    </material>
+</materials>

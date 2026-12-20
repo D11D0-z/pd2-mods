@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pent_lounge" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_lounge_seating-set/pent_prop_lounge_seating_set_df"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_lounge_seating-set/pent_prop_lounge_seating_set_nm"/>
+        <material_texture file="units/pd2_dlc_pent/props/pent_prop_lounge_seating-set/pent_prop_lounge_seating_set_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_pent_lounge_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_pent/props/pent_prop_lounge_seating-set/pent_prop_lounge_seating_set_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_pent/props/pent_prop_lounge_seating-set/pent_prop_lounge_seating_set_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_pent/props/pent_prop_lounge_seating-set/pent_prop_lounge_seating_set_gsma" mip="4"/>
+    </material>
+</materials>

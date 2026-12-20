@@ -1,0 +1,31 @@
+name: Publish mod updates
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: updates
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch published metadata
+        run: |
+          mkdir -p old
+          gh release download updates --pattern '*.json' --dir old || true
+      - name: Build changed mods
+        run: python3 .github/build_updates.py dist old
+      - name: Publish
+        run: |
+          gh release view updates >/dev/null 2>&1 || gh release create updates --title "Mod updates" --notes "Rolling release used by the in-game updater."
+          if ls dist/* >/dev/null 2>&1; then gh release upload updates dist/* --clobber; fi

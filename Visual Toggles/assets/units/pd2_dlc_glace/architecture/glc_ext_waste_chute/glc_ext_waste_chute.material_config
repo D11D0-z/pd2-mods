@@ -1,0 +1,23 @@
+<materials version="3">
+    <material render_template="decal:DIFFUSE_TEXTURE:OPACITY_TEXTURE" name="mat_glc_chute_decal" version="2">
+        <diffuse_texture file="units/pd2_dlc_glace/architecture/glc_ext_waste_chute/glc_decal_warning_sign_df"/>
+        <opacity_texture file="units/pd2_dlc_glace/architecture/glc_ext_waste_chute/glc_decal_warning_sign_op"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:OPACITY_TEXTURE" name="mat_glc_chute_metal_lod0" version="2">
+        <diffuse_texture file="units/pd2_dlc_glace/architecture/glc_ext_waste_chute/glc_metal_parts_df"/>
+        <bump_normal_texture file="units/pd2_dlc_glace/architecture/glc_ext_waste_chute/glc_metal_parts_nm"/>
+        <opacity_texture file="units/pd2_dlc_glace/architecture/glc_ext_waste_chute/glc_metal_parts_op"/>
+        <variable type="scalar" name="alpha_ref" value="0.36800001747906"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_glc_chute_plastic_lod0" version="2">
+        <diffuse_texture file="units/pd2_dlc_glace/architecture/glc_ext_waste_chute/glc_ext_waste_chute_main_df"/>
+        <bump_normal_texture file="units/pd2_dlc_glace/architecture/glc_ext_waste_chute/glc_ext_waste_chute_main_nm"/>
+    </material>
+	<material name="mat_glc_chute_plastic_lod1" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_glace/architecture/glc_ext_waste_chute/glc_ext_waste_chute_main_df" mip="4" />
+		<bump_normal_texture file="units/pd2_dlc_glace/architecture/glc_ext_waste_chute/glc_ext_waste_chute_main_nm" mip="4" />
+	</material>
+	<material name="mat_glc_chute_metal_lod1" render_template="generic:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/pd2_dlc_glace/architecture/glc_ext_waste_chute/glc_metal_parts_df" mip="4" />		
+	</material>
+</materials>

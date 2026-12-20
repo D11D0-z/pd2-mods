@@ -1,0 +1,41 @@
+{
+	"menu_id" : "wac_menu_ar_hk417",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_contraband",
+	"items" : [
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_hk417comp",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_hk417comp",
+			"value" : "replace_hk417comp",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_m4_s_standard",
+			"id" : "text_bm_wp_m4_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_hk417stndst",
+			"title" : "",
+			"callback" : "callback_toggle_replace_hk417stndst",
+			"items" : [
+				"wac_default_multi",
+				"bm_w_m4",
+				"bm_wp_m4_s_pts",
+				"bm_wp_upg_m4_s_crane",
+				"bm_wp_upg_m4_s_ubr",
+				"bm_wp_tti_s_vltor",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_hk417stndst",
+			"default_value" : 1
+		}
+	]
+}

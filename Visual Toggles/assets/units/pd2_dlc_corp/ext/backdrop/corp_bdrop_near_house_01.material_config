@@ -1,0 +1,53 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_facade_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/facade/corp_ext_facade_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/ext/textures/facade/corp_ext_facade_tiles_nm"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" name="mat_glass_facade" version="2">
+        <variable type="vector3" name="fresnel_settings" value="1.4199999570847 0.6599999666214 0.56000000238419"/>
+        <opacity_texture file="units/world/architecture/diamondheist/glass_door/glass_indoors_diamondheist_op"/>
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/windows/corp_windows_opaque/corp_windows_opaque_01_df"/>
+        <reflection_texture file="units/pd2_dlc_corp/cubemaps/corp_cubemap_ext_02" type="cubemap"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="1125 8907 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_int_tiling_black" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_dark_brushed_metal_gsma"/>
+        <variable type="vector3" name="tint_color" value="0.99212598800659 0.99212598800659 0.99212598800659"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" name="mat_ext_concrete_01" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_concrete_panels_01/corp_int_concrete_panels_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_concrete_panels_01/corp_int_concrete_panels_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SIMPLE_TINT" name="mat_ext_concrete_02" version="2">
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_concrete_panels_01/corp_int_concrete_panels_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_corp/architecture/int/int_textures/corp_int_concrete_panels_01/corp_int_concrete_panels_01_nm"/>
+        <variable type="vector3" name="tint_color" value="0.96872013807297 0.97637796401978 0.89214152097702"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" name="office_light" version="2">
+        <diffuse_texture file="units/pd2_dlc_arena/props/are_prop_office_lamp_ceiling/are_prop_office_lamp_ceiling_df"/>
+        <bump_normal_texture file="units/pd2_dlc_arena/props/are_prop_office_lamp_ceiling/are_prop_office_lamp_ceiling_nm"/>
+        <self_illumination_texture file="units/pd2_dlc_arena/props/are_prop_office_lamp_ceiling/are_prop_office_lamp_ceiling_il"/>
+        <variable type="scalar" name="il_multiplier" value="dimlight"/>
+    </material>
+    <material decal_material="glass_breakable" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:OPACITY_FADE_TO_SOLID" name="mat_frosty_glass" version="2">
+        <variable type="vector3" name="fresnel_settings" value="0.69999998807907 0.25999999046326 0.37000000476837"/>
+        <opacity_texture file="units/world/architecture/diamondheist/glass_door/glass_indoors_diamondheist_op"/>
+        <diffuse_texture file="units/pd2_dlc_corp/architecture/ext/textures/windows/corp_windows_opaque/corp_windows_opaque_01_df"/>
+        <reflection_texture file="units/pd2_dlc_corp/cubemaps/corp_cubemap_ext_02" type="cubemap"/>
+        <variable type="vector3" name="opacity_fade_to_solid" value="1333 1894 0"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_windows_il_01" version="2">
+        <self_illumination_texture file="units/pd2_dlc_corp/ext/backdrop/corp_bdrop_near_house_windows_01_il"/>
+        <variable type="scalar" name="il_multiplier" value="streetlight"/>
+        <diffuse_texture file="units/pd2_dlc_corp/ext/backdrop/corp_bdrop_near_house_windows_01_il"/>
+        <variable type="scalar" name="il_bloom" value="2.6460001256783"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION:SELF_ILLUMINATION_BLOOM" name="mat_windows_il_03" version="2">
+        <self_illumination_texture file="units/pd2_dlc_corp/ext/backdrop/corp_bdrop_near_house_windows_03_il"/>
+        <variable type="scalar" name="il_multiplier" value="streetlight"/>
+        <diffuse_texture file="units/pd2_dlc_corp/ext/backdrop/corp_bdrop_near_house_windows_01_il"/>
+        <variable type="scalar" name="il_bloom" value="1.958000093"/>
+    </material>
+</materials>

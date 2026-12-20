@@ -1,0 +1,21 @@
+<materials version="3">
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_ext_white_mortar_insulation_blend" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_insulation_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_insulation_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_df"/>
+        <variable type="vector3" name="blend_control" value="0.10000000149012 0 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_insulation_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_gsma"/>
+    </material>
+    <material render_template="generic:BLEND_DIFFUSE:BLEND_GSMA:BLEND_MASK_CONTROL:BLEND_MASK_CROSSBLEND:BLEND_NORMAL:CUBE_ENVIRONMENT_MAPPING:DIFFUSE_TEXTURE:GLOSS_BLURS_CUBEMAP:GSMA_TEXTURE:NORMALMAP:SKINNED_1WEIGHT:VERTEX_COLOR" name="mat_ext_white_mortar_insulation_blend_bones" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_insulation_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_insulation_nm"/>
+        <diffuse_layer0_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_df"/>
+        <variable type="vector3" name="blend_control" value="0.10000000149012 0 0"/>
+        <normal_layer0_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_nm"/>
+        <material_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_insulation_gsma"/>
+        <diffuse_layer2_texture file="units/pd2_dlc_friend/architecture/ext/textures/sfm_ext_white_mortar_gsma"/>
+        <reflection_texture file="environments/cubemaps/cubemap_bank_01" type="cubemap"/>
+    </material>
+</materials>

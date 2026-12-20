@@ -1,0 +1,5 @@
+<materials version="3">
+    <material name="bank_sign_mtr" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/world/props/nick/nick_bank_sign_h8ters_df"/>
+    </material>
+</materials>

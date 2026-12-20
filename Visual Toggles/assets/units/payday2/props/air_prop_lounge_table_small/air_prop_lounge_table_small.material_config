@@ -1,0 +1,14 @@
+<materials version="3">
+    <material name="mat_metal" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/air_prop_lounge_lamp/air_prop_lounge_lamp_df"/>
+    </material>
+    <material name="mat_glass1" render_template="opacity:CUBE_ENVIRONMENT_MAPPING:CUBE_FRESNEL:DIFFUSE_TEXTURE:NORMALMAP:OPACITY_FADE_TO_SOLID" version="2">
+        <variable name="fresnel_settings" value="0 1 0.41999998688698" type="vector3"/>
+        <opacity_texture file="units/world/architecture/suburbia/textures/porch_glass_op"/>
+        <diffuse_texture file="units/world/architecture/suburbia/textures/porch_glass_df"/>
+        <reflection_texture type="cubemap" global_texture="current_global_texture"/>
+        <bump_normal_texture file="units/world/architecture/suburbia/textures/porch_glass_nm"/>
+        <variable name="opacity_fade_to_solid" value="577 3051 0" type="vector3"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

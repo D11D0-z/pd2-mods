@@ -1,0 +1,11 @@
+<materials version="3">
+	<material name="mat_turret_hatch" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/pd2_dlc_berry/props/gen_turret_ceiling_hatch/gen_turret_ceiling_df" />
+		<bump_normal_texture file="units/pd2_dlc_berry/props/gen_turret_ceiling_hatch/gen_turret_ceiling_nm" />
+	</material>
+	<material name="mat_bry_rock" render_template="generic:DIFFUSE_TEXTURE:GLOSS_CONTROL_VALUE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_berry/architecture/bry_mountain_interiors/bry_rock_interior_01_nm"/>
+        <variable value="0.30100002884865" type="scalar" name="glossiness_control"/>
+    </material>
+</materials>

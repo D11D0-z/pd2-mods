@@ -1,0 +1,7 @@
+<materials version="3">
+    <material name="suburbia_boombox" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <bump_normal_texture file="units/world/props/suburbia_boombox/suburbia_boombox_nm"/>
+        <diffuse_texture file="units/world/props/suburbia_boombox/suburbia_boombox_df"/>
+    </material>
+    <material version="2" render_template="shadow_caster_only" name="shadow_caster"/>
+</materials>

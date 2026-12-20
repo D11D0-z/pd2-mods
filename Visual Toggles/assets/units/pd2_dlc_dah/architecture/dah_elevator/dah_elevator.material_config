@@ -1,0 +1,42 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_chrome" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_metallics_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_crome_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_metal" version="2">
+        <diffuse_texture file="units/pd2_dlc_friend/props/sfm_prop_office_safe/sfm_prop_office_safe_brushed_metal_df"/>
+        <bump_normal_texture file="units/pd2_dlc_friend/props/sfm_prop_office_safe/sfm_prop_office_safe_brushed_metal_nm"/>
+        <material_texture file="units/pd2_dlc_friend/props/sfm_prop_office_safe/sfm_prop_office_safe_brushed_metal_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_metal_wire" version="2">
+        <diffuse_texture file="units/payday2/equipment/gen_equipment_zipline_motor/metal_wire_01_df"/>
+        <bump_normal_texture file="units/payday2/equipment/gen_equipment_zipline_motor/metal_wire_01_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" name="mat_shaft" version="2">
+        <diffuse_texture file="units/payday2/architecture/com_int_elevator_shaft/com_int_elevator_shaft_df"/>
+        <bump_normal_texture file="units/payday2/architecture/com_int_elevator_shaft/com_int_elevator_shaft_nm"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_carpet_floor" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_garnet_group_carpet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_garnet_group_carpet_carpet_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/dah_garnet_group_carpet_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_gold" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_gold_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_metallics_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/metallics/dah_tiling_gold_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GSMA_TEXTURE:NORMALMAP" name="mat_big_marble_tile_messy_white" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_big_marble_tiles_messy_white_df"/>
+        <variable type="scalar" name="alpha_ref" value="0.5"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_big_marble_tiles_messy_white_nm"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_big_marble_tiles_messy_white_gsma"/>
+    </material>
+    <material render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:GSMA_TEXTURE:NORMALMAP" name="dah_gray_marble_floor_tiles" version="2">
+        <diffuse_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_gray_marble_floor_tiles_df"/>
+        <bump_normal_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_gray_marble_floor_tiles_nm"/>
+        <variable type="scalar" name="alpha_ref" value="0.5"/>
+        <material_texture file="units/pd2_dlc_dah/architecture/dah_int_textures/marble/dah_gray_marble_floor_tiles_gsma"/>
+    </material>
+</materials>

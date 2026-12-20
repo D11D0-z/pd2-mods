@@ -1,0 +1,97 @@
+{
+	"menu_id" : "wac_menu_sh_supernova",
+	"parent_menu_id" : "wac_menu_sh",
+	"title" : "bm_w_supernova",
+	"items" : [
+		{
+			"title" : "bm_wp_supernova_b_short",
+			"id" : "text_bm_wp_supernova_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_supernova_b_short",
+			"title" : "",
+			"callback" : "callback_toggle_replace_supernova_b_short",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_supernova_b_long"
+			],
+			"value" : "replace_supernova_b_short",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_supernova_b_long",
+			"id" : "text_bm_wp_supernova_b_long",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_supernova_b_long",
+			"title" : "",
+			"callback" : "callback_toggle_replace_supernova_b_long",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title",
+				"bm_wp_supernova_b_short"
+			],
+			"value" : "replace_supernova_b_long",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_supernova_conversion",
+			"id" : "text_bm_wp_supernova_conversion",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_supernova_ck",
+			"title" : "",
+			"callback" : "callback_toggle_replace_supernova_ck",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_exclusive_nope_title",
+			],
+			"value" : "replace_supernova_ck",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_supernova_m_extender",
+			"title" : "wac_replace_hideextmag_title",
+			"callback" : "callback_toggle_replace_supernova_m_extender",
+			"value" : "replace_supernova_m_extender",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_supernova_shell_rack",
+			"id" : "text_bm_wp_supernova_shell_rack",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_supernova_shell_rack",
+			"title" : "",
+			"callback" : "callback_toggle_replace_supernova_shell_rack",
+			"items" : [
+				"wac_default_multi",
+				"wac_nomodel_multi"
+			],
+			"value" : "replace_supernova_shell_rack",
+			"default_value" : 1
+		}
+	]
+}

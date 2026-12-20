@@ -1,0 +1,36 @@
+{
+	"name" : "Preplanning Manager - Auto Loaded",
+	"description" : "",
+	"author" : "",
+	"version" : "1.3",
+	"hooks" : [
+		{	
+			"hook_id" : "lib/managers/menumanager",
+			"script_path" : "Core.lua"
+		},
+		{	
+			"hook_id" : "lib/managers/preplanningmanager",
+			"script_path" : "Core.lua"
+		},
+		{	
+			"hook_id" : "lib/managers/menu/preplanningmapgui",
+			"script_path" : "Core.lua"
+		},
+		{	
+			"hook_id" : "lib/entry",
+			"script_path" : "Core.lua"
+		},
+		{	
+			"hook_id" : "lib/managers/systemmenumanager",
+			"script_path" : "Core.lua"
+		},
+		{	
+			"hook_id" : "lib/managers/dialogs/specializationdialog",
+			"script_path" : "Core.lua"
+		},
+		{	
+			"hook_id" : "lib/managers/menu/specializationboxgui",
+			"script_path" : "Core.lua"
+		}
+	]
+}

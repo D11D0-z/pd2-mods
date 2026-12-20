@@ -1,0 +1,42 @@
+<materials version="3">
+    
+    
+    <material name="mat_ceiling" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP">
+        <diffuse_texture file="units/payday2/architecture/com_int_construction_floor/com_int_construction_floor_ceiling_df"/>
+        <bump_normal_texture file="units/payday2/architecture/com_int_construction_floor/com_int_construction_floor_ceiling_nm"/>
+    </material>
+    <material name="mat_carpet_b" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_floor_carpet_b_df"/>
+    </material>
+    <material name="gov_c_int_office_ceiling" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:SELF_ILLUMINATION" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_office_ceiling_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_office_ceiling_nm"/>
+        <self_illumination_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_office_ceiling_il"/>
+        <variable value="sun" type="scalar" name="il_multiplier"/>
+    </material>
+	<material name="mat_plaster_b" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_plaster_b_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_plaster_b_nm"/>
+    </material>
+	<material name="mat_wood_a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_wood_a_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_wood_a_nm"/>
+    </material>
+    <material name="mat_flare" render_template="effect:BLEND_ADD:DIFFUSE0_TEXTURE" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_office_ceiling_flare_il"/>
+        <variable value="dimlight" type="scalar" name="intensity"/>
+    </material>
+    <material name="mat_bnk_branch_floor_01" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_CORE_ENVIRONMENT:VERTEX_COLOR" >
+        <diffuse_texture file="units/payday2/architecture/bnk_branch/bnk_branch_floor_02_df"/>
+        <bump_normal_texture file="units/payday2/architecture/bnk_branch/bnk_branch_floor_02_nm"/>
+    </material>
+	
+    <material name="mat_bnk_int_wall_1" version="2" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:RL_ENVIRONMENT">
+        <diffuse_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_df"/>
+        <bump_normal_texture file="units/payday2/architecture/bnk/bnk_int_wall_1_nm"/>
+    </material>
+    <material name="mat_marble_c" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_marble_c_df"/>
+        <bump_normal_texture file="units/pd2_dlc2/architecture/gov_c_int/gov_c_int_marble_c_nm"/>
+    </material>
+</materials>	

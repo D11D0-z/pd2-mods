@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="mat_com_prop_election_mailbox" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/payday2/props/com_prop_election_mailbox/com_prop_election_infosign_trashbin_mailbox_df"/>
+        <bump_normal_texture file="units/payday2/props/com_prop_election_mailbox/com_prop_election_infosign_trashbin_mailbox_nm"/>
+    </material>
+</materials>

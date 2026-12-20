@@ -1,0 +1,20 @@
+<materials version="3" group="dummy">
+    <material unique="true" name="mtr_pad_contour" decal_material="metal" render_template="generic:CONTOUR:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/equipment/security_station/security_station_df"/>
+        <variable value="1.0 0.5 0.0" type="vector3" name="contour_color"/>
+        <variable value="1" type="scalar" name="contour_opacity"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE" decal_material="metal" version="2" name="mtr_pad">
+        <diffuse_texture file="units/equipment/security_station/security_station_df"/>
+    </material>
+    <material name="mtr_gui" decal_material="glass_breakable" version="2" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION">
+        <diffuse_texture file="units/equipment/security_station/security_station_gui_df"/>
+        <self_illumination_texture file="units/equipment/security_station/screen_il"/>
+        <variable value="identity" type="scalar" name="il_multiplier"/>
+    </material>
+    <material name="mtr_keypad" decal_material="glass_breakable" version="2" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION">
+        <diffuse_texture file="units/equipment/security_station/security_station_df"/>
+        <self_illumination_texture file="units/equipment/security_station/screen_il"/>
+        <variable value="identity" type="scalar" name="il_multiplier"/>
+    </material>
+</materials>

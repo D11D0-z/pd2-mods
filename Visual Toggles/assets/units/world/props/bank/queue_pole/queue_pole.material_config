@@ -1,0 +1,5 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:INSTANCED" decal_material="metal" version="2" name="queue_pole">
+        <diffuse_texture file="units/world/props/bank/queue_pole/queue_pole_df"/>
+    </material>
+</materials>

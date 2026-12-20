@@ -1,0 +1,40 @@
+<materials version="3">
+	<material name="mat_airduct" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_vents_df"/>
+		<bump_normal_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_vents_nm"/>
+	</material>
+	<material name="mat_garage_ceiling" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_ceiling_df"/>
+		<bump_normal_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_ceiling_nm"/>
+	</material>
+	<material name="mat_garage_concrete" render_template="generic:DIFFUSE_TEXTURE:VERTEX_COLOR" version="2">
+		<diffuse_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_concrete_df"/>
+	</material>
+	<material name="mat_garage_concrete_floor" render_template="generic:BLEND_DIFFUSE:BLEND_MASK_D_A:BLEND_SMOOTH:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/payday2/architecture/com_int_basement/com_int_basement_floor_02_df"/>
+		<bump_normal_texture file="units/payday2/architecture/com_int_basement/com_int_basement_floor_nm"/>
+		<diffuse_layer0_texture file="units/payday2/architecture/com_int_basement/com_int_basement_floor_01_df"/>
+	</material>
+	<material name="mat_garage_concrete_rough" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_concrete_rough_df"/>
+		<bump_normal_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_concrete_rough_nm"/>
+	</material>
+	<material name="mat_garage_pipes" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+		<diffuse_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_pipes_df"/>
+		<bump_normal_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_pipes_nm"/>
+	</material>
+	<material name="mat_mull" render_template="decal:DIFFUSE_TEXTURE" version="2">
+		<diffuse_texture file="units/payday2/props/shadow_mullplan/shadow_mullplan_df"/>
+	</material>
+	<material name="mat_str_road_b_markings" render_template="generic:ALPHA_MASKED:DIFFUSE_TEXTURE:EXTERNAL_ALPHA_REF:NORMALMAP:RL_ENVIRONMENT" version="2">
+		<diffuse_texture file="units/pd2_dlc2/architecture/str_ext_road_b/str_ext_road_b_markings_df"/>
+		<bump_normal_texture file="units/pd2_dlc2/architecture/str_ext_road_b/str_ext_road_b_markings_nm"/>
+		<variable value="0.014999999664724" type="scalar" name="alpha_ref"/>
+	</material>
+	<material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+	<material version="2" render_template="generic:DIFFUSE_TEXTURE:SELF_ILLUMINATION" name="mat_garage_light">
+		<diffuse_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_light_df"/>
+		<self_illumination_texture file="units/payday2/architecture/com_int_parking_garage/com_int_parking_garage_light_il"/>
+		<variable value="sun" type="scalar" name="il_multiplier"/>
+	</material>
+</materials>

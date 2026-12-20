@@ -1,0 +1,6 @@
+<materials version="3">
+    <material name="nameplates" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/world/props/nick/nick_diamondheist_nameplates_df"/>
+        <bump_normal_texture file="units/world/props/nick/nick_diamondheist_nameplates_nm"/>
+    </material>
+</materials>

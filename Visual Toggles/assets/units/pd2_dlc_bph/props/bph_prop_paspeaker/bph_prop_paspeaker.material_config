@@ -1,0 +1,11 @@
+<materials version="3">
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" decal_material="metal" name="mat_painted_metal">
+        <diffuse_texture file="units/pd2_dlc_bph/architecture/bph_int/int_textures/bph_painted_metal_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_bph/architecture/bph_int/int_textures/bph_painted_metal_01_nm"/>
+        <material_texture file="units/pd2_dlc_bph/architecture/bph_int/int_textures/bph_painted_metal_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_hlp_presser" version="2">
+        <diffuse_texture file="units/pd2_dlc_help/props/hlp_prop_drycleaner_presser/com_prop_drycleaner_presser_df"/>
+        <bump_normal_texture file="units/pd2_dlc_help/props/hlp_prop_drycleaner_presser/com_prop_drycleaner_presser_nm"/>
+    </material>
+</materials>

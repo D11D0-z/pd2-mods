@@ -1,0 +1,8 @@
+<materials version="3">
+    <material name="mat_res_pipes" render_template="generic:CONTOUR:DIFFUSE_TEXTURE:NORMALMAP" unique="true" version="2">
+        <diffuse_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_pipes_df"/>
+        <bump_normal_texture file="units/payday2/architecture/res_ext_apartment/res_apartment_pipes_nm"/>
+        <variable value="0" type="scalar" name="contour_opacity"/>
+        <variable value="1 1 1" type="vector3" name="contour_color"/>
+    </material>
+</materials>

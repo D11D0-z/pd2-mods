@@ -1,0 +1,13 @@
+<materials version="3">
+    <material name="mat_kitchen_tiles_large" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_tile_kitchen_wall_df" />
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_tile_kitchen_wall_nm"/>
+        <material_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_tile_kitchen_wall_gsma"/>
+    </material>
+    <material name="mat_kitchen_tiles_small" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_tile_kitchen_wall_small_df" />
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_tile_kitchen_wall_nm"/>
+        <material_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_tile_kitchen_wall_gsma"/>
+    </material>
+    <material name="shadow_caster" render_template="shadow_caster_only" version="2"/>
+</materials>

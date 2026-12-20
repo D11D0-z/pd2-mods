@@ -1,0 +1,8 @@
+<materials version="3">
+    <material name="mtr_sawblade" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/ind_prop_mill_sawblade/sawblade_df"/>
+    </material>    
+	<material name="mtr_broken" render_template="generic:DIFFUSE_TEXTURE" version="2">
+        <diffuse_texture file="units/payday2/props/ind_prop_mill_sawblade/sawblade_broken_df"/>
+    </material>
+</materials>

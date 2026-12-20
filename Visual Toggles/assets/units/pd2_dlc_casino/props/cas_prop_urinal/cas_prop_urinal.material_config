@@ -1,0 +1,10 @@
+<materials version="3">
+    <material name="lavatory" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/environment/cas_int/cas_lavatory/mirror_sink_gold_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/environment/cas_int/cas_lavatory/mirror_sink_gold_nm"/>
+    </material>
+    <material name="toillet_painted" render_template="generic:DIFFUSE_TEXTURE:GLOBAL_ENVIRONMENT_MAPPING:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/props/cas_prop_toillet/toillet_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/props/cas_prop_toillet/toillet_nm"/>
+    </material>
+</materials>

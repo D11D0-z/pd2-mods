@@ -1,0 +1,20 @@
+<materials version="3">
+    <material name="mat_chl_railing" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/mad_building_trims_01_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/mad_building_trims_01_nm"/>
+        <material_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/mad_building_trims_01_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" src="GLOBAL" version="2" name="mat_dirt_concrete">
+        <diffuse_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_dirt_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_mad/architecture/mad_underground_lab/mad_int_dirt_nm"/>
+    </material>
+    <material name="mat_wall_a" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP:VERTEX_COLOR" version="2">
+        <diffuse_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_03_df" mip="1"/>
+        <bump_normal_texture file="units/payday2/architecture/safehouse/safehouse_int_floor_04a_nm"/>
+    </material>
+    <material version="2" render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP:VERTEX_COLOR" name="mat_plate" src="GLOBAL">
+        <diffuse_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_yellow_metal_floor_df" mip="1"/>
+        <bump_normal_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_yellow_metal_floor_nm"/>
+        <material_texture file="units/pd2_dlc_chill/architecture/chl_whole_building/chl_int_yellow_metal_floor_gsma"/>
+    </material>
+</materials>

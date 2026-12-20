@@ -1,0 +1,107 @@
+{
+	"menu_id" : "wac_menu_smg_cz805",
+	"parent_menu_id" : "wac_menu_smg",
+	"title" : "bm_w_hajk",
+	"items" : [
+		{
+			"title" : "wac_replace_stndb_title",
+			"id" : "text_wac_replace_stndb_title",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_cz805stndb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_cz805stndb",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_hajk_b_medium",
+				"bm_wp_hajk_b_short"
+			],
+			"value" : "replace_cz805stndb",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_hajk_b_short",
+			"id" : "text_bm_wp_hajk_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_cz805shortb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_cz805shortb",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_hajk_b_medium",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_cz805shortb",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_hajk_b_medium",
+			"id" : "text_bm_wp_hajk_b_medium",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_cz805medb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_cz805medb",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_hajk_b_short",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_cz805medb",
+			"default_value" : 1
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_cz805flashhider",
+			"title" : "wac_replace_uniquebarrelext_title",
+			"callback" : "callback_toggle_replace_cz805flashhider",
+			"value" : "replace_cz805flashhider",
+			"default_value" : false
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_m4_s_standard",
+			"id" : "text_bm_wp_m4_s_standard",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_cz805st",
+			"title" : "",
+			"callback" : "callback_toggle_replace_cz805st",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_baka_s_standard",
+				"bm_wp_m4_s_standard",
+				"bm_wp_upg_m4_s_crane",
+				"bm_wp_upg_m4_s_ubr",
+				"bm_wp_tti_s_vltor"
+			],
+			"value" : "replace_cz805st",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"type" : "toggle",
+			"id" : "toggle_replace_cz805single",
+			"title" : "wac_replace_singlefire_title",
+			"description" : "wac_singlefiremode_desc",
+			"callback" : "callback_toggle_replace_cz805single",
+			"value" : "replace_cz805single",
+			"default_value" : false
+		}
+	]
+}

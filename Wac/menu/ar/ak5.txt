@@ -1,0 +1,104 @@
+{
+	"menu_id" : "wac_menu_ar_ak5",
+	"parent_menu_id" : "wac_menu_ar",
+	"title" : "bm_w_ak5",
+	"items" : [
+		{
+			"title" : "bm_wp_ak5_b_short",
+			"id" : "text_bm_wp_ak5_b_short",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ak5shortb",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ak5shortb",
+			"items" : [
+				"wac_default_multi",
+				"wac_replace_stndb_title"
+			],
+			"value" : "replace_ak5shortb",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_ak5_fg_ak5c",
+			"id" : "text_bm_wp_ak5_fg_ak5c",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ak5cfg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ak5cfg",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_ak5_fg_fnc",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_ak5cfg",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_ak5_fg_fnc",
+			"id" : "text_bm_wp_ak5_fg_fnc",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_fncfg",
+			"title" : "",
+			"callback" : "callback_toggle_replace_fncfg",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_ak5_fg_ak5c",
+				"wac_replace_stndfg_title"
+			],
+			"value" : "replace_fncfg",
+			"default_value" : 1
+		},
+		{
+			"type" : "divider",
+			"size" : 32
+		},
+		{
+			"title" : "bm_wp_ak5_s_ak5b",
+			"id" : "text_bm_wp_ak5_s_ak5b",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ak5bstock",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ak5bstock",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_ak5_s_ak5c",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_ak5bstock",
+			"default_value" : 1
+		},
+		{
+			"title" : "bm_wp_ak5_s_ak5c",
+			"id" : "text_bm_wp_ak5_s_ak5c",
+			"type" : "button"
+		},
+		{
+			"type" : "multiple_choice",
+			"id" : "toggle_replace_ak5cstock",
+			"title" : "",
+			"callback" : "callback_toggle_replace_ak5cstock",
+			"items" : [
+				"wac_default_multi",
+				"bm_wp_ak5_s_ak5b",
+				"bm_wp_m4_s_standard"
+			],
+			"value" : "replace_ak5cstock",
+			"default_value" : 1
+		}
+	]
+}

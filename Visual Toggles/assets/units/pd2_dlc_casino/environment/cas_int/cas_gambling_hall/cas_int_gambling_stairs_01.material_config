@@ -1,0 +1,35 @@
+<materials version="3">
+    <material name="lambert1" render_template="generic" version="2"/>
+    <material name="mat_club_06" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_clubbed_06_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_clubbed_06_nm"/>
+    </material>
+    <material name="mat_corri_clng_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_ceiling_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_ceiling_02_nm"/>
+    </material>
+    <material name="mat_gam_flr_03" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_carpet_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_carpet_02_nm"/>
+    </material>
+    <material name="mat_granite" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_floor_06_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_floor_06_nm"/>
+    </material>
+    <material name="mat_pillar3" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_clubbed_03_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_clubbed_03_nm"/>
+    </material>
+    <material name="mat_pillar_02" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_clubbed_02_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_clubbed_02_nm"/>
+    </material>
+    <material name="mat_railings" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_railing_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_railing_nm"/>
+    </material>
+    <material name="mat_steps" render_template="generic:DIFFUSE_TEXTURE:NORMALMAP" version="2">
+        <diffuse_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_floor_01_df"/>
+        <bump_normal_texture file="units/pd2_dlc_casino/architecture/textures/cas_int_floor_03_nm"/>
+    </material>
+</materials>

@@ -1,0 +1,12 @@
+<materials version="3">
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_guardian_lion" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_guardian_lion/chas_prop_chinese_guardian_lion_df"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_guardian_lion/chas_prop_chinese_guardian_lion_nm"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_guardian_lion/chas_prop_chinese_guardian_lion_gsma"/>
+    </material>
+    <material render_template="generic:DIFFUSE_TEXTURE:GSMA_TEXTURE:NORMALMAP" name="mat_guardian_lion_lod" version="2">
+        <diffuse_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_guardian_lion/chas_prop_chinese_guardian_lion_df" mip="4"/>
+        <bump_normal_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_guardian_lion/chas_prop_chinese_guardian_lion_nm" mip="4"/>
+        <material_texture file="units/pd2_dlc_chas/props/chas_prop_chinese_guardian_lion/chas_prop_chinese_guardian_lion_gsma" mip="4"/>
+    </material>
+</materials>
