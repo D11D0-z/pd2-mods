@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-additonal-loot-gives-xp", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-additonal-loot-gives-xp.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-additonal-loot-gives-xp", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-additonal-loot-gives-xp.json" } } ],
 	"name": "Additional Loot Give XP",
 	"description": "Get xp for additional loot",
 	"author": "",

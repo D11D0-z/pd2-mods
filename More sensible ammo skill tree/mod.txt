@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-more-sensible-ammo-skill-tree", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-more-sensible-ammo-skill-tree.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-more-sensible-ammo-skill-tree", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-more-sensible-ammo-skill-tree.json" } } ],
   "name": "More sensible ammo skill tree",
   "description": "",
   "author": "",

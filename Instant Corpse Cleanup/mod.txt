@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-instant-corpse-cleanup", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-instant-corpse-cleanup.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-instant-corpse-cleanup", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-instant-corpse-cleanup.json" } } ],
   "name": "Instant Corpse Cleanup",
   "description": "Configurable cleanup of corpses, shields, cosmetic debris and impact decals.",
   "author": "",

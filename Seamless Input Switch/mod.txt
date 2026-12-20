@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-seamless-input-switch", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-seamless-input-switch.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-seamless-input-switch", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-seamless-input-switch.json" } } ],
     "name": "Seamless Input Switch",
     "description": "Switch freely between keyboard/mouse and gamepad in online and offline mode without restarting your game.",
     "author": "",

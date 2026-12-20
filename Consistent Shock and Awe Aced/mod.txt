@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-consistent-shock-and-awe-aced", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-consistent-shock-and-awe-aced.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-consistent-shock-and-awe-aced", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-consistent-shock-and-awe-aced.json" } } ],
 	"name": "Consistent Shock and Awe Aced",
 	"description": "",
 	"author": "",

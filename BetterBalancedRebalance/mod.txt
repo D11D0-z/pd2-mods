@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-betterbalancedrebalance", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-betterbalancedrebalance.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-betterbalancedrebalance", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-betterbalancedrebalance.json" } } ],
     "name" : "Better Balanced Rebalance",
     "author" : "",
 	"description" : "An attempt at fixing vanilla game's player side balance problems",

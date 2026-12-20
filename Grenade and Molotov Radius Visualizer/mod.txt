@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-grenade-and-molotov-radius-visualizer", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-grenade-and-molotov-radius-visualizer.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-grenade-and-molotov-radius-visualizer", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-grenade-and-molotov-radius-visualizer.json" } } ],
 	"name" : "Grenade and Molotov Radius Visualizer",
 	"description" : "Shows the radius of player grenades, player-spawned fire puddles, and Sicario smokescreen grenades.",
 	"author" : "",

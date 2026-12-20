@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-peer-mod-list-highlighter", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-peer-mod-list-highlighter.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-peer-mod-list-highlighter", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-peer-mod-list-highlighter.json" } } ],
 	"name" : "Peer mod list highlighter",
 	"description" : "Will highlight mods of your choosing in any peer's mod list or on Crime.net lobby screen. Go to lua/base.lua to add mods manualy",
 	"author" : "",

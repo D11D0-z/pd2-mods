@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-modernmovement", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-modernmovement.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-modernmovement", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-modernmovement.json" } } ],
   "name": "Modern Movement",
   "description": "Adds modern movement options.",
   "author": "",

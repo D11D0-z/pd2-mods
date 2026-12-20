@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-weapon-skins-everywhere", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-weapon-skins-everywhere.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-weapon-skins-everywhere", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-weapon-skins-everywhere.json" } } ],
 	"name": "Weapon Skins Everywhere",
 	"description": "Weapon colors (and optionally other skins), weapon skins on melee weapons, and skins saved per profile instead of per weapon.",
 	"author": "",

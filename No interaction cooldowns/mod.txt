@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-no-interaction-cooldowns", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-no-interaction-cooldowns.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-no-interaction-cooldowns", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-no-interaction-cooldowns.json" } } ],
 	"name" : "No interaction cooldowns",
 	"description" : "Pick bags up again right after throwing one, and throw bags with a quick tap even while switching weapons or interacting.",
 	"author" : "",

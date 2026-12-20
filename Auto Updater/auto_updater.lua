@@ -4,7 +4,7 @@ end
 
 AutoUpdaterLoaded = true
 
-local PREFIX = "https://github.com/D11D0-z/pd2-mods/releases/download/updates/"
+local PREFIX = "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/"
 local add_pending_download = BLTDownloadManager.add_pending_download
 
 function BLTDownloadManager:add_pending_download(update, ...)

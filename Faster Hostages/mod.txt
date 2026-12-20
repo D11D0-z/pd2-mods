@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-faster-hostages", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-faster-hostages.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-faster-hostages", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-faster-hostages.json" } } ],
 	"name" : "Faster Hostages",
 	"description" : "Hostages you tell to follow you keep up: they speed up when they fall behind, keep moving instead of stopping every few metres, get their paths worked out first, and take straighter routes. Works when you host or play solo. Settings: Mod Options > Faster Hostages.",
 	"author" : "",

@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-start-heist-solo", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-start-heist-solo.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-start-heist-solo", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-start-heist-solo.json" } } ],
 	"name" : "Start Heist Solo",
 	"description" : "Marcmb is old",
 	"author" : "",

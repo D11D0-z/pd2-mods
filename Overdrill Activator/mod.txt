@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-overdrill-activator", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-overdrill-activator.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-overdrill-activator", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-overdrill-activator.json" } } ],
 	"name" : "Overdrill Activator",
 	"description" : "Overdrill activation for smaller lobbies/offline play",
 	"author" : "",

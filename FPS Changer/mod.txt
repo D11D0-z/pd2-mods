@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-fps-changer", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-fps-changer.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-fps-changer", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-fps-changer.json" } } ],
     "name" : "FPS Changer",
     "description" : "Swap between two FPS with a keybind.",
     "author" : "",

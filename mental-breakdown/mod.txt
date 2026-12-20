@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-mental-breakdown", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-mental-breakdown.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-mental-breakdown", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-mental-breakdown.json" } } ],
   "name": "Mental Breakdown",
   "contact": "",
   "version": "1.2.1",

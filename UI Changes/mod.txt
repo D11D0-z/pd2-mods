@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-ui-changes", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-ui-changes.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-ui-changes", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-ui-changes.json" } } ],
 	"name" : "UI Changes",
 	"author" : "",
 	"version" : "1",

@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-pelletstack", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-pelletstack.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-pelletstack", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-pelletstack.json" } } ],
 	"name": "PelletStack",
 	"description": "Stacking pellet damage for shotguns. Pellets that hit the same enemy add up, and the headshot bonus is applied only to the pellets that actually hit the head. Weapons opt in through stack_pellets in their weapon tweak data; all shotguns are enabled by default.",
 	"author": "",

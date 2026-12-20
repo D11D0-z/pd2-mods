@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-no-sound-muffle", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-no-sound-muffle.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-no-sound-muffle", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-no-sound-muffle.json" } } ],
 	"name" : "No Flashbang Ringing",
 	"description" : "Stops the flashbanging 'tinnitus' ringing effect",
 	"author" : "",

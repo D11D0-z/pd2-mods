@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-irenfist-recoil-system-standalone", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-irenfist-recoil-system-standalone.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-irenfist-recoil-system-standalone", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-irenfist-recoil-system-standalone.json" } } ],
 	"name" : "Ire and Fist Recoil System Standalone",
 	"description" : "Recoil system from Irenfist (future proofed for updates maybe)",
 	"author" : "",

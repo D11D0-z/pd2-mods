@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-perfectfov", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-perfectfov.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-perfectfov", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-perfectfov.json" } } ],
     "name": "Perfect FOV",
     "description": "Custom FOV, but with actual values instead of a multiplier.",
     "author": "",

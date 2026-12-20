@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-lua-gc-tuner", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-lua-gc-tuner.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-lua-gc-tuner", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-lua-gc-tuner.json" } } ],
 	"name" : "Lua GC Tuner",
 	"description" : "Sets the Lua garbage collector pause so full collections (the 12-17 ms hitches the Stutter Profiler shows) happen less often. Mod Options > Lua GC Tuner. 200 = game default.",
 	"author" : "",

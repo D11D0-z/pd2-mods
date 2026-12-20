@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-dynamicsuspicionindicators", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-dynamicsuspicionindicators.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-dynamicsuspicionindicators", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-dynamicsuspicionindicators.json" } } ],
 	"name" : "Dynamic Suspicion Indicators",
 	"description" : "Dynamic suspicion indicators for stealth.",
 	"author" : "",

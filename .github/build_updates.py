@@ -9,6 +9,7 @@ from urllib.parse import quote
 REPO = os.environ.get("GITHUB_REPOSITORY", "D11D0-z/pd2-mods")
 TAG = "updates"
 BASE = f"https://github.com/{REPO}/releases/download/{TAG}"
+META = f"https://raw.githubusercontent.com/{REPO}/meta"
 SKIP = {"DLC"}
 SKIP_SUFFIX = (".bak", ".log")
 VERSION = re.compile(r'("version"\s*:\s*)("[^"]*"|-?[0-9][0-9.]*)')
@@ -115,7 +116,7 @@ def inject(folder):
     ident = slug(folder)
     block = (
         '\n\t"updates" : [ { "identifier" : "%s", "host" : { "meta" : "%s/%s.json" } } ],'
-        % (ident, BASE, ident)
+        % (ident, META, ident)
     )
     brace = text.index("{")
     text = text[: brace + 1] + block + text[brace + 1 :]
@@ -137,7 +138,8 @@ def stamp(text, tree):
 
 
 def build(out, old):
-    os.makedirs(out, exist_ok=True)
+    os.makedirs(os.path.join(out, "zips"), exist_ok=True)
+    os.makedirs(os.path.join(out, "meta"), exist_ok=True)
     built = 0
 
     for folder, files in tracked_mods().items():
@@ -162,7 +164,7 @@ def build(out, old):
             }
         ]
 
-        with zipfile.ZipFile(os.path.join(out, ident + ".zip"), "w", zipfile.ZIP_DEFLATED) as archive:
+        with zipfile.ZipFile(os.path.join(out, "zips", ident + ".zip"), "w", zipfile.ZIP_DEFLATED) as archive:
             for rel in files:
                 if rel.endswith(SKIP_SUFFIX):
                     continue
@@ -172,7 +174,7 @@ def build(out, old):
                 else:
                     archive.write(os.path.join(folder, rel), f"{folder}/{rel}")
 
-        with open(os.path.join(out, ident + ".json"), "w", encoding="utf-8") as handle:
+        with open(os.path.join(out, "meta", ident + ".json"), "w", encoding="utf-8") as handle:
             json.dump(meta, handle, indent=1)
 
         built += 1

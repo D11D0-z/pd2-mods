@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-timeless-event-items", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-timeless-event-items.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-timeless-event-items", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-timeless-event-items.json" } } ],
 	"name" : "Timeless Event Items",
 	"description" : "Allows event items to be used regardless of event dates.",
 	"author" : "",

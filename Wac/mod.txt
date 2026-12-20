@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-wac", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-wac.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-wac", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-wac.json" } } ],
 	"name" : "Weapons attachments customizer",
 	"description" : "Customize visually attachments models.",
 	"author" : "",

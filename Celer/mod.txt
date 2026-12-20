@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-celer", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-celer.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-celer", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-celer.json" } } ],
 	"blt_version" : 2,
 	"name" : "Celer",
 	"description" : "Various maps optimizations and fixes.",

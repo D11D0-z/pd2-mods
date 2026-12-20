@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-name-label-size", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-name-label-size.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-name-label-size", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-name-label-size.json" } } ],
     "name" : "Name Label Size",
     "description" : "Prikol.",
     "author" : "",

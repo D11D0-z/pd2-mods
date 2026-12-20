@@ -22,10 +22,26 @@ jobs:
       - name: Fetch published metadata
         run: |
           mkdir -p old
-          gh release download updates --pattern '*.json' --dir old || true
+          git fetch -q origin meta:refs/remotes/origin/meta || true
+          if git rev-parse -q --verify origin/meta >/dev/null; then git archive origin/meta | tar -x -C old; fi
       - name: Build changed mods
         run: python3 .github/build_updates.py dist old
-      - name: Publish
+      - name: Publish zips
         run: |
-          gh release view updates >/dev/null 2>&1 || gh release create updates --title "Mod updates" --notes "Rolling release used by the in-game updater."
-          if ls dist/* >/dev/null 2>&1; then gh release upload updates dist/* --clobber; fi
+          gh release view updates >/dev/null 2>&1 || gh release create updates --title "Mod updates" --notes "Mod archives used by the in-game updater."
+          for name in $(gh release view updates --json assets --jq '.assets[].name' | grep '\.json$' || true); do gh release delete-asset updates "$name" -y; done
+          if ls dist/zips/* >/dev/null 2>&1; then gh release upload updates dist/zips/* --clobber; fi
+      - name: Publish metadata
+        run: |
+          if ! ls dist/meta/*.json >/dev/null 2>&1; then exit 0; fi
+          mkdir metarepo
+          cd metarepo
+          git init -q -b meta
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch -q origin meta; then git reset -q --hard FETCH_HEAD; fi
+          cp ../dist/meta/*.json .
+          git add -A
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Update metadata"
+            git push -q origin meta
+          fi

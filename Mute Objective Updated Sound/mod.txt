@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-mute-objective-updated-sound", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-mute-objective-updated-sound.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-mute-objective-updated-sound", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-mute-objective-updated-sound.json" } } ],
 	"name": "Mute Objective Updated Sound",
 	"description": "Mutes the annoying PSSSHHHBEOWWWOWWWOWWW sound that likes to play over and over and over when you secure a lot of bags.",
 	"author": "",

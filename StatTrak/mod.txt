@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-stattrak", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-stattrak.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-stattrak", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-stattrak.json" } } ],
 	"name" : "StatTrak",
 	"description" : "CS:GO-style StatTrak attachment for every weapon. Counts every kill you make with that gun (enemies, guards, civilians, anything) and shows the count on the side of the gun.",
 	"author" : "",

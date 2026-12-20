@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-save-backup", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-save-backup.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-save-backup", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-save-backup.json" } } ],
 	"name" : "Save Backup",
 	"author" : "",
 	"version" : "1.0",

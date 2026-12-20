@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-no-screen-shake-deluxe", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-no-screen-shake-deluxe.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-no-screen-shake-deluxe", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-no-screen-shake-deluxe.json" } } ],
 	"name" : "No Screen Shake Deluxe",
 	"description" : "Disables various types of screen shake, including running/view bobbing, weapon shake, and explosion shake.\nCan be customized in the Mod Options menu.",
 	"author" : "",

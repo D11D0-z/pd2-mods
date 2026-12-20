@@ -1,5 +1,5 @@
 {
-	"updates" : [ { "identifier" : "pd2mods-infinamy", "host" : { "meta" : "https://github.com/D11D0-z/pd2-mods/releases/download/updates/pd2mods-infinamy.json" } } ],
+	"updates" : [ { "identifier" : "pd2mods-infinamy", "host" : { "meta" : "https://raw.githubusercontent.com/D11D0-z/pd2-mods/meta/pd2mods-infinamy.json" } } ],
     "name" : "Infinamy",
     "description" : "Infinite infamy. For those who just cannot get enough of infamy.",
     "author" : "",
