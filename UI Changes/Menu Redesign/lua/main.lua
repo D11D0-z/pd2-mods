@@ -736,12 +736,17 @@ local BG_UNITS = {
 	"units/menu/menu_scene/menu_smokecylinder3"
 }
 
+local function is_back_label(value)
+	-- Seamless Input Switch swaps [ESC] for a pad button in this label
+	return value:find("[ESC]", 1, true) or value == managers.localization:to_upper_text("menu_back")
+end
+
 local function hide_back_legend(panel, depth, all)
 	for _, child in ipairs(panel:children()) do
 		if child.text and child.set_text then
 			local value = child:text()
 
-			if type(value) == "string" and value:find("[ESC]", 1, true) then
+			if type(value) == "string" and is_back_label(value) then
 				if all or child:layer() < 0 or child:alpha() < 0.9 then
 					child:set_visible(false)
 				else

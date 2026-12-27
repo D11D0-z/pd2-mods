@@ -12,6 +12,7 @@ SIS._localization_manager_hooked = true
 
 local original_setup_macros = LocalizationManager._setup_macros
 local original_btn_macro = LocalizationManager.btn_macro
+local original_text = LocalizationManager.text
 
 local INPUT_ALIASES = {
     confirm = "a",
@@ -263,6 +264,23 @@ if original_btn_macro then
         end
 
         return original_btn_macro(self, button, to_upper, nil_if_empty)
+    end
+end
+
+-- The game's back label has [ESC] typed into the string instead of a button macro.
+if original_text then
+    function LocalizationManager:text(string_id, ...)
+        local result = original_text(self, string_id, ...)
+
+        if string_id == "menu_back" and SIS.settings.prompt_style ~= "pc" and type(result) == "string" then
+            local button = text_for_input(self, "b", false)
+
+            if button then
+                result = result:gsub("%[[Ee][Ss][Cc]%]", (button:gsub("%%", "%%%%")))
+            end
+        end
+
+        return result
     end
 end
 
