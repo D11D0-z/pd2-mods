@@ -498,6 +498,7 @@ function M.build(gui)
 
 	local tabs, primary, secondary, exit = {}, nil, nil, nil
 	local pending_gap = false
+	local shown = {}
 
 	for _, row in ipairs(gui.row_items) do
 		local name = row.name
@@ -531,6 +532,26 @@ function M.build(gui)
 		end
 	end
 
+	for _, entry in ipairs(tabs) do
+		shown[entry.row] = true
+	end
+
+	for _, entry in pairs({ a = primary, b = secondary, c = exit }) do
+		shown[entry.row] = true
+	end
+
+	-- rows this layout drops (credits etc.) must not take the selection, nothing would be highlighted
+	for _, row in ipairs(gui.row_items) do
+		local item = row.item
+
+		if shown[row] then
+			if item._mr_no_select then
+				item.no_select, item._mr_no_select = nil, nil
+			end
+		elseif not item.no_select then
+			item.no_select, item._mr_no_select = true, true
+		end
+	end
 
 	if M.style() == 1 then
 		return M.build_kinetic(gui, state, root, W, H, primary, secondary, tabs, exit, compact)
@@ -880,6 +901,34 @@ function M.paint_row(gui, row)
 	end
 
 	strip.set_color(on and K_WHITE or K_NAVY)
+
+	if strip.corner then
+		strip.set_visible(on)
+	end
+end
+
+local function is_corner(row)
+	return row.item and row.item:parameters().pd2_corner and alive(row.gui_text) and true or false
+end
+
+-- BACK [ESC] sits outside the list, so its strip hangs on the root and only shows while selected
+local function corner_strip(root, text)
+	local pad, w, h = 14, text:w(), text:h()
+	local x = text:world_left() - root:world_x() - pad - K_SLANT * h / 2
+	local strip = para(root, x, text:world_top() - root:world_y(), w + pad * 2, h, K_WHITE, 1)
+
+	strip.corner = true
+	text:set_blend_mode("normal")
+
+	return strip
+end
+
+function M.paint_corners(gui)
+	for row, strip in pairs(gui._mrs.strips) do
+		if strip.corner then
+			M.paint_row(gui, row)
+		end
+	end
 end
 
 function M.layout_sub(gui)
@@ -901,7 +950,10 @@ function M.layout_sub(gui)
 	local rows = {}
 
 	for _, row in ipairs(gui.row_items) do
-		if row.type ~= "divider" and alive(row.gui_panel) and row.gui_panel:visible() then
+		if is_corner(row) then
+			state.strips[row] = corner_strip(state.root, row.gui_text)
+			M.paint_row(gui, row)
+		elseif row.type ~= "divider" and alive(row.gui_panel) and row.gui_panel:visible() then
 			rows[#rows + 1] = row
 
 			if row.gui_panel.children then
@@ -953,7 +1005,9 @@ function M.clip_sub(gui)
 		local panel = row.gui_panel
 		local inside = alive(panel) and panel:visible() and panel:world_top() >= top - 1 and panel:world_bottom() <= bottom + 1
 
-		strip.set_visible(inside or false)
+		if not strip.corner then
+			strip.set_visible(inside or false)
+		end
 	end
 end
 
@@ -1120,11 +1174,18 @@ local function install_input()
 
 	M.input_hooked = true
 
-	Hooks:PostHook(MenuInput, "mouse_moved", "MenuRedesign_mouse_moved", function(self, o, x, y)
+	Hooks:PostHook(MenuInput, "mouse_moved", "MenuRedesign_mouse_moved", function(self, o, x, y, mouse_ws)
 		local gui = active_gui()
 		local state = gui and gui._mr
 
 		if not state or blocked() then
+			return
+		end
+
+		-- MenuInput:update calls this every frame without a workspace; a parked cursor must not beat the pad
+		if not mouse_ws and M.pad_active() then
+			state.hover = nil
+
 			return
 		end
 
@@ -1349,6 +1410,11 @@ local function refresh_tick()
 		if not ok and log and not M.legend_err then
 			M.legend_err = true
 			log("[MenuRedesign] legend: " .. tostring(err))
+		end
+
+		-- the legend pass paints BACK white, put the selected color back
+		if gui._mrs then
+			M.paint_corners(gui)
 		end
 	end
 

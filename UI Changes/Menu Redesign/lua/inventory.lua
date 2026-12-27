@@ -1294,9 +1294,10 @@ Hooks:PostHook(PlayerInventoryGui, "_set_selected_box", "MenuRedesign_inv_select
 	end
 end)
 
-Hooks:PostHook(PlayerInventoryGui, "update_box", "MenuRedesign_inv_update_box", function(self)
+Hooks:PostHook(PlayerInventoryGui, "update_box", "MenuRedesign_inv_update_box", function(self, box, params, skip_update_other)
 	if self._mr_inv then
-		guard(M.inv_place, self)
+		-- LB/RB and similar only call update_box; bulk updates pass skip and refresh once at the end
+		guard(skip_update_other and M.inv_place or M.inv_refresh, self)
 	end
 end)
 

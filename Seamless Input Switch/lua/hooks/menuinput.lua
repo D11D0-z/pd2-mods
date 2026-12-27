@@ -15,6 +15,7 @@ local original_open = MenuInput.open
 local original_mouse_moved = MenuInput.mouse_moved
 local original_mouse_pressed = MenuInput.mouse_pressed
 local original_give_special_buttons = MenuInput._give_special_buttons
+local original_input_hijacked = MenuInput._input_hijacked
 
 local FALLBACK_SPECIAL_BUTTONS = {
     "menu_remove_skill",
@@ -181,6 +182,21 @@ function MenuInput:mouse_pressed(...)
     end
 
     return original_mouse_pressed(self, ...)
+end
+
+-- Outfit and mask screens drop input focus while the PC cursor is off their panels, which leaves the pad dead there.
+function MenuInput:_input_hijacked(...)
+    local focus = original_input_hijacked(self, ...)
+
+    if not focus and SIS.active_family == "gamepad" then
+        local blackmarket = managers.menu_component and managers.menu_component._blackmarket_gui
+
+        if blackmarket and blackmarket._enabled then
+            return 1
+        end
+    end
+
+    return focus
 end
 
 function MenuInput:_give_special_buttons(...)
